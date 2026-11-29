@@ -9,9 +9,9 @@ Updated automatically every day. Most days the honest answer is "no bet".
 
 <!-- PICKS:START -->
 
-### Today's picks: 2026-11-28
+### Today's picks: 2026-11-29
 
-**13 game(s) · 1 recommended bet(s)** · late run · model health **WARN** · updated 2026-11-28 18:08 UTC
+**2 game(s) · 0 recommended bet(s)** · morning run · model health **WARN** · updated 2026-11-29 13:05 UTC
 
 | | |
 |---|---|
@@ -23,19 +23,10 @@ Updated automatically every day. Most days the honest answer is "no bet".
 
 | Game | Model: home win | Market (no-vig) | Decision |
 |---|---|---|---|
-| MTL @ VGK | 48.3% | 50.2% | no bet |
-| TBL @ FLA | 51.3% | 49.0% | no bet |
-| NSH @ DET | 52.4% | 50.6% | no bet |
-| WPG @ NJD | 62.0% | 62.5% | no bet |
-| CGY @ NYR | 61.4% | 62.2% | no bet |
-| TOR @ PIT | 54.2% | 54.4% | no bet |
-| OTT @ CAR | 67.5% | 70.3% | no bet |
-| WSH @ STL | 49.4% | 48.4% | no bet |
-| NYI @ PHI | 55.9% | 47.9% | no bet |
-| UTA @ DAL | 53.4% | 58.3% | **BET UTA** $2.81 |
-| SJS @ COL | 68.1% | 68.8% | no bet |
-| ANA @ LAK | 57.5% | 57.1% | no bet |
-| EDM @ SEA | 45.6% | 39.6% | no bet |
+| MIN @ CHI | 34.1% | 30.5% | no bet |
+| VAN @ BOS | 70.1% | 73.3% | no bet |
+
+*No bets today is normal: the model only bets when it sees a sizeable edge over the market.*
 
 *Research and educational project; no guarantee of profit. The numbers above are not betting advice.*
 
