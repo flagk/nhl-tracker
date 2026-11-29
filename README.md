@@ -11,7 +11,7 @@ Updated automatically every day. Most days the honest answer is "no bet".
 
 ### Today's picks: 2026-11-29
 
-**2 game(s) · 0 recommended bet(s)** · morning run · model health **WARN** · updated 2026-11-29 13:05 UTC
+**2 game(s) · 0 recommended bet(s)** · late run · model health **WARN** · updated 2026-11-29 16:05 UTC
 
 | | |
 |---|---|
@@ -23,7 +23,7 @@ Updated automatically every day. Most days the honest answer is "no bet".
 
 | Game | Model: home win | Market (no-vig) | Decision |
 |---|---|---|---|
-| MIN @ CHI | 34.1% | 30.5% | no bet |
+| MIN @ CHI | 34.1% | 30.9% | no bet |
 | VAN @ BOS | 70.1% | 73.3% | no bet |
 
 *No bets today is normal: the model only bets when it sees a sizeable edge over the market.*

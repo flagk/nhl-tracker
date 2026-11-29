@@ -15,7 +15,7 @@ Every recommendation is logged **before** its game and settled afterwards; passe
 
 | Date | Games | Bets | Staked | Profit | ROI | Pending | Links |
 |---|---|---|---|---|---|---|---|
-| 2026-11-29 | 2 | 0 | - | - | - | - | [report](daily/2026-11-29-morning.md) · [page](../site/archive/2026-11-29.html) |
+| 2026-11-29 | 2 | 0 | - | - | - | - | [report](daily/2026-11-29-late.md) · [page](../site/archive/2026-11-29.html) |
 | 2026-11-28 | 13 | 1 | $2.81 | $-2.81 | -100.0% | - | [report](daily/2026-11-28-late.md) · [page](../site/archive/2026-11-28.html) |
 | 2026-11-27 | 15 | 0 | - | - | - | - | [report](daily/2026-11-27-late.md) · [page](../site/archive/2026-11-27.html) |
 | 2026-11-25 | 14 | 0 | - | - | - | - | [report](daily/2026-11-25-late.md) · [page](../site/archive/2026-11-25.html) |
