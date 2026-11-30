@@ -15,7 +15,7 @@ Every recommendation is logged **before** its game and settled afterwards; passe
 
 | Date | Games | Bets | Staked | Profit | ROI | Pending | Links |
 |---|---|---|---|---|---|---|---|
-| 2026-11-30 | 6 | 1 | - | - | - | 1 | [report](daily/2026-11-30-morning.md) · [page](../site/archive/2026-11-30.html) |
+| 2026-11-30 | 6 | 2 | - | - | - | 2 | [report](daily/2026-11-30-late.md) · [page](../site/archive/2026-11-30.html) |
 | 2026-11-29 | 2 | 0 | - | - | - | - | [report](daily/2026-11-29-late.md) · [page](../site/archive/2026-11-29.html) |
 | 2026-11-28 | 13 | 1 | $2.81 | $-2.81 | -100.0% | - | [report](daily/2026-11-28-late.md) · [page](../site/archive/2026-11-28.html) |
 | 2026-11-27 | 15 | 0 | - | - | - | - | [report](daily/2026-11-27-late.md) · [page](../site/archive/2026-11-27.html) |
@@ -80,7 +80,8 @@ Every recommendation is logged **before** its game and settled afterwards; passe
 
 | Date | Game | Pick | Price | Stake | Edge | Result | Profit | CLV |
 |---|---|---|---|---|---|---|---|---|
-| 2026-11-30 | PHI @ TOR | PHI | 2.23 | $3.39 | +7.5% | pending | - | - |
+| 2026-11-30 | CBJ @ PIT | PIT | 1.92 | $2.89 | +4.5% | pending | - | - |
+| 2026-11-30 | PHI @ TOR | PHI | 2.20 | $2.13 | +7.2% | pending | - | - |
 | 2026-11-28 | UTA @ DAL | UTA | 2.35 | $2.81 | +4.9% | lost | $-2.81 | -1.0% |
 | 2026-11-14 | WPG @ CHI | CHI | 2.45 | $3.66 | +4.8% | lost | $-3.66 | -0.4% |
 | 2026-11-11 | NYR @ CGY | CGY | 2.29 | $2.90 | +4.3% | lost | $-2.90 | -1.8% |

@@ -11,7 +11,7 @@ Updated automatically every day. Most days the honest answer is "no bet".
 
 ### Today's picks: 2026-11-30
 
-**6 game(s) · 1 recommended bet(s)** · morning run · model health **WARN** · updated 2026-11-30 13:07 UTC
+**6 game(s) · 2 recommended bet(s)** · late run · model health **WARN** · updated 2026-11-30 15:04 UTC
 
 | | |
 |---|---|
@@ -23,11 +23,11 @@ Updated automatically every day. Most days the honest answer is "no bet".
 
 | Game | Model: home win | Market (no-vig) | Decision |
 |---|---|---|---|
-| OTT @ NSH | 47.6% | 44.2% | no bet |
-| CAR @ NYR | 38.1% | 34.6% | no bet |
-| CBJ @ PIT | 55.7% | 51.8% | no bet |
-| PHI @ TOR | 48.3% | 55.9% | **BET PHI** $3.39 |
-| CHI @ WPG | 64.8% | 71.8% | no bet |
+| OTT @ NSH | 47.6% | 43.8% | no bet |
+| CAR @ NYR | 38.1% | 34.5% | no bet |
+| CBJ @ PIT | 55.7% | 51.2% | **BET PIT** $2.89 |
+| PHI @ TOR | 48.3% | 55.5% | **BET PHI** $2.13 |
+| CHI @ WPG | 64.8% | 71.5% | no bet |
 | MTL @ UTA | 55.7% | 50.3% | no bet |
 
 *Research and educational project; no guarantee of profit. The numbers above are not betting advice.*
