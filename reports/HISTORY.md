@@ -6,15 +6,16 @@ Every recommendation is logged **before** its game and settled afterwards; passe
 
 ## Overall
 
-- Games with a logged recommendation and a result: **422** (bet on 12; passed on 97%)
+- Games with a logged recommendation and a result: **424** (bet on 12; passed on 97%)
 - Bets: staked $33.04 · profit $-28.16 · **ROI -85.2%** · win rate 8.3%
-- **Closing-line value**: -2.06% per $1 (95% CI -3.27% to -0.54%), beat the close on 8% of 12 bets
+- **Closing-line value**: -2.06% per $1 (95% CI -3.31% to -0.57%), beat the close on 8% of 12 bets
 - ⚠️ Far too few bets to separate skill from luck (about 6,900 would be needed to detect a true 3% ROI). Closing-line value converges much faster.
 
 ## By day
 
 | Date | Games | Bets | Staked | Profit | ROI | Pending | Links |
 |---|---|---|---|---|---|---|---|
+| 2026-11-30 | 6 | 1 | - | - | - | 1 | [report](daily/2026-11-30-morning.md) · [page](../site/archive/2026-11-30.html) |
 | 2026-11-29 | 2 | 0 | - | - | - | - | [report](daily/2026-11-29-late.md) · [page](../site/archive/2026-11-29.html) |
 | 2026-11-28 | 13 | 1 | $2.81 | $-2.81 | -100.0% | - | [report](daily/2026-11-28-late.md) · [page](../site/archive/2026-11-28.html) |
 | 2026-11-27 | 15 | 0 | - | - | - | - | [report](daily/2026-11-27-late.md) · [page](../site/archive/2026-11-27.html) |
@@ -79,6 +80,7 @@ Every recommendation is logged **before** its game and settled afterwards; passe
 
 | Date | Game | Pick | Price | Stake | Edge | Result | Profit | CLV |
 |---|---|---|---|---|---|---|---|---|
+| 2026-11-30 | PHI @ TOR | PHI | 2.23 | $3.39 | +7.5% | pending | - | - |
 | 2026-11-28 | UTA @ DAL | UTA | 2.35 | $2.81 | +4.9% | lost | $-2.81 | -1.0% |
 | 2026-11-14 | WPG @ CHI | CHI | 2.45 | $3.66 | +4.8% | lost | $-3.66 | -0.4% |
 | 2026-11-11 | NYR @ CGY | CGY | 2.29 | $2.90 | +4.3% | lost | $-2.90 | -1.8% |
