@@ -1,100 +1,80 @@
-# NHL model report: 2026-11-30 (late run)
+# NHL model report: 2026-12-01 (morning run)
 
 > **Disclaimer.** This is a research and educational project. No model guarantees profit, and past or back-tested results do not predict future results. Sports betting carries a real risk of loss; only stake money you can afford to lose, and check that betting is legal where you live. Nothing here is financial advice.
 
-*Generated 2026-11-30 15:02 UTC · model `20261129-a6ef78` · probability source `online_platt` · bankroll $971.84 · quarter-Kelly x1, per-bet cap 2%, daily cap 5%*
+*Generated 2026-12-01 13:04 UTC · model `20261130-219c34` · probability source `online_platt` · bankroll $966.82 · quarter-Kelly x1, per-bet cap 2%, daily cap 5%*
 
 > **Model health: WARN.** feature drift: h_early_w. Treat picks with extra scepticism.
 
-*Odds snapshot: 2026-11-30T15:01:47+00:00 · API credits left: 83*
-
-*Player props: 0 game(s) priced; **unavailable**: only 83 odds credits left: player prices skipped to protect moneylines*
+*Odds snapshot: 2026-12-01T13:02:53+00:00 · API credits left: 497*
 
 ## Summary
 
-- 6 games · **2 recommended bet(s)** · total stake $5.02 (0.52% of bankroll)
+- 9 games · **0 recommended bet(s)** · total stake $0.00 (0.00% of bankroll)
+- **No bets today.** Passing is the normal, expected outcome: the model only bets when it sees a sizeable, not-too-good-to-be-true edge over the market's no-vig price.
 
 ## Games
 
 | Game | Goalies (away / home) | Model home win | Market no-vig home | Best price | Edge | EV per $1 | Stake | Decision |
 |---|---|---|---|---|---|---|---|---|
-| OTT @ NSH (13:00 ET) | L. Ullmark / J. Saros (probable) | 47.6% | 43.8% | NSH 2.23 | +3.8% | - | - | no bet |
-| CAR @ NYR (19:00 ET) | P. Kochetkov / D. Garand (probable) | 38.1% | 34.5% | NYR 2.81 | +3.6% | - | - | no bet |
-| CBJ @ PIT (19:00 ET) | C. Talbot / A. Silovs (probable) | 55.7% | 51.2% | PIT 1.92 | +4.5% | +7.0% | $2.89 | **BET PIT** |
-| PHI @ TOR (19:30 ET) | J. Woll / S. Bobrovsky (probable) | 48.3% | 55.5% | PHI 2.20 | +7.2% | +13.6% | $2.13 | **BET PHI** |
-| CHI @ WPG (19:30 ET) | S. Knight / S. Skinner (probable) | 64.8% | 71.5% | CHI 3.50 | +6.6% | - | - | no bet |
-| MTL @ UTA (21:30 ET) | J. Fowler / K. Vejmelka (probable) | 55.7% | 50.3% | UTA 1.91 | +5.4% | - | - | no bet |
+| CGY @ DET (19:00 ET) | D. Wolf / J. Gibson (probable) | 59.1% | 58.6% | DET 1.67 | +0.5% | - | - | no bet |
+| FLA @ NYI (19:00 ET) | J. Markstrom / I. Sorokin (probable) | 45.6% | 44.5% | NYI 2.19 | +1.1% | - | - | no bet |
+| VAN @ WSH (19:00 ET) | L. Meriläinen / L. Thompson (probable) | 67.5% | 74.4% | VAN 3.70 | +7.0% | - | - | no bet |
+| SJS @ NJD (19:30 ET) | Y. Askarov / C. Hellebuyck (probable) | 66.2% | 70.8% | SJS 3.28 | +4.6% | - | - | no bet |
+| COL @ BOS (20:00 ET) | M. Blackwood / J. Swayman (probable) | 49.2% | 46.5% | BOS 2.12 | +2.7% | - | - | no bet |
+| BUF @ EDM (20:00 ET) | U. Luukkonen / D. Levi (probable) | 55.2% | 57.4% | BUF 2.26 | +2.2% | - | - | no bet |
+| DAL @ SEA (21:40 ET) | J. Oettinger / P. Grubauer (probable) | 41.4% | 38.3% | SEA 2.53 | +3.1% | - | - | no bet |
+| MIN @ ANA (22:00 ET) | J. Wallstedt / L. Dostal (probable) | 41.1% | 40.7% | ANA 2.40 | +0.4% | - | - | no bet |
+| VGK @ LAK (22:00 ET) | A. Hill / D. Kuemper (probable) | 49.4% | 46.4% | LAK 2.10 | +3.0% | - | - | no bet |
 
 ## Why
 
-**OTT @ NSH (13:00 ET)**: No bet: edge +3.8% below the 4% minimum (starting goalie unconfirmed)
-  - Context: OTT have the clearly better goal differential this season (gap 0.26 goals/game). OTT are creating the better share of expected goals recently.
+**CGY @ DET (19:00 ET)**: No bet: edge +0.5% below the 4% minimum (starting goalie unconfirmed)
+  - Context: DET have the clearly better goal differential this season (gap 0.50 goals/game). DET are creating the better share of expected goals recently.
 
-**CAR @ NYR (19:00 ET)**: No bet: edge +3.6% below the 4% minimum (starting goalie unconfirmed); model win probability 38.1% below the 40% confidence floor
-  - Context: CAR have the clearly better goal differential this season (gap 1.30 goals/game). CAR are creating the better share of expected goals recently. Division/rival game.
+**FLA @ NYI (19:00 ET)**: No bet: edge +1.1% below the 4% minimum (starting goalie unconfirmed)
+  - Context: FLA are creating the better share of expected goals recently. Goaltending edge to NYI (goals saved above expected).
 
-**CBJ @ PIT (19:00 ET)**: Bet $2.89 (0.30% of bankroll) on PIT at 1.92. The model gives PIT 55.7% vs the market's no-vig 51.2% (edge +4.5%); after shrinking toward the market the working probability is 52.7%, worth +1.1% per $1 at that price.
-  - Context: PIT are creating the better share of expected goals recently. Goaltending edge to CBJ (goals saved above expected). Division/rival game.
+**VAN @ WSH (19:00 ET)**: No bet: model win probability 32.5% below the 40% confidence floor
+  - Context: WSH have the clearly better goal differential this season (gap 1.22 goals/game). WSH are creating the better share of expected goals recently. Goaltending edge to WSH (goals saved above expected).
 
-**PHI @ TOR (19:30 ET)**: Bet $2.13 (0.22% of bankroll) on PHI at 2.20. The model gives PHI 51.7% vs the market's no-vig 44.5% (edge +7.2%); after shrinking toward the market the working probability is 45.9%, worth +1.1% per $1 at that price.
+**SJS @ NJD (19:30 ET)**: No bet: model win probability 33.8% below the 40% confidence floor
+  - Context: NJD have the clearly better goal differential this season (gap 1.19 goals/game). SJS travelled 2,606 km across 2 time zone(s) since their last game. NJD are creating the better share of expected goals recently.
 
-**CHI @ WPG (19:30 ET)**: No bet: model win probability 35.2% below the 40% confidence floor
-  - Context: WPG have the clearly better goal differential this season (gap 0.69 goals/game). CHI is on the second night of a back-to-back. WPG are creating the better share of expected goals recently. Division/rival game.
+**COL @ BOS (20:00 ET)**: No bet: edge +2.7% below the 4% minimum (starting goalie unconfirmed)
+  - Context: COL have the clearly better goal differential this season (gap 0.49 goals/game). COL travelled 2,842 km across 2 time zone(s) since their last game.
 
-**MTL @ UTA (21:30 ET)**: No bet: expected value after shrinkage toward the market is only -1.1% (< 1%)
-  - Context: UTA are creating the better share of expected goals recently. Goaltending edge to MTL (goals saved above expected).
+**BUF @ EDM (20:00 ET)**: No bet: edge +2.2% below the 4% minimum (starting goalie unconfirmed)
+  - Context: EDM have the clearly better goal differential this season (gap 0.61 goals/game). BUF travelled 2,791 km across 2 time zone(s) since their last game.
+
+**DAL @ SEA (21:40 ET)**: No bet: edge +3.1% below the 4% minimum (starting goalie unconfirmed)
+  - Context: DAL have the clearly better goal differential this season (gap 0.48 goals/game). DAL travelled 2,704 km across 2 time zone(s) since their last game. DAL are creating the better share of expected goals recently. Goaltending edge to DAL (goals saved above expected).
+
+**MIN @ ANA (22:00 ET)**: No bet: edge +0.4% below the 4% minimum (starting goalie unconfirmed)
+  - Context: MIN have the clearly better goal differential this season (gap 0.91 goals/game). MIN travelled 2,783 km across 2 time zone(s) since their last game. MIN are creating the better share of expected goals recently. Goaltending edge to MIN (goals saved above expected).
+
+**VGK @ LAK (22:00 ET)**: No bet: edge +3.0% below the 4% minimum (starting goalie unconfirmed)
+  - Context: VGK have the clearly better goal differential this season (gap 0.62 goals/game). Division/rival game.
 
 ## Track record (all logged recommendations that have resolved)
 
-- Resolved games: **424** (bet on 12, passed on 97%); model log loss 0.6681, Brier 0.2378 (coin flip: 0.6931 / 0.2500)
-- **Model vs market close** (424 games with odds): model log loss 0.6681 vs market 0.6555 (market better)
-- Bets: 12 · staked $33.04 · profit $-28.16 · **ROI -85.2%** · win rate 8.3% · avg price 2.48
-- Bankroll $971.84 · max drawdown 2.8% · current drawdown 2.8%
-- **CLV**: mean -2.06% per $1 (95% CI -3.31% to -0.57%), beat the close on 8% of 12 bets
-- ⚠️ 12 bets is far too few to tell skill from luck (detecting a true 3% ROI takes ~6,900 bets). Watch CLV.
+- Resolved games: **430** (bet on 14, passed on 97%); model log loss 0.6687, Brier 0.2381 (coin flip: 0.6931 / 0.2500)
+- **Model vs market close** (430 games with odds): model log loss 0.6687 vs market 0.6566 (market better)
+- Bets: 14 · staked $38.06 · profit $-33.18 · **ROI -87.2%** · win rate 7.1% · avg price 2.42
+- Bankroll $966.82 · max drawdown 3.3% · current drawdown 3.3%
+- **CLV**: mean -1.86% per $1 (95% CI -3.03% to -0.51%), beat the close on 14% of 14 bets
+- ⚠️ 14 bets is far too few to tell skill from luck (detecting a true 3% ROI takes ~6,900 bets). Watch CLV.
 
 | Predicted | Observed | Games |
 |---|---|---|
-| 39.7% | 43.4% | 53 |
-| 46.9% | 37.7% | 53 |
-| 50.1% | 39.6% | 53 |
-| 52.7% | 56.6% | 53 |
-| 55.3% | 41.5% | 53 |
-| 58.1% | 54.7% | 53 |
-| 61.5% | 71.7% | 53 |
-| 68.3% | 73.6% | 53 |
-
-## Other markets: totals and puck line (experimental, paper-trading only)
-
-The goals model prices the over/under and the puck line. **No real stakes are suggested here**: this model has no track record against the market yet, so it is only paper-traded (see below) until results, not backtests, say otherwise.
-
-| Game | Market | Side | Model | Market (no-vig) | Edge | EV per $1 | Best price |
-|---|---|---|---|---|---|---|---|
-| CHI @ WPG (19:30 ET) | Puck line | CHI +1.5 | 59.4% | 50.2% | +9.2 pts | +15.8% | 1.95 |
-| MTL @ UTA (21:30 ET) | Total | Under 6.5 | 55.3% | 49.5% | +5.8 pts | +7.2% | 1.94 |
-| PHI @ TOR (19:30 ET) | Puck line | PHI +1.5 | 72.0% | 66.6% | +5.4 pts | +6.5% | 1.48 |
-| CAR @ NYR (19:00 ET) | Puck line | CAR -1.5 | 47.6% | 42.6% | +5.0 pts | +9.5% | 2.30 |
-| OTT @ NSH (13:00 ET) | Total | Over 5.5 | 58.5% | 53.8% | +4.7 pts | +5.9% | 1.81 |
-| MTL @ UTA (21:30 ET) | Puck line | UTA -1.5 | 33.7% | 29.7% | +4.0 pts | +7.7% | 3.20 |
-| CBJ @ PIT (19:00 ET) | Total | Under 6.5 | 55.4% | 52.7% | +2.7 pts | +1.3% | 1.83 |
-| CBJ @ PIT (19:00 ET) | Puck line | PIT -1.5 | 33.1% | 30.5% | +2.6 pts | +3.2% | 3.12 |
-| CAR @ NYR (19:00 ET) | Total | Over 6 | 52.8% | 51.5% | +1.3 pts | -0.6% | 1.88 |
-| OTT @ NSH (13:00 ET) | Puck line | OTT -1.5 | 34.5% | 33.1% | +1.3 pts | -0.7% | 2.88 |
-| PHI @ TOR (19:30 ET) | Total | Over 6 | 51.8% | 50.9% | +0.9 pts | -0.9% | 1.91 |
-| CHI @ WPG (19:30 ET) | Total | Under 6 | 48.2% | 47.5% | +0.6 pts | -1.5% | 2.04 |
-| CHI @ WPG (19:30 ET) | Total | Over 6 | 51.8% | 52.5% | -0.6 pts | -4.5% | 1.83 |
-| PHI @ TOR (19:30 ET) | Total | Under 6 | 48.2% | 49.1% | -0.9 pts | -4.0% | 1.98 |
-| OTT @ NSH (13:00 ET) | Puck line | NSH +1.5 | 65.5% | 66.9% | -1.3 pts | -3.0% | 1.48 |
-| CAR @ NYR (19:00 ET) | Total | Under 6 | 47.2% | 48.5% | -1.3 pts | -5.0% | 2.00 |
-| CBJ @ PIT (19:00 ET) | Puck line | CBJ +1.5 | 66.9% | 69.5% | -2.6 pts | -5.7% | 1.41 |
-| CBJ @ PIT (19:00 ET) | Total | Over 6.5 | 44.6% | 47.3% | -2.7 pts | -8.0% | 2.06 |
-| MTL @ UTA (21:30 ET) | Puck line | MTL +1.5 | 66.3% | 70.3% | -4.0 pts | -7.1% | 1.40 |
-| OTT @ NSH (13:00 ET) | Total | Under 5.5 | 41.5% | 46.2% | -4.7 pts | -12.0% | 2.12 |
-| CAR @ NYR (19:00 ET) | Puck line | NYR +1.5 | 52.4% | 57.4% | -5.0 pts | -10.4% | 1.71 |
-| PHI @ TOR (19:30 ET) | Puck line | TOR -1.5 | 28.0% | 33.4% | -5.4 pts | -18.8% | 2.90 |
-| MTL @ UTA (21:30 ET) | Total | Over 6.5 | 44.7% | 50.5% | -5.8 pts | -14.6% | 1.91 |
-| CHI @ WPG (19:30 ET) | Puck line | WPG -1.5 | 40.6% | 49.8% | -9.2 pts | -20.8% | 1.95 |
-
+| 39.7% | 42.6% | 54 |
+| 46.9% | 38.9% | 54 |
+| 50.0% | 39.6% | 53 |
+| 52.7% | 55.6% | 54 |
+| 55.3% | 40.7% | 54 |
+| 58.0% | 54.7% | 53 |
+| 61.5% | 72.2% | 54 |
+| 68.2% | 72.2% | 54 |
 
 ## Paper trading (fake money, for measurement)
 
@@ -102,69 +82,60 @@ Every slate is also run through several alternative strategies with pretend stak
 
 | Strategy | Bets | ROI | 95% CI | Win rate | Avg CLV/$1 | What it tests |
 |---|---|---|---|---|---|---|
-| `always_over` | 408 | -3.9% | -13% to +5% | 50% | - | CONTROL: flat $10 on the Over of every game (no skill; shows what totals vig plus base rate cost) |
-| `always_under` | 363 | -1.5% | -12% to +8% | 50% | - | CONTROL: flat $10 on the Under of every game (no skill; the mirror of always_over) |
-| `ast_edge` | 158 | -8.6% | -22% to +5% | 56% | - |  |
-| `ast_over_control` | 159 | +7.8% | -7% to +22% | 56% | - |  |
-| `ast_over_edge` | 130 | -17.9% | -41% to +8% | 28% | - |  |
-| `ast_under_edge` | 157 | -9.4% | -22% to +2% | 60% | - |  |
-| `edge_1pct` | 53 | -20.8% | -49% to +8% | 36% | -1.38% | Live policy at a 1% raw-edge threshold instead of 3% |
-| `every_game` | 424 | -2.9% | -12% to +5% | 58% | -2.06% | $10 on the model's preferred side of EVERY game with fresh odds, no edge filter, even at a negative edge |
-| `every_puckline` | 423 | -3.9% | -11% to +3% | 63% | - | Goals model: $10 on its puck-line side of EVERY game with fresh spread odds, no edge filter |
-| `every_total` | 408 | -4.7% | -14% to +4% | 50% | - | Goals model: $10 on its over/under side of EVERY game with fresh totals odds, no edge filter |
-| `flat_model_side` | 424 | -14.8% | -25% to -4% | 40% | -2.66% | $10 on every game where the model sees any positive edge |
-| `goal_control` | 160 | +0.9% | -19% to +22% | 36% | - |  |
-| `goal_edge` | 99 | -12.7% | -55% to +36% | 14% | - |  |
-| `home_ml_control` | 377 | -6.2% | -16% to +4% | 52% | -2.59% | CONTROL: flat $10 on the HOME team's moneyline in every game (no skill; is there a home-ice price bias?) |
-| `market_favorite` | 424 | +2.1% | -6% to +10% | 61% | -2.10% | CONTROL: flat $10 on the market favourite (no skill; shows what the bookmaker margin costs) |
-| `no_guard` | 27 | -37.0% | -74% to +5% | 26% | -1.67% | Live policy without the early-season guard (does the guard help?) |
-| `no_shrink` | 53 | -21.8% | -50% to +8% | 38% | -2.35% | Live policy trusting the raw model fully (no shrinkage toward the market) |
-| `over_edge` | 86 | -9.7% | -29% to +10% | 48% | - | Goals model: $10 on the Over only, when it has a 2%+ edge |
-| `parlay_favorites_control` | 50 | +1.5% | -47% to +54% | 24% | - |  |
+| `always_over` | 414 | -4.8% | -14% to +4% | 50% | - | CONTROL: flat $10 on the Over of every game (no skill; shows what totals vig plus base rate cost) |
+| `always_under` | 369 | -0.4% | -11% to +10% | 51% | - | CONTROL: flat $10 on the Under of every game (no skill; the mirror of always_over) |
+| `ast_edge` | 158 | -8.6% | -21% to +5% | 56% | - |  |
+| `ast_over_control` | 159 | +7.8% | -7% to +23% | 56% | - |  |
+| `ast_over_edge` | 130 | -17.9% | -41% to +10% | 28% | - |  |
+| `ast_under_edge` | 157 | -9.4% | -21% to +3% | 60% | - |  |
+| `edge_1pct` | 56 | -25.1% | -52% to +5% | 34% | -1.36% | Live policy at a 1% raw-edge threshold instead of 3% |
+| `every_game` | 430 | -3.0% | -11% to +5% | 58% | -2.08% | $10 on the model's preferred side of EVERY game with fresh odds, no edge filter, even at a negative edge |
+| `every_puckline` | 429 | -3.5% | -11% to +4% | 63% | - | Goals model: $10 on its puck-line side of EVERY game with fresh spread odds, no edge filter |
+| `every_total` | 414 | -5.6% | -15% to +4% | 49% | - | Goals model: $10 on its over/under side of EVERY game with fresh totals odds, no edge filter |
+| `flat_model_side` | 430 | -14.8% | -25% to -4% | 40% | -2.66% | $10 on every game where the model sees any positive edge |
+| `goal_control` | 160 | +0.9% | -20% to +24% | 36% | - |  |
+| `goal_edge` | 99 | -12.7% | -56% to +38% | 14% | - |  |
+| `home_ml_control` | 383 | -6.7% | -16% to +3% | 51% | -2.59% | CONTROL: flat $10 on the HOME team's moneyline in every game (no skill; is there a home-ice price bias?) |
+| `market_favorite` | 430 | +2.3% | -6% to +10% | 61% | -2.12% | CONTROL: flat $10 on the market favourite (no skill; shows what the bookmaker margin costs) |
+| `no_guard` | 29 | -41.3% | -76% to -3% | 24% | -1.60% | Live policy without the early-season guard (does the guard help?) |
+| `no_shrink` | 56 | -22.6% | -48% to +6% | 38% | -2.44% | Live policy trusting the raw model fully (no shrinkage toward the market) |
+| `over_edge` | 87 | -10.8% | -31% to +9% | 47% | - | Goals model: $10 on the Over only, when it has a 2%+ edge |
+| `parlay_favorites_control` | 51 | -0.5% | -49% to +53% | 24% | - |  |
 | `parlay_players3` | 29 | -70.3% | -100% to -11% | 3% | - |  |
-| `parlay_top2` | 50 | -65.0% | -94% to -26% | 8% | - |  |
-| `parlay_top3` | 50 | -93.8% | -100% to -81% | 2% | - |  |
-| `pts_edge` | 294 | -18.9% | -30% to -8% | 43% | - |  |
+| `parlay_top2` | 51 | -52.5% | -90% to -10% | 10% | - |  |
+| `parlay_top3` | 51 | -93.9% | -100% to -82% | 2% | - |  |
+| `pts_edge` | 294 | -18.9% | -29% to -8% | 43% | - |  |
 | `pts_over_control` | 299 | -0.1% | -10% to +11% | 58% | - |  |
-| `pts_over_edge` | 252 | -21.2% | -35% to -7% | 36% | - |  |
-| `pts_under_edge` | 289 | -10.3% | -20% to +0% | 49% | - |  |
-| `puckline_dog_control` | 376 | -3.1% | -11% to +5% | 63% | - | CONTROL: flat $10 on the +1.5 underdog of every game (no skill; what the puck-line vig costs) |
-| `puckline_dog_edge` | 126 | -1.5% | -15% to +12% | 63% | - | Goals model: $10 on the +1.5 underdog side of the puck line, when it has a 2%+ edge |
-| `puckline_edge` | 179 | -8.2% | -23% to +7% | 49% | - | Goals model: $10 on the puck-line side with a 3%+ raw edge vs the market (experimental market) |
-| `puckline_fav_edge` | 90 | -19.5% | -44% to +6% | 30% | - | Goals model: $10 on the -1.5 favourite side of the puck line, when it has a 2%+ edge |
-| `sog_edge` | 349 | -5.5% | -15% to +5% | 50% | - |  |
+| `pts_over_edge` | 252 | -21.2% | -34% to -8% | 36% | - |  |
+| `pts_under_edge` | 289 | -10.3% | -21% to +0% | 49% | - |  |
+| `puckline_dog_control` | 382 | -2.6% | -11% to +5% | 63% | - | CONTROL: flat $10 on the +1.5 underdog of every game (no skill; what the puck-line vig costs) |
+| `puckline_dog_edge` | 128 | -0.3% | -13% to +13% | 63% | - | Goals model: $10 on the +1.5 underdog side of the puck line, when it has a 2%+ edge |
+| `puckline_edge` | 183 | -7.0% | -22% to +7% | 50% | - | Goals model: $10 on the puck-line side with a 3%+ raw edge vs the market (experimental market) |
+| `puckline_fav_edge` | 93 | -19.6% | -43% to +7% | 30% | - | Goals model: $10 on the -1.5 favourite side of the puck line, when it has a 2%+ edge |
+| `sog_edge` | 349 | -5.5% | -15% to +4% | 50% | - |  |
 | `sog_over_control` | 352 | +1.7% | -9% to +13% | 51% | - |  |
-| `sog_over_edge` | 256 | -12.9% | -26% to -1% | 45% | - |  |
+| `sog_over_edge` | 256 | -12.9% | -25% to -1% | 45% | - |  |
 | `sog_under_edge` | 308 | -5.6% | -16% to +5% | 51% | - |  |
-| `totals_edge` | 239 | -6.8% | -19% to +6% | 48% | - | Goals model: $10 on the over/under side with a 3%+ raw edge vs the market (experimental market) |
-| `under_edge` | 169 | -3.8% | -18% to +11% | 49% | - | Goals model: $10 on the Under only, when it has a 2%+ edge (are we better at low-scoring games?) |
-| `underdog_ml` | 197 | -22.0% | -38% to -5% | 32% | -2.83% | $10 on the moneyline UNDERDOG, only when the model rates it 2%+ better than the market does |
-| `underdog_ml_control` | 377 | -10.1% | -22% to +2% | 38% | -2.82% | CONTROL: flat $10 on the moneyline underdog of every game (no skill) |
+| `totals_edge` | 241 | -6.7% | -19% to +6% | 48% | - | Goals model: $10 on the over/under side with a 3%+ raw edge vs the market (experimental market) |
+| `under_edge` | 171 | -3.8% | -19% to +10% | 49% | - | Goals model: $10 on the Under only, when it has a 2%+ edge (are we better at low-scoring games?) |
+| `underdog_ml` | 201 | -21.8% | -38% to -5% | 32% | -2.81% | $10 on the moneyline UNDERDOG, only when the model rates it 2%+ better than the market does |
+| `underdog_ml_control` | 383 | -10.1% | -22% to +2% | 38% | -2.80% | CONTROL: flat $10 on the moneyline underdog of every game (no skill) |
 
 ### Today's fake bets on every game (pretend money, NOT recommendations)
 
 | Game | Type | Pretend pick | Pretend stake | Price | Model | Market |
 |---|---|---|---|---|---|---|
-| OTT @ NSH | Moneyline | OTT moneyline | $10.00 | 1.74 | 52.4% | 56.2% |
-| CAR @ NYR | Moneyline | CAR moneyline | $10.00 | 1.49 | 61.9% | 65.5% |
-| CBJ @ PIT | Moneyline | PIT moneyline | $10.00 | 1.92 | 55.7% | 51.2% |
-| PHI @ TOR | Moneyline | PHI moneyline | $10.00 | 2.20 | 51.7% | 44.5% |
-| CHI @ WPG | Moneyline | WPG moneyline | $10.00 | 1.38 | 64.8% | 71.5% |
-| MTL @ UTA | Moneyline | UTA moneyline | $10.00 | 1.91 | 55.7% | 50.3% |
-| OTT @ NSH | Total | Over 5.5 | $10.00 | 1.81 | 58.5% | 53.8% |
-| CAR @ NYR | Total | Over 6 | $10.00 | 1.88 | 52.8% | 51.5% |
-| CBJ @ PIT | Total | Under 6.5 | $10.00 | 1.83 | 55.4% | 52.7% |
-| PHI @ TOR | Total | Over 6 | $10.00 | 1.91 | 51.8% | 50.9% |
-| CHI @ WPG | Total | Over 6 | $10.00 | 1.83 | 51.8% | 52.5% |
-| MTL @ UTA | Total | Under 6.5 | $10.00 | 1.94 | 55.3% | 49.5% |
-| OTT @ NSH | Puck line | NSH +1.5 | $10.00 | 1.48 | 65.5% | 66.9% |
-| CAR @ NYR | Puck line | NYR +1.5 | $10.00 | 1.71 | 52.4% | 57.4% |
-| CBJ @ PIT | Puck line | CBJ +1.5 | $10.00 | 1.41 | 66.9% | 69.5% |
-| PHI @ TOR | Puck line | PHI +1.5 | $10.00 | 1.48 | 72.0% | 66.6% |
-| CHI @ WPG | Puck line | CHI +1.5 | $10.00 | 1.95 | 59.4% | 50.2% |
-| MTL @ UTA | Puck line | MTL +1.5 | $10.00 | 1.40 | 66.3% | 70.3% |
+| CGY @ DET | Moneyline | DET moneyline | $10.00 | 1.67 | 59.1% | 58.6% |
+| FLA @ NYI | Moneyline | FLA moneyline | $10.00 | 1.75 | 54.4% | 55.5% |
+| VAN @ WSH | Moneyline | WSH moneyline | $10.00 | 1.32 | 67.5% | 74.4% |
+| SJS @ NJD | Moneyline | NJD moneyline | $10.00 | 1.38 | 66.2% | 70.8% |
+| COL @ BOS | Moneyline | COL moneyline | $10.00 | 1.85 | 50.8% | 53.5% |
+| BUF @ EDM | Moneyline | EDM moneyline | $10.00 | 1.70 | 55.2% | 57.4% |
+| DAL @ SEA | Moneyline | DAL moneyline | $10.00 | 1.60 | 58.6% | 61.7% |
+| MIN @ ANA | Moneyline | MIN moneyline | $10.00 | 1.65 | 58.9% | 59.3% |
+| VGK @ LAK | Moneyline | VGK moneyline | $10.00 | 1.80 | 50.6% | 53.6% |
 
-Total pretend stake $180.00. Settled results feed the `every_*` rows above; real bets follow the normal policy only.
+Total pretend stake $90.00. Settled results feed the `every_*` rows above; real bets follow the normal policy only.
 
 ---
 > **Disclaimer.** This is a research and educational project. No model guarantees profit, and past or back-tested results do not predict future results. Sports betting carries a real risk of loss; only stake money you can afford to lose, and check that betting is legal where you live. Nothing here is financial advice.
