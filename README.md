@@ -11,7 +11,7 @@ Updated automatically every day. Most days the honest answer is "no bet".
 
 ### Today's picks: 2026-12-01
 
-**9 game(s) · 0 recommended bet(s)** · morning run · model health **WARN** · updated 2026-12-01 13:05 UTC
+**9 game(s) · 1 recommended bet(s)** · late run · model health **WARN** · updated 2026-12-01 21:07 UTC
 
 | | |
 |---|---|
@@ -23,17 +23,15 @@ Updated automatically every day. Most days the honest answer is "no bet".
 
 | Game | Model: home win | Market (no-vig) | Decision |
 |---|---|---|---|
-| CGY @ DET | 59.1% | 58.6% | no bet |
-| FLA @ NYI | 45.6% | 44.5% | no bet |
-| VAN @ WSH | 67.5% | 74.4% | no bet |
-| SJS @ NJD | 66.2% | 70.8% | no bet |
-| COL @ BOS | 49.2% | 46.5% | no bet |
-| BUF @ EDM | 55.2% | 57.4% | no bet |
-| DAL @ SEA | 41.4% | 38.3% | no bet |
-| MIN @ ANA | 41.1% | 40.7% | no bet |
-| VGK @ LAK | 49.4% | 46.4% | no bet |
-
-*No bets today is normal: the model only bets when it sees a sizeable edge over the market.*
+| CGY @ DET | 59.1% | 57.2% | no bet |
+| FLA @ NYI | 45.6% | 45.5% | no bet |
+| VAN @ WSH | 67.5% | 76.6% | no bet |
+| SJS @ NJD | 66.2% | 71.7% | no bet |
+| COL @ BOS | 49.2% | 47.4% | no bet |
+| BUF @ EDM | 55.2% | 56.6% | no bet |
+| DAL @ SEA | 41.4% | 36.6% | **BET SEA** $1.64 |
+| MIN @ ANA | 41.1% | 40.4% | no bet |
+| VGK @ LAK | 49.4% | 46.6% | no bet |
 
 *Research and educational project; no guarantee of profit. The numbers above are not betting advice.*
 
