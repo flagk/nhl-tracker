@@ -11,7 +11,7 @@ Updated automatically every day. Most days the honest answer is "no bet".
 
 ### Today's picks: 2026-12-02
 
-**3 game(s) · 0 recommended bet(s)** · morning run · model health **WARN** · updated 2026-12-02 13:06 UTC
+**3 game(s) · 0 recommended bet(s)** · late run · model health **WARN** · updated 2026-12-02 21:37 UTC
 
 | | |
 |---|---|
@@ -23,8 +23,8 @@ Updated automatically every day. Most days the honest answer is "no bet".
 
 | Game | Model: home win | Market (no-vig) | Decision |
 |---|---|---|---|
-| TBL @ MTL | 47.7% | 55.5% | no bet |
-| PIT @ STL | 52.8% | 55.6% | no bet |
+| TBL @ MTL | 47.7% | 56.5% | no bet |
+| PIT @ STL | 52.8% | 55.7% | no bet |
 | WPG @ UTA | 59.1% | 54.5% | no bet |
 
 *No bets today is normal: the model only bets when it sees a sizeable edge over the market.*
