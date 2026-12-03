@@ -15,7 +15,7 @@ Every recommendation is logged **before** its game and settled afterwards; passe
 
 | Date | Games | Bets | Staked | Profit | ROI | Pending | Links |
 |---|---|---|---|---|---|---|---|
-| 2026-12-03 | 12 | 1 | - | - | - | 1 | [report](daily/2026-12-03-morning.md) · [page](../site/archive/2026-12-03.html) |
+| 2026-12-03 | 12 | 1 | - | - | - | 1 | [report](daily/2026-12-03-late.md) · [page](../site/archive/2026-12-03.html) |
 | 2026-12-02 | 3 | 0 | - | - | - | - | [report](daily/2026-12-02-late.md) · [page](../site/archive/2026-12-02.html) |
 | 2026-12-01 | 9 | 1 | $1.64 | $-1.64 | -100.0% | - | [report](daily/2026-12-01-late.md) · [page](../site/archive/2026-12-01.html) |
 | 2026-11-30 | 6 | 2 | $5.02 | $-5.02 | -100.0% | - | [report](daily/2026-11-30-late.md) · [page](../site/archive/2026-11-30.html) |
@@ -83,7 +83,7 @@ Every recommendation is logged **before** its game and settled afterwards; passe
 
 | Date | Game | Pick | Price | Stake | Edge | Result | Profit | CLV |
 |---|---|---|---|---|---|---|---|---|
-| 2026-12-03 | UTA @ VGK | UTA | 2.60 | $1.57 | +4.8% | pending | - | - |
+| 2026-12-03 | UTA @ VGK | UTA | 2.60 | $1.95 | +4.7% | pending | - | - |
 | 2026-12-01 | DAL @ SEA | SEA | 2.66 | $1.64 | +4.9% | lost | $-1.64 | -5.6% |
 | 2026-11-30 | CBJ @ PIT | PIT | 1.92 | $2.89 | +4.5% | lost | $-2.89 | +0.8% |
 | 2026-11-30 | PHI @ TOR | PHI | 2.20 | $2.13 | +7.2% | lost | $-2.13 | -2.1% |
