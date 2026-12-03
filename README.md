@@ -9,9 +9,9 @@ Updated automatically every day. Most days the honest answer is "no bet".
 
 <!-- PICKS:START -->
 
-### Today's picks: 2026-12-02
+### Today's picks: 2026-12-03
 
-**3 game(s) · 0 recommended bet(s)** · late run · model health **WARN** · updated 2026-12-02 21:37 UTC
+**12 game(s) · 1 recommended bet(s)** · morning run · model health **WARN** · updated 2026-12-03 13:06 UTC
 
 | | |
 |---|---|
@@ -23,11 +23,18 @@ Updated automatically every day. Most days the honest answer is "no bet".
 
 | Game | Model: home win | Market (no-vig) | Decision |
 |---|---|---|---|
-| TBL @ MTL | 47.7% | 56.5% | no bet |
-| PIT @ STL | 52.8% | 55.7% | no bet |
-| WPG @ UTA | 59.1% | 54.5% | no bet |
-
-*No bets today is normal: the model only bets when it sees a sizeable edge over the market.*
+| FLA @ TOR | 44.3% | 41.2% | no bet |
+| NJD @ OTT | 53.1% | 55.4% | no bet |
+| COL @ DET | 42.9% | 41.9% | no bet |
+| SJS @ NYR | 61.9% | 62.2% | no bet |
+| CBJ @ CAR | 70.2% | 74.1% | no bet |
+| NYI @ PHI | 56.0% | 50.5% | no bet |
+| CHI @ NSH | 61.6% | 66.6% | no bet |
+| BUF @ CGY | 46.1% | 41.6% | no bet |
+| WSH @ EDM | 52.6% | 52.1% | no bet |
+| DAL @ SEA | 39.4% | 36.3% | no bet |
+| UTA @ VGK | 57.8% | 62.6% | **BET UTA** $1.57 |
+| MIN @ LAK | 43.9% | 44.0% | no bet |
 
 *Research and educational project; no guarantee of profit. The numbers above are not betting advice.*
 
