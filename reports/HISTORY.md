@@ -6,16 +6,17 @@ Every recommendation is logged **before** its game and settled afterwards; passe
 
 ## Overall
 
-- Games with a logged recommendation and a result: **442** (bet on 15; passed on 97%)
-- Bets: staked $39.70 · profit $-34.82 · **ROI -87.7%** · win rate 6.7%
-- **Closing-line value**: -2.11% per $1 (95% CI -3.28% to -0.77%), beat the close on 13% of 15 bets
+- Games with a logged recommendation and a result: **454** (bet on 16; passed on 96%)
+- Bets: staked $41.65 · profit $-36.77 · **ROI -88.3%** · win rate 6.2%
+- **Closing-line value**: -2.23% per $1 (95% CI -3.34% to -0.93%), beat the close on 12% of 16 bets
 - ⚠️ Far too few bets to separate skill from luck (about 6,900 would be needed to detect a true 3% ROI). Closing-line value converges much faster.
 
 ## By day
 
 | Date | Games | Bets | Staked | Profit | ROI | Pending | Links |
 |---|---|---|---|---|---|---|---|
-| 2026-12-03 | 12 | 1 | - | - | - | 1 | [report](daily/2026-12-03-late.md) · [page](../site/archive/2026-12-03.html) |
+| 2026-12-04 | 4 | 0 | - | - | - | - | [report](daily/2026-12-04-morning.md) · [page](../site/archive/2026-12-04.html) |
+| 2026-12-03 | 12 | 1 | $1.95 | $-1.95 | -100.0% | - | [report](daily/2026-12-03-late.md) · [page](../site/archive/2026-12-03.html) |
 | 2026-12-02 | 3 | 0 | - | - | - | - | [report](daily/2026-12-02-late.md) · [page](../site/archive/2026-12-02.html) |
 | 2026-12-01 | 9 | 1 | $1.64 | $-1.64 | -100.0% | - | [report](daily/2026-12-01-late.md) · [page](../site/archive/2026-12-01.html) |
 | 2026-11-30 | 6 | 2 | $5.02 | $-5.02 | -100.0% | - | [report](daily/2026-11-30-late.md) · [page](../site/archive/2026-11-30.html) |
@@ -83,7 +84,7 @@ Every recommendation is logged **before** its game and settled afterwards; passe
 
 | Date | Game | Pick | Price | Stake | Edge | Result | Profit | CLV |
 |---|---|---|---|---|---|---|---|---|
-| 2026-12-03 | UTA @ VGK | UTA | 2.60 | $1.95 | +4.7% | pending | - | - |
+| 2026-12-03 | UTA @ VGK | UTA | 2.60 | $1.95 | +4.7% | lost | $-1.95 | -4.0% |
 | 2026-12-01 | DAL @ SEA | SEA | 2.66 | $1.64 | +4.9% | lost | $-1.64 | -5.6% |
 | 2026-11-30 | CBJ @ PIT | PIT | 1.92 | $2.89 | +4.5% | lost | $-2.89 | +0.8% |
 | 2026-11-30 | PHI @ TOR | PHI | 2.20 | $2.13 | +7.2% | lost | $-2.13 | -2.1% |
