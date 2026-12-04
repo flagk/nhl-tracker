@@ -11,7 +11,7 @@ Updated automatically every day. Most days the honest answer is "no bet".
 
 ### Today's picks: 2026-12-04
 
-**4 game(s) · 0 recommended bet(s)** · morning run · model health **WARN** · updated 2026-12-04 13:06 UTC
+**4 game(s) · 1 recommended bet(s)** · late run · model health **WARN** · updated 2026-12-04 21:09 UTC
 
 | | |
 |---|---|
@@ -23,12 +23,10 @@ Updated automatically every day. Most days the honest answer is "no bet".
 
 | Game | Model: home win | Market (no-vig) | Decision |
 |---|---|---|---|
-| SJS @ NYI | 58.9% | 61.9% | no bet |
-| CHI @ STL | 68.0% | 71.9% | no bet |
-| BUF @ VAN | 43.8% | 34.4% | no bet |
-| SEA @ ANA | 63.1% | 63.9% | no bet |
-
-*No bets today is normal: the model only bets when it sees a sizeable edge over the market.*
+| SJS @ NYI | 58.9% | 59.8% | no bet |
+| CHI @ STL | 68.0% | 71.8% | no bet |
+| BUF @ VAN | 43.8% | 36.5% | **BET VAN** $2.35 |
+| SEA @ ANA | 63.1% | 64.6% | no bet |
 
 *Research and educational project; no guarantee of profit. The numbers above are not betting advice.*
 
