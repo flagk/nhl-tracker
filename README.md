@@ -11,7 +11,7 @@ Updated automatically every day. Most days the honest answer is "no bet".
 
 ### Today's picks: 2026-12-05
 
-**12 game(s) · 1 recommended bet(s)** · morning run · model health **WARN** · updated 2026-12-05 13:08 UTC
+**12 game(s) · 1 recommended bet(s)** · late run · model health **WARN** · updated 2026-12-05 15:07 UTC
 
 | | |
 |---|---|
@@ -23,18 +23,18 @@ Updated automatically every day. Most days the honest answer is "no bet".
 
 | Game | Model: home win | Market (no-vig) | Decision |
 |---|---|---|---|
-| DET @ BOS | 56.2% | 60.4% | no bet |
-| FLA @ MTL | 50.1% | 50.3% | no bet |
-| CBJ @ NSH | 53.8% | 54.7% | no bet |
-| NJD @ PIT | 45.7% | 42.9% | no bet |
-| WSH @ CGY | 45.4% | 40.4% | **BET CGY** $2.20 |
-| TBL @ OTT | 50.4% | 53.5% | no bet |
+| DET @ BOS | 56.2% | 60.0% | no bet |
+| FLA @ MTL | 50.1% | 50.5% | no bet |
+| CBJ @ NSH | 53.8% | 54.8% | no bet |
+| NJD @ PIT | 45.7% | 42.7% | no bet |
+| WSH @ CGY | 45.4% | 39.9% | **BET CGY** $5.64 |
+| TBL @ OTT | 50.4% | 53.8% | no bet |
 | COL @ NYR | 45.5% | 43.1% | no bet |
 | TOR @ CAR | 70.6% | 72.2% | no bet |
-| WPG @ VGK | 58.4% | 59.3% | no bet |
-| PHI @ MIN | 60.7% | 67.1% | no bet |
+| WPG @ VGK | 58.4% | 59.6% | no bet |
+| PHI @ MIN | 60.7% | 66.9% | no bet |
 | UTA @ LAK | 49.9% | 50.9% | no bet |
-| DAL @ VAN | 29.8% | 24.0% | no bet |
+| DAL @ VAN | 29.8% | 23.5% | no bet |
 
 *Research and educational project; no guarantee of profit. The numbers above are not betting advice.*
 
