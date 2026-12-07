@@ -15,7 +15,7 @@ Every recommendation is logged **before** its game and settled afterwards; passe
 
 | Date | Games | Bets | Staked | Profit | ROI | Pending | Links |
 |---|---|---|---|---|---|---|---|
-| 2026-12-07 | 4 | 0 | - | - | - | - | [report](daily/2026-12-07-morning.md) · [page](../site/archive/2026-12-07.html) |
+| 2026-12-07 | 4 | 1 | - | - | - | 1 | [report](daily/2026-12-07-late.md) · [page](../site/archive/2026-12-07.html) |
 | 2026-12-06 | 6 | 0 | - | - | - | - | [report](daily/2026-12-06-late.md) · [page](../site/archive/2026-12-06.html) |
 | 2026-12-05 | 12 | 1 | $5.64 | $-5.64 | -100.0% | - | [report](daily/2026-12-05-late.md) · [page](../site/archive/2026-12-05.html) |
 | 2026-12-04 | 4 | 1 | $2.35 | $-2.35 | -100.0% | - | [report](daily/2026-12-04-late.md) · [page](../site/archive/2026-12-04.html) |
@@ -87,6 +87,7 @@ Every recommendation is logged **before** its game and settled afterwards; passe
 
 | Date | Game | Pick | Price | Stake | Edge | Result | Profit | CLV |
 |---|---|---|---|---|---|---|---|---|
+| 2026-12-07 | NJD @ NYR | NYR | 2.36 | $2.05 | +5.7% | pending | - | - |
 | 2026-12-05 | WSH @ CGY | CGY | 2.50 | $5.64 | +5.5% | lost | $-5.64 | +0.3% |
 | 2026-12-04 | BUF @ VAN | VAN | 2.68 | $2.35 | +7.4% | lost | $-2.35 | -1.9% |
 | 2026-12-03 | UTA @ VGK | UTA | 2.60 | $1.95 | +4.7% | lost | $-1.95 | -4.0% |

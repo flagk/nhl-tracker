@@ -11,7 +11,7 @@ Updated automatically every day. Most days the honest answer is "no bet".
 
 ### Today's picks: 2026-12-07
 
-**4 game(s) · 0 recommended bet(s)** · morning run · model health **WARN** · updated 2026-12-07 13:04 UTC
+**4 game(s) · 1 recommended bet(s)** · late run · model health **WARN** · updated 2026-12-07 15:07 UTC
 
 | | |
 |---|---|
@@ -23,12 +23,10 @@ Updated automatically every day. Most days the honest answer is "no bet".
 
 | Game | Model: home win | Market (no-vig) | Decision |
 |---|---|---|---|
-| COL @ NYI | 39.7% | 41.2% | no bet |
-| CBJ @ TBL | 61.4% | 58.1% | no bet |
-| NJD @ NYR | 47.1% | 41.2% | no bet |
-| WSH @ VAN | 37.4% | 27.4% | no bet |
-
-*No bets today is normal: the model only bets when it sees a sizeable edge over the market.*
+| COL @ NYI | 39.7% | 41.0% | no bet |
+| CBJ @ TBL | 61.4% | 57.4% | no bet |
+| NJD @ NYR | 47.1% | 41.4% | **BET NYR** $2.05 |
+| WSH @ VAN | 37.4% | 27.3% | no bet |
 
 *Research and educational project; no guarantee of profit. The numbers above are not betting advice.*
 
