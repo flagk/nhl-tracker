@@ -6,16 +6,17 @@ Every recommendation is logged **before** its game and settled afterwards; passe
 
 ## Overall
 
-- Games with a logged recommendation and a result: **476** (bet on 18; passed on 96%)
-- Bets: staked $49.64 · profit $-44.76 · **ROI -90.2%** · win rate 5.6%
-- **Closing-line value**: -2.07% per $1 (95% CI -3.10% to -0.90%), beat the close on 17% of 18 bets
+- Games with a logged recommendation and a result: **480** (bet on 19; passed on 96%)
+- Bets: staked $51.69 · profit $-46.81 · **ROI -90.6%** · win rate 5.3%
+- **Closing-line value**: -1.95% per $1 (95% CI -3.00% to -0.87%), beat the close on 21% of 19 bets
 - ⚠️ Far too few bets to separate skill from luck (about 6,900 would be needed to detect a true 3% ROI). Closing-line value converges much faster.
 
 ## By day
 
 | Date | Games | Bets | Staked | Profit | ROI | Pending | Links |
 |---|---|---|---|---|---|---|---|
-| 2026-12-07 | 4 | 1 | - | - | - | 1 | [report](daily/2026-12-07-late.md) · [page](../site/archive/2026-12-07.html) |
+| 2026-12-08 | 10 | 0 | - | - | - | - | [report](daily/2026-12-08-morning.md) · [page](../site/archive/2026-12-08.html) |
+| 2026-12-07 | 4 | 1 | $2.05 | $-2.05 | -100.0% | - | [report](daily/2026-12-07-late.md) · [page](../site/archive/2026-12-07.html) |
 | 2026-12-06 | 6 | 0 | - | - | - | - | [report](daily/2026-12-06-late.md) · [page](../site/archive/2026-12-06.html) |
 | 2026-12-05 | 12 | 1 | $5.64 | $-5.64 | -100.0% | - | [report](daily/2026-12-05-late.md) · [page](../site/archive/2026-12-05.html) |
 | 2026-12-04 | 4 | 1 | $2.35 | $-2.35 | -100.0% | - | [report](daily/2026-12-04-late.md) · [page](../site/archive/2026-12-04.html) |
@@ -87,7 +88,7 @@ Every recommendation is logged **before** its game and settled afterwards; passe
 
 | Date | Game | Pick | Price | Stake | Edge | Result | Profit | CLV |
 |---|---|---|---|---|---|---|---|---|
-| 2026-12-07 | NJD @ NYR | NYR | 2.36 | $2.05 | +5.7% | pending | - | - |
+| 2026-12-07 | NJD @ NYR | NYR | 2.36 | $2.05 | +5.7% | lost | $-2.05 | +0.2% |
 | 2026-12-05 | WSH @ CGY | CGY | 2.50 | $5.64 | +5.5% | lost | $-5.64 | +0.3% |
 | 2026-12-04 | BUF @ VAN | VAN | 2.68 | $2.35 | +7.4% | lost | $-2.35 | -1.9% |
 | 2026-12-03 | UTA @ VGK | UTA | 2.60 | $1.95 | +4.7% | lost | $-1.95 | -4.0% |
@@ -101,8 +102,8 @@ Every recommendation is logged **before** its game and settled afterwards; passe
 | 2026-11-09 | NYR @ EDM | NYR | 2.47 | $2.94 | +5.0% | lost | $-2.94 | -1.3% |
 | 2026-11-07 | DET @ COL | DET | 2.95 | $2.58 | +7.4% | lost | $-2.58 | -2.5% |
 | 2026-11-05 | CAR @ NYI | NYI | 2.71 | $1.62 | +6.8% | lost | $-1.62 | -4.5% |
-| 2026-10-31 | STL @ DET | DET | 2.04 | $3.25 | +7.2% | lost | $-3.25 | +4.5% |
 | 2026-10-31 | TOR @ VAN | VAN | 2.60 | $1.76 | +7.6% | lost | $-1.76 | -4.8% |
+| 2026-10-31 | STL @ DET | DET | 2.04 | $3.25 | +7.2% | lost | $-3.25 | +4.5% |
 | 2026-10-29 | NYI @ MIN | NYI | 2.68 | $1.82 | +4.3% | won | $+3.06 | -3.2% |
 | 2026-10-27 | MTL @ STL | STL | 2.03 | $4.75 | +5.4% | lost | $-4.75 | -1.8% |
 | 2026-10-25 | MIN @ VAN | VAN | 2.71 | $2.34 | +5.1% | lost | $-2.34 | -4.4% |
