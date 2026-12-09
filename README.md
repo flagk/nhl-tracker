@@ -11,7 +11,7 @@ Updated automatically every day. Most days the honest answer is "no bet".
 
 ### Today's picks: 2026-12-09
 
-**3 game(s) · 0 recommended bet(s)** · morning run · model health **WARN** · updated 2026-12-09 13:05 UTC
+**3 game(s) · 0 recommended bet(s)** · late run · model health **WARN** · updated 2026-12-09 21:07 UTC
 
 | | |
 |---|---|
@@ -23,9 +23,9 @@ Updated automatically every day. Most days the honest answer is "no bet".
 
 | Game | Model: home win | Market (no-vig) | Decision |
 |---|---|---|---|
-| DET @ NJD | 59.5% | 66.9% | no bet |
-| TOR @ DAL | 62.6% | 63.5% | no bet |
-| SJS @ LAK | 64.4% | 66.0% | no bet |
+| DET @ NJD | 59.5% | 64.3% | no bet |
+| TOR @ DAL | 62.6% | 62.9% | no bet |
+| SJS @ LAK | 64.4% | 66.4% | no bet |
 
 *No bets today is normal: the model only bets when it sees a sizeable edge over the market.*
 

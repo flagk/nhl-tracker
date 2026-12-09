@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-09T13:05:15+00:00",
+ "generated_at": "2026-12-09T21:06:46+00:00",
  "public_safe": true,
  "date": "2026-12-09",
- "run_type": "morning",
+ "run_type": "late",
  "notes": [],
  "model": {
   "version": "20261208-db4983",
@@ -127,10 +127,22 @@
  },
  "odds": {
   "enabled": true,
-  "captured_at": "2026-12-09T13:04:12+00:00",
+  "captured_at": "2026-12-09T21:03:39+00:00",
   "stale": false,
-  "remaining": 358,
-  "source": "live"
+  "remaining": 355,
+  "source": "live",
+  "props": {
+   "games": 3,
+   "markets": [
+    "player_assists",
+    "player_goal_scorer_anytime",
+    "player_points",
+    "player_shots_on_goal"
+   ],
+   "credits": 10,
+   "skipped_for_budget": 2,
+   "note": "Some player prices were skipped to make the monthly odds credits last."
+  }
  },
  "policy": {
   "bankroll": 953.1876,
@@ -159,48 +171,1426 @@
    ],
    "model_side": "home",
    "odds_stale": false,
-   "odds_captured_at": "2026-12-09T13:04:12+00:00",
+   "odds_captured_at": "2026-12-09T21:03:39+00:00",
    "sides": {
     "home": {
      "team": "NJD",
      "p_model": 0.5945176979781019,
-     "p_market": 0.6694881611433984,
-     "p_adj": 0.6548527504675031,
-     "edge": -0.07497046316529643,
-     "ev": -0.04391498431744545,
+     "p_market": 0.6427616298660748,
+     "p_adj": 0.6281113700800657,
+     "edge": -0.048243931887972824,
+     "ev": -0.03898960377749949,
      "kelly_full": 0.0,
      "best_book": null,
-     "best_decimal": 1.46,
+     "best_decimal": 1.53,
      "books": {},
      "fails": [
-      "edge -7.5% below the 4% minimum (starting goalie unconfirmed)"
+      "edge -4.8% below the 4% minimum (starting goalie unconfirmed)"
      ],
      "qualifies": false
     },
     "away": {
      "team": "DET",
      "p_model": 0.40548230202189806,
-     "p_market": 0.3305118388566016,
-     "p_adj": 0.3451472495324969,
-     "edge": 0.07497046316529643,
-     "ev": -0.005975921346408786,
-     "kelly_full": 0.0,
+     "p_market": 0.35723837013392523,
+     "p_adj": 0.3718886299199344,
+     "edge": 0.048243931887972824,
+     "ev": 0.004099300783822923,
+     "kelly_full": 0.0024113534022487783,
      "best_book": null,
-     "best_decimal": 2.88,
+     "best_decimal": 2.7,
      "books": {},
      "fails": [
-      "expected value after shrinkage toward the market is only -0.6% (< 1%)"
+      "expected value after shrinkage toward the market is only +0.4% (< 1%)"
      ],
      "qualifies": false
     }
    },
-   "alt": [],
+   "alt": [
+    {
+     "market": "totals",
+     "side": "over",
+     "label": "Over 6",
+     "point": 6.0,
+     "p_model": 0.5268210277763083,
+     "p_market": 0.47435889466098885,
+     "p_push": 0.1257660210616631,
+     "edge": 0.0524621331153195,
+     "ev": 0.07913524669528393,
+     "best_decimal": 2.07,
+     "best_book": null,
+     "n_books": 6
+    },
+    {
+     "market": "totals",
+     "side": "under",
+     "label": "Under 6",
+     "point": 6.0,
+     "p_model": 0.47317897222369165,
+     "p_market": 0.5256411053390111,
+     "p_push": 0.1257660210616631,
+     "edge": -0.05246213311531944,
+     "ev": -0.1006726952970145,
+     "best_decimal": 1.87,
+     "best_book": null,
+     "n_books": 6
+    },
+    {
+     "market": "spreads",
+     "side": "home",
+     "label": "NJD -1.5",
+     "point": -1.5,
+     "p_model": 0.4071039295357901,
+     "p_market": 0.4211604653113035,
+     "p_push": 0.0,
+     "edge": -0.014056535775513412,
+     "ev": -0.06366096206768279,
+     "best_decimal": 2.3,
+     "best_book": null,
+     "n_books": 9
+    },
+    {
+     "market": "spreads",
+     "side": "away",
+     "label": "DET +1.5",
+     "point": 1.5,
+     "p_model": 0.5928960704642099,
+     "p_market": 0.5788395346886965,
+     "p_push": 0.0,
+     "edge": 0.014056535775513357,
+     "ev": -0.003934601620127431,
+     "best_decimal": 1.68,
+     "best_book": null,
+     "n_books": 9
+    }
+   ],
    "goals": {
     "lam_home": 3.4304756274438617,
     "lam_away": 2.7570900068863824,
     "exp_total": 6.293916928190637
    },
-   "props": [],
+   "props": [
+    {
+     "player_id": 8477429,
+     "name": "A. Copp",
+     "team": "DET",
+     "opp": "NJD",
+     "point": 0.5,
+     "lam": 0.3132878039894102,
+     "p_over": 0.2682456378709692,
+     "p_over_market": 0.16664765080744007,
+     "over_price": 6.0,
+     "under_price": 0.0,
+     "ev_over": 0.6094738272258153,
+     "ev_under": -1.0,
+     "edge_over": 0.10159798706352915,
+     "take": "over",
+     "best_side": "over",
+     "n_books": 5,
+     "n_prev": 220,
+     "history": [
+      {
+       "date": "2026-11-12",
+       "opp": "FLA",
+       "sog": 0,
+       "val": 0
+      },
+      {
+       "date": "2026-11-14",
+       "opp": "TBL",
+       "sog": 0,
+       "val": 0
+      },
+      {
+       "date": "2026-11-18",
+       "opp": "BOS",
+       "sog": 0,
+       "val": 0
+      },
+      {
+       "date": "2026-11-21",
+       "opp": "NYI",
+       "sog": 0,
+       "val": 0
+      },
+      {
+       "date": "2026-11-25",
+       "opp": "VAN",
+       "sog": 0,
+       "val": 0
+      },
+      {
+       "date": "2026-11-27",
+       "opp": "CBJ",
+       "sog": 0,
+       "val": 0
+      },
+      {
+       "date": "2026-11-28",
+       "opp": "NSH",
+       "sog": 1,
+       "val": 1
+      },
+      {
+       "date": "2026-12-01",
+       "opp": "CGY",
+       "sog": 0,
+       "val": 0
+      },
+      {
+       "date": "2026-12-03",
+       "opp": "COL",
+       "sog": 0,
+       "val": 0
+      },
+      {
+       "date": "2026-12-05",
+       "opp": "BOS",
+       "sog": 2,
+       "val": 2
+      }
+     ],
+     "avg_season": 0.20689655172413793,
+     "avg_l10": 0.3,
+     "hit_l10": 0.2,
+     "hit_l20": 0.2,
+     "stat": "goals",
+     "one_sided": true,
+     "captured_at": "2026-12-09T21:04:13+00:00"
+    },
+    {
+     "player_id": 8478399,
+     "name": "J. Siegenthaler",
+     "team": "NJD",
+     "opp": "DET",
+     "point": 0.5,
+     "lam": 0.08041397132513207,
+     "p_over": 0.07720611244376407,
+     "p_over_market": 0.06851546433734448,
+     "over_price": 20.0,
+     "under_price": 0.0,
+     "ev_over": 0.5441222488752816,
+     "ev_under": -1.0,
+     "edge_over": 0.00869064810641959,
+     "take": "over",
+     "best_side": "over",
+     "n_books": 3,
+     "n_prev": 203,
+     "history": [
+      {
+       "date": "2026-11-18",
+       "opp": "MTL",
+       "sog": 0,
+       "val": 0
+      },
+      {
+       "date": "2026-11-21",
+       "opp": "STL",
+       "sog": 0,
+       "val": 0
+      },
+      {
+       "date": "2026-11-23",
+       "opp": "CBJ",
+       "sog": 0,
+       "val": 0
+      },
+      {
+       "date": "2026-11-25",
+       "opp": "CBJ",
+       "sog": 0,
+       "val": 0
+      },
+      {
+       "date": "2026-11-27",
+       "opp": "CGY",
+       "sog": 0,
+       "val": 0
+      },
+      {
+       "date": "2026-11-28",
+       "opp": "WPG",
+       "sog": 0,
+       "val": 0
+      },
+      {
+       "date": "2026-12-01",
+       "opp": "SJS",
+       "sog": 0,
+       "val": 0
+      },
+      {
+       "date": "2026-12-03",
+       "opp": "OTT",
+       "sog": 0,
+       "val": 0
+      },
+      {
+       "date": "2026-12-05",
+       "opp": "PIT",
+       "sog": 0,
+       "val": 0
+      },
+      {
+       "date": "2026-12-07",
+       "opp": "NYR",
+       "sog": 1,
+       "val": 1
+      }
+     ],
+     "avg_season": 0.03225806451612903,
+     "avg_l10": 0.1,
+     "hit_l10": 0.1,
+     "hit_l20": 0.05,
+     "stat": "goals",
+     "one_sided": true,
+     "captured_at": "2026-12-09T21:04:13+00:00"
+    },
+    {
+     "player_id": 8477456,
+     "name": "J. Compher",
+     "team": "DET",
+     "opp": "NJD",
+     "point": 0.5,
+     "lam": 0.21159679372994367,
+     "p_over": 0.19034764992474007,
+     "p_over_market": 0.14464268784211615,
+     "over_price": 7.25,
+     "under_price": 0.0,
+     "ev_over": 0.38002046195436545,
+     "ev_under": -1.0,
+     "edge_over": 0.04570496208262392,
+     "take": "over",
+     "best_side": "over",
+     "n_books": 5,
+     "n_prev": 234,
+     "history": [
+      {
+       "date": "2026-11-12",
+       "opp": "FLA",
+       "sog": 1,
+       "val": 1
+      },
+      {
+       "date": "2026-11-14",
+       "opp": "TBL",
+       "sog": 0,
+       "val": 0
+      },
+      {
+       "date": "2026-11-18",
+       "opp": "BOS",
+       "sog": 0,
+       "val": 0
+      },
+      {
+       "date": "2026-11-21",
+       "opp": "NYI",
+       "sog": 0,
+       "val": 0
+      },
+      {
+       "date": "2026-11-25",
+       "opp": "VAN",
+       "sog": 1,
+       "val": 1
+      },
+      {
+       "date": "2026-11-27",
+       "opp": "CBJ",
+       "sog": 1,
+       "val": 1
+      },
+      {
+       "date": "2026-11-28",
+       "opp": "NSH",
+       "sog": 0,
+       "val": 0
+      },
+      {
+       "date": "2026-12-01",
+       "opp": "CGY",
+       "sog": 0,
+       "val": 0
+      },
+      {
+       "date": "2026-12-03",
+       "opp": "COL",
+       "sog": 0,
+       "val": 0
+      },
+      {
+       "date": "2026-12-05",
+       "opp": "BOS",
+       "sog": 0,
+       "val": 0
+      }
+     ],
+     "avg_season": 0.22727272727272727,
+     "avg_l10": 0.3,
+     "hit_l10": 0.3,
+     "hit_l20": 0.25,
+     "stat": "goals",
+     "one_sided": true,
+     "captured_at": "2026-12-09T21:04:13+00:00"
+    },
+    {
+     "player_id": 8475279,
+     "name": "B. Chiarot",
+     "team": "DET",
+     "opp": "NJD",
+     "point": 0.5,
+     "lam": 0.0620771900189059,
+     "p_over": 0.060153472918277884,
+     "p_over_market": 0.059681915068043934,
+     "over_price": 20.0,
+     "under_price": 0.0,
+     "ev_over": 0.20306945836555756,
+     "ev_under": -1.0,
+     "edge_over": 0.00047155785023395014,
+     "take": "over",
+     "best_side": "over",
+     "n_books": 5,
+     "n_prev": 246,
+     "history": [
+      {
+       "date": "2026-11-12",
+       "opp": "FLA",
+       "sog": 0,
+       "val": 0
+      },
+      {
+       "date": "2026-11-14",
+       "opp": "TBL",
+       "sog": 0,
+       "val": 0
+      },
+      {
+       "date": "2026-11-18",
+       "opp": "BOS",
+       "sog": 0,
+       "val": 0
+      },
+      {
+       "date": "2026-11-21",
+       "opp": "NYI",
+       "sog": 0,
+       "val": 0
+      },
+      {
+       "date": "2026-11-25",
+       "opp": "VAN",
+       "sog": 0,
+       "val": 0
+      },
+      {
+       "date": "2026-11-27",
+       "opp": "CBJ",
+       "sog": 0,
+       "val": 0
+      },
+      {
+       "date": "2026-11-28",
+       "opp": "NSH",
+       "sog": 0,
+       "val": 0
+      },
+      {
+       "date": "2026-12-01",
+       "opp": "CGY",
+       "sog": 0,
+       "val": 0
+      },
+      {
+       "date": "2026-12-03",
+       "opp": "COL",
+       "sog": 0,
+       "val": 0
+      },
+      {
+       "date": "2026-12-05",
+       "opp": "BOS",
+       "sog": 0,
+       "val": 0
+      }
+     ],
+     "avg_season": 0.0,
+     "avg_l10": 0.0,
+     "hit_l10": 0.0,
+     "hit_l20": 0.0,
+     "stat": "goals",
+     "one_sided": true,
+     "captured_at": "2026-12-09T21:04:13+00:00"
+    },
+    {
+     "player_id": 8478414,
+     "name": "T. Meier",
+     "team": "NJD",
+     "opp": "DET",
+     "point": 3.5,
+     "lam": 2.9253839335962923,
+     "p_over": 0.3368782324422672,
+     "p_over_market": 0.4415427387597923,
+     "over_price": 2.15,
+     "under_price": 1.77,
+     "ev_over": -0.2757118002491255,
+     "ev_under": 0.17372552857718704,
+     "edge_over": -0.10466450631752505,
+     "take": "under",
+     "best_side": "under",
+     "n_books": 5,
+     "n_prev": 242,
+     "history": [
+      {
+       "date": "2026-11-18",
+       "opp": "MTL",
+       "sog": 3,
+       "val": 3
+      },
+      {
+       "date": "2026-11-21",
+       "opp": "STL",
+       "sog": 3,
+       "val": 3
+      },
+      {
+       "date": "2026-11-23",
+       "opp": "CBJ",
+       "sog": 5,
+       "val": 5
+      },
+      {
+       "date": "2026-11-25",
+       "opp": "CBJ",
+       "sog": 2,
+       "val": 2
+      },
+      {
+       "date": "2026-11-27",
+       "opp": "CGY",
+       "sog": 5,
+       "val": 5
+      },
+      {
+       "date": "2026-11-28",
+       "opp": "WPG",
+       "sog": 3,
+       "val": 3
+      },
+      {
+       "date": "2026-12-01",
+       "opp": "SJS",
+       "sog": 4,
+       "val": 4
+      },
+      {
+       "date": "2026-12-03",
+       "opp": "OTT",
+       "sog": 1,
+       "val": 1
+      },
+      {
+       "date": "2026-12-05",
+       "opp": "PIT",
+       "sog": 1,
+       "val": 1
+      },
+      {
+       "date": "2026-12-07",
+       "opp": "NYR",
+       "sog": 4,
+       "val": 4
+      }
+     ],
+     "avg_season": 3.5806451612903225,
+     "avg_l10": 3.1,
+     "hit_l10": 0.4,
+     "hit_l20": 0.4,
+     "stat": "sog",
+     "one_sided": false,
+     "captured_at": "2026-12-09T21:03:47+00:00"
+    },
+    {
+     "player_id": 8478434,
+     "name": "K. Kolesar",
+     "team": "DET",
+     "opp": "NJD",
+     "point": 0.5,
+     "lam": 0.10277361976401442,
+     "p_over": 0.09757359707912572,
+     "p_over_market": 0.08712745930997717,
+     "over_price": 12.0,
+     "under_price": 0.0,
+     "ev_over": 0.1708831649495085,
+     "ev_under": -1.0,
+     "edge_over": 0.010446137769148545,
+     "take": "over",
+     "best_side": "over",
+     "n_books": 5,
+     "n_prev": 246,
+     "history": [
+      {
+       "date": "2026-11-12",
+       "opp": "FLA",
+       "sog": 0,
+       "val": 0
+      },
+      {
+       "date": "2026-11-14",
+       "opp": "TBL",
+       "sog": 0,
+       "val": 0
+      },
+      {
+       "date": "2026-11-18",
+       "opp": "BOS",
+       "sog": 0,
+       "val": 0
+      },
+      {
+       "date": "2026-11-21",
+       "opp": "NYI",
+       "sog": 0,
+       "val": 0
+      },
+      {
+       "date": "2026-11-25",
+       "opp": "VAN",
+       "sog": 0,
+       "val": 0
+      },
+      {
+       "date": "2026-11-27",
+       "opp": "CBJ",
+       "sog": 0,
+       "val": 0
+      },
+      {
+       "date": "2026-11-28",
+       "opp": "NSH",
+       "sog": 0,
+       "val": 0
+      },
+      {
+       "date": "2026-12-01",
+       "opp": "CGY",
+       "sog": 0,
+       "val": 0
+      },
+      {
+       "date": "2026-12-03",
+       "opp": "COL",
+       "sog": 0,
+       "val": 0
+      },
+      {
+       "date": "2026-12-05",
+       "opp": "BOS",
+       "sog": 1,
+       "val": 1
+      }
+     ],
+     "avg_season": 0.06896551724137931,
+     "avg_l10": 0.1,
+     "hit_l10": 0.1,
+     "hit_l20": 0.1,
+     "stat": "goals",
+     "one_sided": true,
+     "captured_at": "2026-12-09T21:04:13+00:00"
+    },
+    {
+     "player_id": 8477429,
+     "name": "A. Copp",
+     "team": "DET",
+     "opp": "NJD",
+     "point": 0.5,
+     "lam": 0.6812207215457701,
+     "p_over": 0.4940010685955274,
+     "p_over_market": 0.398319241626048,
+     "over_price": 2.35,
+     "under_price": 1.61,
+     "ev_over": 0.1609025111994894,
+     "ev_under": -0.18534172043879904,
+     "edge_over": 0.09568182696947941,
+     "take": "over",
+     "best_side": "over",
+     "n_books": 3,
+     "n_prev": 220,
+     "history": [
+      {
+       "date": "2026-11-12",
+       "opp": "FLA",
+       "sog": 1,
+       "val": 1
+      },
+      {
+       "date": "2026-11-14",
+       "opp": "TBL",
+       "sog": 1,
+       "val": 1
+      },
+      {
+       "date": "2026-11-18",
+       "opp": "BOS",
+       "sog": 1,
+       "val": 1
+      },
+      {
+       "date": "2026-11-21",
+       "opp": "NYI",
+       "sog": 0,
+       "val": 0
+      },
+      {
+       "date": "2026-11-25",
+       "opp": "VAN",
+       "sog": 0,
+       "val": 0
+      },
+      {
+       "date": "2026-11-27",
+       "opp": "CBJ",
+       "sog": 0,
+       "val": 0
+      },
+      {
+       "date": "2026-11-28",
+       "opp": "NSH",
+       "sog": 1,
+       "val": 1
+      },
+      {
+       "date": "2026-12-01",
+       "opp": "CGY",
+       "sog": 0,
+       "val": 0
+      },
+      {
+       "date": "2026-12-03",
+       "opp": "COL",
+       "sog": 0,
+       "val": 0
+      },
+      {
+       "date": "2026-12-05",
+       "opp": "BOS",
+       "sog": 2,
+       "val": 2
+      }
+     ],
+     "avg_season": 0.4827586206896552,
+     "avg_l10": 0.6,
+     "hit_l10": 0.5,
+     "hit_l20": 0.45,
+     "stat": "points",
+     "one_sided": false,
+     "captured_at": "2026-12-09T21:03:56+00:00"
+    },
+    {
+     "player_id": 8482684,
+     "name": "L. Hughes",
+     "team": "NJD",
+     "opp": "DET",
+     "point": 0.5,
+     "lam": 0.23168441671096843,
+     "p_over": 0.2063790244298418,
+     "p_over_market": 0.1909696019813858,
+     "over_price": 5.6,
+     "under_price": 0.0,
+     "ev_over": 0.155722536807114,
+     "ev_under": -1.0,
+     "edge_over": 0.015409422448456,
+     "take": "over",
+     "best_side": "over",
+     "n_books": 5,
+     "n_prev": 230,
+     "history": [
+      {
+       "date": "2026-11-18",
+       "opp": "MTL",
+       "sog": 0,
+       "val": 0
+      },
+      {
+       "date": "2026-11-21",
+       "opp": "STL",
+       "sog": 1,
+       "val": 1
+      },
+      {
+       "date": "2026-11-23",
+       "opp": "CBJ",
+       "sog": 0,
+       "val": 0
+      },
+      {
+       "date": "2026-11-25",
+       "opp": "CBJ",
+       "sog": 0,
+       "val": 0
+      },
+      {
+       "date": "2026-11-27",
+       "opp": "CGY",
+       "sog": 2,
+       "val": 2
+      },
+      {
+       "date": "2026-11-28",
+       "opp": "WPG",
+       "sog": 0,
+       "val": 0
+      },
+      {
+       "date": "2026-12-01",
+       "opp": "SJS",
+       "sog": 0,
+       "val": 0
+      },
+      {
+       "date": "2026-12-03",
+       "opp": "OTT",
+       "sog": 0,
+       "val": 0
+      },
+      {
+       "date": "2026-12-05",
+       "opp": "PIT",
+       "sog": 0,
+       "val": 0
+      },
+      {
+       "date": "2026-12-07",
+       "opp": "NYR",
+       "sog": 2,
+       "val": 2
+      }
+     ],
+     "avg_season": 0.3548387096774194,
+     "avg_l10": 0.5,
+     "hit_l10": 0.3,
+     "hit_l20": 0.3,
+     "stat": "goals",
+     "one_sided": true,
+     "captured_at": "2026-12-09T21:04:13+00:00"
+    },
+    {
+     "player_id": 8481523,
+     "name": "K. Dach",
+     "team": "DET",
+     "opp": "NJD",
+     "point": 0.5,
+     "lam": 0.14633274914516198,
+     "p_over": 0.13594515422852615,
+     "p_over_market": 0.1263168611162014,
+     "over_price": 8.5,
+     "under_price": 0.0,
+     "ev_over": 0.1555338109424722,
+     "ev_under": -1.0,
+     "edge_over": 0.009628293112324743,
+     "take": "over",
+     "best_side": "over",
+     "n_books": 5,
+     "n_prev": 122,
+     "history": [
+      {
+       "date": "2026-11-16",
+       "opp": "NYR",
+       "sog": 0,
+       "val": 0
+      },
+      {
+       "date": "2026-11-18",
+       "opp": "NJD",
+       "sog": 0,
+       "val": 0
+      },
+      {
+       "date": "2026-11-19",
+       "opp": "CAR",
+       "sog": 0,
+       "val": 0
+      },
+      {
+       "date": "2026-11-21",
+       "opp": "PHI",
+       "sog": 0,
+       "val": 0
+      },
+      {
+       "date": "2026-11-25",
+       "opp": "VAN",
+       "sog": 0,
+       "val": 0
+      },
+      {
+       "date": "2026-11-27",
+       "opp": "CBJ",
+       "sog": 0,
+       "val": 0
+      },
+      {
+       "date": "2026-11-28",
+       "opp": "NSH",
+       "sog": 0,
+       "val": 0
+      },
+      {
+       "date": "2026-12-01",
+       "opp": "CGY",
+       "sog": 0,
+       "val": 0
+      },
+      {
+       "date": "2026-12-03",
+       "opp": "COL",
+       "sog": 0,
+       "val": 0
+      },
+      {
+       "date": "2026-12-05",
+       "opp": "BOS",
+       "sog": 0,
+       "val": 0
+      }
+     ],
+     "avg_season": 0.07407407407407407,
+     "avg_l10": 0.0,
+     "hit_l10": 0.0,
+     "hit_l20": 0.1,
+     "stat": "goals",
+     "one_sided": true,
+     "captured_at": "2026-12-09T21:04:13+00:00"
+    },
+    {
+     "player_id": 8479337,
+     "name": "A. DeBrincat",
+     "team": "DET",
+     "opp": "NJD",
+     "point": 0.5,
+     "lam": 0.6300776126307763,
+     "p_over": 0.46744953323985816,
+     "p_over_market": 0.5569019163053294,
+     "over_price": 1.74,
+     "under_price": 2.15,
+     "ev_over": -0.1866378121626468,
+     "ev_under": 0.1449835035343049,
+     "edge_over": -0.08945238306547121,
+     "take": "under",
+     "best_side": "under",
+     "n_books": 3,
+     "n_prev": 252,
+     "history": [
+      {
+       "date": "2026-11-12",
+       "opp": "FLA",
+       "sog": 0,
+       "val": 0
+      },
+      {
+       "date": "2026-11-14",
+       "opp": "TBL",
+       "sog": 0,
+       "val": 0
+      },
+      {
+       "date": "2026-11-18",
+       "opp": "BOS",
+       "sog": 0,
+       "val": 0
+      },
+      {
+       "date": "2026-11-21",
+       "opp": "NYI",
+       "sog": 1,
+       "val": 1
+      },
+      {
+       "date": "2026-11-25",
+       "opp": "VAN",
+       "sog": 0,
+       "val": 0
+      },
+      {
+       "date": "2026-11-27",
+       "opp": "CBJ",
+       "sog": 1,
+       "val": 1
+      },
+      {
+       "date": "2026-11-28",
+       "opp": "NSH",
+       "sog": 0,
+       "val": 0
+      },
+      {
+       "date": "2026-12-01",
+       "opp": "CGY",
+       "sog": 1,
+       "val": 1
+      },
+      {
+       "date": "2026-12-03",
+       "opp": "COL",
+       "sog": 0,
+       "val": 0
+      },
+      {
+       "date": "2026-12-05",
+       "opp": "BOS",
+       "sog": 0,
+       "val": 0
+      }
+     ],
+     "avg_season": 0.6551724137931034,
+     "avg_l10": 0.3,
+     "hit_l10": 0.3,
+     "hit_l20": 0.35,
+     "stat": "points",
+     "one_sided": false,
+     "captured_at": "2026-12-09T21:03:56+00:00"
+    },
+    {
+     "player_id": 8476462,
+     "name": "D. Hamilton",
+     "team": "NJD",
+     "opp": "DET",
+     "point": 2.5,
+     "lam": 2.1096054263164365,
+     "p_over": 0.35022011658579755,
+     "p_over_market": 0.43764276525224705,
+     "over_price": 2.2,
+     "under_price": 1.74,
+     "ev_over": -0.22951574351124532,
+     "ev_under": 0.1306169971407123,
+     "edge_over": -0.0874226486664495,
+     "take": "under",
+     "best_side": "under",
+     "n_books": 4,
+     "n_prev": 172,
+     "history": [
+      {
+       "date": "2026-11-18",
+       "opp": "MTL",
+       "sog": 1,
+       "val": 1
+      },
+      {
+       "date": "2026-11-21",
+       "opp": "STL",
+       "sog": 8,
+       "val": 8
+      },
+      {
+       "date": "2026-11-23",
+       "opp": "CBJ",
+       "sog": 4,
+       "val": 4
+      },
+      {
+       "date": "2026-11-25",
+       "opp": "CBJ",
+       "sog": 3,
+       "val": 3
+      },
+      {
+       "date": "2026-11-27",
+       "opp": "CGY",
+       "sog": 2,
+       "val": 2
+      },
+      {
+       "date": "2026-11-28",
+       "opp": "WPG",
+       "sog": 2,
+       "val": 2
+      },
+      {
+       "date": "2026-12-01",
+       "opp": "SJS",
+       "sog": 2,
+       "val": 2
+      },
+      {
+       "date": "2026-12-03",
+       "opp": "OTT",
+       "sog": 1,
+       "val": 1
+      },
+      {
+       "date": "2026-12-05",
+       "opp": "PIT",
+       "sog": 4,
+       "val": 4
+      },
+      {
+       "date": "2026-12-07",
+       "opp": "NYR",
+       "sog": 2,
+       "val": 2
+      }
+     ],
+     "avg_season": 2.6774193548387095,
+     "avg_l10": 2.9,
+     "hit_l10": 0.4,
+     "hit_l20": 0.45,
+     "stat": "sog",
+     "one_sided": false,
+     "captured_at": "2026-12-09T21:03:47+00:00"
+    },
+    {
+     "player_id": 8477015,
+     "name": "C. Brown",
+     "team": "NJD",
+     "opp": "DET",
+     "point": 0.5,
+     "lam": 0.4048353074067851,
+     "p_over": 0.33182501377232376,
+     "p_over_market": 0.28533730247944167,
+     "over_price": 3.4,
+     "under_price": 0.0,
+     "ev_over": 0.12820504682590073,
+     "ev_under": -1.0,
+     "edge_over": 0.046487711292882095,
+     "take": "over",
+     "best_side": "over",
+     "n_books": 5,
+     "n_prev": 235,
+     "history": [
+      {
+       "date": "2026-11-18",
+       "opp": "MTL",
+       "sog": 0,
+       "val": 0
+      },
+      {
+       "date": "2026-11-21",
+       "opp": "STL",
+       "sog": 1,
+       "val": 1
+      },
+      {
+       "date": "2026-11-23",
+       "opp": "CBJ",
+       "sog": 1,
+       "val": 1
+      },
+      {
+       "date": "2026-11-25",
+       "opp": "CBJ",
+       "sog": 0,
+       "val": 0
+      },
+      {
+       "date": "2026-11-27",
+       "opp": "CGY",
+       "sog": 1,
+       "val": 1
+      },
+      {
+       "date": "2026-11-28",
+       "opp": "WPG",
+       "sog": 0,
+       "val": 0
+      },
+      {
+       "date": "2026-12-01",
+       "opp": "SJS",
+       "sog": 1,
+       "val": 1
+      },
+      {
+       "date": "2026-12-03",
+       "opp": "OTT",
+       "sog": 1,
+       "val": 1
+      },
+      {
+       "date": "2026-12-05",
+       "opp": "PIT",
+       "sog": 2,
+       "val": 2
+      },
+      {
+       "date": "2026-12-07",
+       "opp": "NYR",
+       "sog": 1,
+       "val": 1
+      }
+     ],
+     "avg_season": 0.5652173913043478,
+     "avg_l10": 0.8,
+     "hit_l10": 0.7,
+     "hit_l20": 0.55,
+     "stat": "goals",
+     "one_sided": true,
+     "captured_at": "2026-12-09T21:04:13+00:00"
+    },
+    {
+     "player_id": 8478414,
+     "name": "T. Meier",
+     "team": "NJD",
+     "opp": "DET",
+     "point": 0.5,
+     "lam": 0.379349467112892,
+     "p_over": 0.314713064522832,
+     "p_over_market": 0.3937310101906322,
+     "over_price": 2.45,
+     "under_price": 1.61,
+     "ev_over": -0.2289529919190616,
+     "ev_under": 0.10331196611824056,
+     "edge_over": -0.07901794566780024,
+     "take": "under",
+     "best_side": "under",
+     "n_books": 2,
+     "n_prev": 242,
+     "history": [
+      {
+       "date": "2026-11-18",
+       "opp": "MTL",
+       "sog": 1,
+       "val": 1
+      },
+      {
+       "date": "2026-11-21",
+       "opp": "STL",
+       "sog": 0,
+       "val": 0
+      },
+      {
+       "date": "2026-11-23",
+       "opp": "CBJ",
+       "sog": 0,
+       "val": 0
+      },
+      {
+       "date": "2026-11-25",
+       "opp": "CBJ",
+       "sog": 0,
+       "val": 0
+      },
+      {
+       "date": "2026-11-27",
+       "opp": "CGY",
+       "sog": 1,
+       "val": 1
+      },
+      {
+       "date": "2026-11-28",
+       "opp": "WPG",
+       "sog": 0,
+       "val": 0
+      },
+      {
+       "date": "2026-12-01",
+       "opp": "SJS",
+       "sog": 0,
+       "val": 0
+      },
+      {
+       "date": "2026-12-03",
+       "opp": "OTT",
+       "sog": 0,
+       "val": 0
+      },
+      {
+       "date": "2026-12-05",
+       "opp": "PIT",
+       "sog": 1,
+       "val": 1
+      },
+      {
+       "date": "2026-12-07",
+       "opp": "NYR",
+       "sog": 1,
+       "val": 1
+      }
+     ],
+     "avg_season": 0.2903225806451613,
+     "avg_l10": 0.4,
+     "hit_l10": 0.4,
+     "hit_l20": 0.3,
+     "stat": "assists",
+     "one_sided": false,
+     "captured_at": "2026-12-09T21:04:04+00:00"
+    },
+    {
+     "player_id": 8482684,
+     "name": "L. Hughes",
+     "team": "NJD",
+     "opp": "DET",
+     "point": 0.5,
+     "lam": 0.4168597127453756,
+     "p_over": 0.33974660843222626,
+     "p_over_market": 0.42866239622725627,
+     "over_price": 2.2,
+     "under_price": 1.67,
+     "ev_over": -0.2525574614491022,
+     "ev_under": 0.1026231639181821,
+     "edge_over": -0.08891578779503001,
+     "take": "under",
+     "best_side": "under",
+     "n_books": 2,
+     "n_prev": 230,
+     "history": [
+      {
+       "date": "2026-11-18",
+       "opp": "MTL",
+       "sog": 0,
+       "val": 0
+      },
+      {
+       "date": "2026-11-21",
+       "opp": "STL",
+       "sog": 0,
+       "val": 0
+      },
+      {
+       "date": "2026-11-23",
+       "opp": "CBJ",
+       "sog": 0,
+       "val": 0
+      },
+      {
+       "date": "2026-11-25",
+       "opp": "CBJ",
+       "sog": 0,
+       "val": 0
+      },
+      {
+       "date": "2026-11-27",
+       "opp": "CGY",
+       "sog": 0,
+       "val": 0
+      },
+      {
+       "date": "2026-11-28",
+       "opp": "WPG",
+       "sog": 1,
+       "val": 1
+      },
+      {
+       "date": "2026-12-01",
+       "opp": "SJS",
+       "sog": 0,
+       "val": 0
+      },
+      {
+       "date": "2026-12-03",
+       "opp": "OTT",
+       "sog": 0,
+       "val": 0
+      },
+      {
+       "date": "2026-12-05",
+       "opp": "PIT",
+       "sog": 0,
+       "val": 0
+      },
+      {
+       "date": "2026-12-07",
+       "opp": "NYR",
+       "sog": 1,
+       "val": 1
+      }
+     ],
+     "avg_season": 0.3225806451612903,
+     "avg_l10": 0.2,
+     "hit_l10": 0.2,
+     "hit_l20": 0.35,
+     "stat": "assists",
+     "one_sided": false,
+     "captured_at": "2026-12-09T21:04:04+00:00"
+    },
+    {
+     "player_id": 8483464,
+     "name": "M. Kasper",
+     "team": "DET",
+     "opp": "NJD",
+     "point": 0.5,
+     "lam": 0.15874340463276737,
+     "p_over": 0.14657015933957251,
+     "p_over_market": 0.13405908733011537,
+     "over_price": 7.5,
+     "under_price": 0.0,
+     "ev_over": 0.09927619504679386,
+     "ev_under": -1.0,
+     "edge_over": 0.012511072009457141,
+     "take": "over",
+     "best_side": "over",
+     "n_books": 5,
+     "n_prev": 170,
+     "history": [
+      {
+       "date": "2026-11-12",
+       "opp": "FLA",
+       "sog": 1,
+       "val": 1
+      },
+      {
+       "date": "2026-11-14",
+       "opp": "TBL",
+       "sog": 0,
+       "val": 0
+      },
+      {
+       "date": "2026-11-18",
+       "opp": "BOS",
+       "sog": 0,
+       "val": 0
+      },
+      {
+       "date": "2026-11-21",
+       "opp": "NYI",
+       "sog": 0,
+       "val": 0
+      },
+      {
+       "date": "2026-11-25",
+       "opp": "VAN",
+       "sog": 0,
+       "val": 0
+      },
+      {
+       "date": "2026-11-27",
+       "opp": "CBJ",
+       "sog": 0,
+       "val": 0
+      },
+      {
+       "date": "2026-11-28",
+       "opp": "NSH",
+       "sog": 0,
+       "val": 0
+      },
+      {
+       "date": "2026-12-01",
+       "opp": "CGY",
+       "sog": 0,
+       "val": 0
+      },
+      {
+       "date": "2026-12-03",
+       "opp": "COL",
+       "sog": 0,
+       "val": 0
+      },
+      {
+       "date": "2026-12-05",
+       "opp": "BOS",
+       "sog": 0,
+       "val": 0
+      }
+     ],
+     "avg_season": 0.08333333333333333,
+     "avg_l10": 0.1,
+     "hit_l10": 0.1,
+     "hit_l20": 0.1,
+     "stat": "goals",
+     "one_sided": true,
+     "captured_at": "2026-12-09T21:04:13+00:00"
+    }
+   ],
    "stats": [
     {
      "key": "elo",
@@ -559,49 +1949,1427 @@
    ],
    "model_side": "home",
    "odds_stale": false,
-   "odds_captured_at": "2026-12-09T13:04:12+00:00",
+   "odds_captured_at": "2026-12-09T21:03:39+00:00",
    "sides": {
     "home": {
      "team": "DAL",
      "p_model": 0.6262400589046596,
-     "p_market": 0.63515817822106,
-     "p_adj": 0.6307955008338537,
-     "edge": -0.008918119316400408,
-     "ev": -0.028574928715865255,
+     "p_market": 0.629083698484276,
+     "p_adj": 0.6276650652151419,
+     "edge": -0.0028436395796164193,
+     "ev": -0.020842498264378673,
      "kelly_full": 0.0,
      "best_book": null,
-     "best_decimal": 1.54,
+     "best_decimal": 1.56,
      "books": {},
      "fails": [
-      "edge -0.9% below the 4% minimum (starting goalie unconfirmed)"
+      "edge -0.3% below the 4% minimum (starting goalie unconfirmed)"
      ],
      "qualifies": false
     },
     "away": {
      "team": "TOR",
      "p_model": 0.3737599410953404,
-     "p_market": 0.36484182177894,
-     "p_adj": 0.3692044991661463,
-     "edge": 0.008918119316400408,
-     "ev": -0.021608077209712362,
+     "p_market": 0.37091630151572397,
+     "p_adj": 0.3723349347848581,
+     "edge": 0.0028436395796164193,
+     "ev": -0.031929169559368975,
      "kelly_full": 0.0,
      "best_book": null,
-     "best_decimal": 2.65,
+     "best_decimal": 2.6,
      "books": {},
      "fails": [
-      "edge +0.9% below the 4% minimum (starting goalie unconfirmed)",
+      "edge +0.3% below the 4% minimum (starting goalie unconfirmed)",
       "model win probability 37.4% below the 40% confidence floor"
      ],
      "qualifies": false
     }
    },
-   "alt": [],
+   "alt": [
+    {
+     "market": "totals",
+     "side": "over",
+     "label": "Over 6",
+     "point": 6.0,
+     "p_model": 0.5323689281022875,
+     "p_market": 0.49476021483911614,
+     "p_push": 0.1253425172757541,
+     "edge": 0.03760871326317139,
+     "ev": 0.033341427018130254,
+     "best_decimal": 1.95,
+     "best_book": null,
+     "n_books": 6
+    },
+    {
+     "market": "totals",
+     "side": "under",
+     "label": "Under 6",
+     "point": 6.0,
+     "p_model": 0.46763107189771247,
+     "p_market": 0.5052397851608839,
+     "p_push": 0.1253425172757541,
+     "edge": -0.03760871326317139,
+     "ev": -0.09343498180193038,
+     "best_decimal": 1.91,
+     "best_book": null,
+     "n_books": 6
+    },
+    {
+     "market": "spreads",
+     "side": "home",
+     "label": "DAL -1.5",
+     "point": -1.5,
+     "p_model": 0.3899848553167673,
+     "p_market": 0.40588851536026094,
+     "p_push": 0.0,
+     "edge": -0.01590366004349364,
+     "ev": -0.07963574145242924,
+     "best_decimal": 2.36,
+     "best_book": null,
+     "n_books": 9
+    },
+    {
+     "market": "spreads",
+     "side": "away",
+     "label": "TOR +1.5",
+     "point": 1.5,
+     "p_model": 0.6100151446832327,
+     "p_market": 0.5941114846397391,
+     "p_push": 0.0,
+     "edge": 0.01590366004349364,
+     "ev": 0.006524988727333925,
+     "best_decimal": 1.65,
+     "best_book": null,
+     "n_books": 9
+    }
+   ],
    "goals": {
     "lam_home": 3.401802093015725,
     "lam_away": 2.827876132872558,
     "exp_total": 6.337380184340917
    },
-   "props": [],
+   "props": [
+    {
+     "player_id": 8476927,
+     "name": "T. Blueger",
+     "team": "TOR",
+     "opp": "DAL",
+     "point": 0.5,
+     "lam": 0.1442115859323421,
+     "p_over": 0.13411572859684895,
+     "p_over_market": 0.08598599301993301,
+     "over_price": 14.0,
+     "under_price": 0.0,
+     "ev_over": 0.8776202003558854,
+     "ev_under": -1.0,
+     "edge_over": 0.04812973557691594,
+     "take": "over",
+     "best_side": "over",
+     "n_books": 5,
+     "n_prev": 205,
+     "history": [
+      {
+       "date": "2026-11-14",
+       "opp": "EDM",
+       "sog": 0,
+       "val": 0
+      },
+      {
+       "date": "2026-11-17",
+       "opp": "CHI",
+       "sog": 1,
+       "val": 1
+      },
+      {
+       "date": "2026-11-19",
+       "opp": "LAK",
+       "sog": 0,
+       "val": 0
+      },
+      {
+       "date": "2026-11-21",
+       "opp": "CBJ",
+       "sog": 1,
+       "val": 1
+      },
+      {
+       "date": "2026-11-23",
+       "opp": "NYI",
+       "sog": 0,
+       "val": 0
+      },
+      {
+       "date": "2026-11-27",
+       "opp": "BOS",
+       "sog": 0,
+       "val": 0
+      },
+      {
+       "date": "2026-11-28",
+       "opp": "PIT",
+       "sog": 0,
+       "val": 0
+      },
+      {
+       "date": "2026-11-30",
+       "opp": "PHI",
+       "sog": 0,
+       "val": 0
+      },
+      {
+       "date": "2026-12-03",
+       "opp": "FLA",
+       "sog": 0,
+       "val": 0
+      },
+      {
+       "date": "2026-12-05",
+       "opp": "CAR",
+       "sog": 0,
+       "val": 0
+      }
+     ],
+     "avg_season": 0.13333333333333333,
+     "avg_l10": 0.2,
+     "hit_l10": 0.2,
+     "hit_l20": 0.2,
+     "stat": "goals",
+     "one_sided": true,
+     "captured_at": "2026-12-09T21:04:46+00:00"
+    },
+    {
+     "player_id": 8476931,
+     "name": "J. McCabe",
+     "team": "TOR",
+     "opp": "DAL",
+     "point": 0.5,
+     "lam": 0.07254418024740551,
+     "p_over": 0.06992644495351263,
+     "p_over_market": 0.05220269962458631,
+     "over_price": 23.0,
+     "under_price": 0.0,
+     "ev_over": 0.6083082339307906,
+     "ev_under": -1.0,
+     "edge_over": 0.017723745328926323,
+     "take": "over",
+     "best_side": "over",
+     "n_books": 5,
+     "n_prev": 234,
+     "history": [
+      {
+       "date": "2026-11-14",
+       "opp": "EDM",
+       "sog": 0,
+       "val": 0
+      },
+      {
+       "date": "2026-11-17",
+       "opp": "CHI",
+       "sog": 0,
+       "val": 0
+      },
+      {
+       "date": "2026-11-19",
+       "opp": "LAK",
+       "sog": 0,
+       "val": 0
+      },
+      {
+       "date": "2026-11-21",
+       "opp": "CBJ",
+       "sog": 1,
+       "val": 1
+      },
+      {
+       "date": "2026-11-23",
+       "opp": "NYI",
+       "sog": 0,
+       "val": 0
+      },
+      {
+       "date": "2026-11-27",
+       "opp": "BOS",
+       "sog": 0,
+       "val": 0
+      },
+      {
+       "date": "2026-11-28",
+       "opp": "PIT",
+       "sog": 0,
+       "val": 0
+      },
+      {
+       "date": "2026-11-30",
+       "opp": "PHI",
+       "sog": 0,
+       "val": 0
+      },
+      {
+       "date": "2026-12-03",
+       "opp": "FLA",
+       "sog": 0,
+       "val": 0
+      },
+      {
+       "date": "2026-12-05",
+       "opp": "CAR",
+       "sog": 0,
+       "val": 0
+      }
+     ],
+     "avg_season": 0.03333333333333333,
+     "avg_l10": 0.1,
+     "hit_l10": 0.1,
+     "hit_l20": 0.05,
+     "stat": "goals",
+     "one_sided": true,
+     "captured_at": "2026-12-09T21:04:46+00:00"
+    },
+    {
+     "player_id": 8476925,
+     "name": "C. Sissons",
+     "team": "TOR",
+     "opp": "DAL",
+     "point": 0.5,
+     "lam": 0.1731331175185088,
+     "p_over": 0.15872279260678546,
+     "p_over_market": 0.11545656003068198,
+     "over_price": 10.0,
+     "under_price": 0.0,
+     "ev_over": 0.5872279260678547,
+     "ev_under": -1.0,
+     "edge_over": 0.04326623257610347,
+     "take": "over",
+     "best_side": "over",
+     "n_books": 5,
+     "n_prev": 219,
+     "history": [
+      {
+       "date": "2026-10-28",
+       "opp": "SEA",
+       "sog": 0,
+       "val": 0
+      },
+      {
+       "date": "2026-10-31",
+       "opp": "VAN",
+       "sog": 0,
+       "val": 0
+      },
+      {
+       "date": "2026-11-03",
+       "opp": "UTA",
+       "sog": 0,
+       "val": 0
+      },
+      {
+       "date": "2026-11-07",
+       "opp": "MTL",
+       "sog": 0,
+       "val": 0
+      },
+      {
+       "date": "2026-11-08",
+       "opp": "NJD",
+       "sog": 0,
+       "val": 0
+      },
+      {
+       "date": "2026-11-27",
+       "opp": "BOS",
+       "sog": 1,
+       "val": 1
+      },
+      {
+       "date": "2026-11-28",
+       "opp": "PIT",
+       "sog": 0,
+       "val": 0
+      },
+      {
+       "date": "2026-11-30",
+       "opp": "PHI",
+       "sog": 0,
+       "val": 0
+      },
+      {
+       "date": "2026-12-03",
+       "opp": "FLA",
+       "sog": 0,
+       "val": 0
+      },
+      {
+       "date": "2026-12-05",
+       "opp": "CAR",
+       "sog": 1,
+       "val": 1
+      }
+     ],
+     "avg_season": 0.17391304347826086,
+     "avg_l10": 0.2,
+     "hit_l10": 0.2,
+     "hit_l20": 0.15,
+     "stat": "goals",
+     "one_sided": true,
+     "captured_at": "2026-12-09T21:04:46+00:00"
+    },
+    {
+     "player_id": 8479520,
+     "name": "B. Duhaime",
+     "team": "TOR",
+     "opp": "DAL",
+     "point": 0.5,
+     "lam": 0.10781099671635991,
+     "p_over": 0.10209852381747264,
+     "p_over_market": 0.0798923981412914,
+     "over_price": 15.0,
+     "under_price": 0.0,
+     "ev_over": 0.5314778572620896,
+     "ev_under": -1.0,
+     "edge_over": 0.022206125676181243,
+     "take": "over",
+     "best_side": "over",
+     "n_books": 5,
+     "n_prev": 253,
+     "history": [
+      {
+       "date": "2026-11-14",
+       "opp": "EDM",
+       "sog": 0,
+       "val": 0
+      },
+      {
+       "date": "2026-11-17",
+       "opp": "CHI",
+       "sog": 0,
+       "val": 0
+      },
+      {
+       "date": "2026-11-19",
+       "opp": "LAK",
+       "sog": 0,
+       "val": 0
+      },
+      {
+       "date": "2026-11-21",
+       "opp": "CBJ",
+       "sog": 0,
+       "val": 0
+      },
+      {
+       "date": "2026-11-23",
+       "opp": "NYI",
+       "sog": 0,
+       "val": 0
+      },
+      {
+       "date": "2026-11-27",
+       "opp": "BOS",
+       "sog": 0,
+       "val": 0
+      },
+      {
+       "date": "2026-11-28",
+       "opp": "PIT",
+       "sog": 0,
+       "val": 0
+      },
+      {
+       "date": "2026-11-30",
+       "opp": "PHI",
+       "sog": 0,
+       "val": 0
+      },
+      {
+       "date": "2026-12-03",
+       "opp": "FLA",
+       "sog": 0,
+       "val": 0
+      },
+      {
+       "date": "2026-12-05",
+       "opp": "CAR",
+       "sog": 1,
+       "val": 1
+      }
+     ],
+     "avg_season": 0.06666666666666667,
+     "avg_l10": 0.1,
+     "hit_l10": 0.1,
+     "hit_l20": 0.1,
+     "stat": "goals",
+     "one_sided": true,
+     "captured_at": "2026-12-09T21:04:46+00:00"
+    },
+    {
+     "player_id": 8479442,
+     "name": "T. Stecher",
+     "team": "TOR",
+     "opp": "DAL",
+     "point": 0.5,
+     "lam": 0.05499548724442332,
+     "p_over": 0.053481974715574254,
+     "p_over_market": 0.047335668830995936,
+     "over_price": 27.0,
+     "under_price": 0.0,
+     "ev_over": 0.44401331732050486,
+     "ev_under": -1.0,
+     "edge_over": 0.006146305884578318,
+     "take": "over",
+     "best_side": "over",
+     "n_books": 5,
+     "n_prev": 193,
+     "history": [
+      {
+       "date": "2026-11-14",
+       "opp": "EDM",
+       "sog": 0,
+       "val": 0
+      },
+      {
+       "date": "2026-11-17",
+       "opp": "CHI",
+       "sog": 0,
+       "val": 0
+      },
+      {
+       "date": "2026-11-19",
+       "opp": "LAK",
+       "sog": 0,
+       "val": 0
+      },
+      {
+       "date": "2026-11-21",
+       "opp": "CBJ",
+       "sog": 0,
+       "val": 0
+      },
+      {
+       "date": "2026-11-23",
+       "opp": "NYI",
+       "sog": 0,
+       "val": 0
+      },
+      {
+       "date": "2026-11-27",
+       "opp": "BOS",
+       "sog": 0,
+       "val": 0
+      },
+      {
+       "date": "2026-11-28",
+       "opp": "PIT",
+       "sog": 0,
+       "val": 0
+      },
+      {
+       "date": "2026-11-30",
+       "opp": "PHI",
+       "sog": 0,
+       "val": 0
+      },
+      {
+       "date": "2026-12-03",
+       "opp": "FLA",
+       "sog": 0,
+       "val": 0
+      },
+      {
+       "date": "2026-12-05",
+       "opp": "CAR",
+       "sog": 0,
+       "val": 0
+      }
+     ],
+     "avg_season": 0.06666666666666667,
+     "avg_l10": 0.0,
+     "hit_l10": 0.0,
+     "hit_l20": 0.1,
+     "stat": "goals",
+     "one_sided": true,
+     "captured_at": "2026-12-09T21:04:46+00:00"
+    },
+    {
+     "player_id": 8484158,
+     "name": "E. Cowan",
+     "team": "TOR",
+     "opp": "DAL",
+     "point": 0.5,
+     "lam": 0.2382757103900253,
+     "p_over": 0.21156850348431577,
+     "p_over_market": 0.1547213452942831,
+     "over_price": 6.5,
+     "under_price": 0.0,
+     "ev_over": 0.3751952726480525,
+     "ev_under": -1.0,
+     "edge_over": 0.056847158190032665,
+     "take": "over",
+     "best_side": "over",
+     "n_books": 5,
+     "n_prev": 97,
+     "history": [
+      {
+       "date": "2026-11-14",
+       "opp": "EDM",
+       "sog": 0,
+       "val": 0
+      },
+      {
+       "date": "2026-11-17",
+       "opp": "CHI",
+       "sog": 1,
+       "val": 1
+      },
+      {
+       "date": "2026-11-19",
+       "opp": "LAK",
+       "sog": 0,
+       "val": 0
+      },
+      {
+       "date": "2026-11-21",
+       "opp": "CBJ",
+       "sog": 0,
+       "val": 0
+      },
+      {
+       "date": "2026-11-23",
+       "opp": "NYI",
+       "sog": 1,
+       "val": 1
+      },
+      {
+       "date": "2026-11-27",
+       "opp": "BOS",
+       "sog": 0,
+       "val": 0
+      },
+      {
+       "date": "2026-11-28",
+       "opp": "PIT",
+       "sog": 0,
+       "val": 0
+      },
+      {
+       "date": "2026-11-30",
+       "opp": "PHI",
+       "sog": 0,
+       "val": 0
+      },
+      {
+       "date": "2026-12-03",
+       "opp": "FLA",
+       "sog": 0,
+       "val": 0
+      },
+      {
+       "date": "2026-12-05",
+       "opp": "CAR",
+       "sog": 0,
+       "val": 0
+      }
+     ],
+     "avg_season": 0.3,
+     "avg_l10": 0.2,
+     "hit_l10": 0.2,
+     "hit_l20": 0.25,
+     "stat": "goals",
+     "one_sided": true,
+     "captured_at": "2026-12-09T21:04:46+00:00"
+    },
+    {
+     "player_id": 8480840,
+     "name": "O. B\u00e4ck",
+     "team": "DAL",
+     "opp": "TOR",
+     "point": 0.5,
+     "lam": 0.11027742610669991,
+     "p_over": 0.10430559812197948,
+     "p_over_market": 0.08812249649307755,
+     "over_price": 13.0,
+     "under_price": 0.0,
+     "ev_over": 0.35597277558573326,
+     "ev_under": -1.0,
+     "edge_over": 0.016183101628901936,
+     "take": "over",
+     "best_side": "over",
+     "n_books": 5,
+     "n_prev": 156,
+     "history": [
+      {
+       "date": "2026-10-03",
+       "opp": "NSH",
+       "sog": 0,
+       "val": 0
+      },
+      {
+       "date": "2026-10-05",
+       "opp": "SJS",
+       "sog": 0,
+       "val": 0
+      },
+      {
+       "date": "2026-10-08",
+       "opp": "BUF",
+       "sog": 0,
+       "val": 0
+      },
+      {
+       "date": "2026-10-10",
+       "opp": "PIT",
+       "sog": 0,
+       "val": 0
+      },
+      {
+       "date": "2026-10-13",
+       "opp": "COL",
+       "sog": 0,
+       "val": 0
+      },
+      {
+       "date": "2026-10-14",
+       "opp": "COL",
+       "sog": 0,
+       "val": 0
+      },
+      {
+       "date": "2026-11-28",
+       "opp": "UTA",
+       "sog": 0,
+       "val": 0
+      },
+      {
+       "date": "2026-12-01",
+       "opp": "SEA",
+       "sog": 0,
+       "val": 0
+      },
+      {
+       "date": "2026-12-03",
+       "opp": "SEA",
+       "sog": 0,
+       "val": 0
+      },
+      {
+       "date": "2026-12-05",
+       "opp": "VAN",
+       "sog": 0,
+       "val": 0
+      }
+     ],
+     "avg_season": 0.0,
+     "avg_l10": 0.0,
+     "hit_l10": 0.0,
+     "hit_l20": 0.0,
+     "stat": "goals",
+     "one_sided": true,
+     "captured_at": "2026-12-09T21:04:46+00:00"
+    },
+    {
+     "player_id": 8479351,
+     "name": "S. Steel",
+     "team": "DAL",
+     "opp": "TOR",
+     "point": 0.5,
+     "lam": 0.16141507802632388,
+     "p_over": 0.14883994481937501,
+     "p_over_market": 0.11609706187771059,
+     "over_price": 9.0,
+     "under_price": 0.0,
+     "ev_over": 0.3395595033743751,
+     "ev_under": -1.0,
+     "edge_over": 0.03274288294166443,
+     "take": "over",
+     "best_side": "over",
+     "n_books": 5,
+     "n_prev": 237,
+     "history": [
+      {
+       "date": "2026-11-15",
+       "opp": "FLA",
+       "sog": 0,
+       "val": 0
+      },
+      {
+       "date": "2026-11-17",
+       "opp": "VGK",
+       "sog": 0,
+       "val": 0
+      },
+      {
+       "date": "2026-11-19",
+       "opp": "VGK",
+       "sog": 0,
+       "val": 0
+      },
+      {
+       "date": "2026-11-22",
+       "opp": "PIT",
+       "sog": 0,
+       "val": 0
+      },
+      {
+       "date": "2026-11-25",
+       "opp": "NSH",
+       "sog": 0,
+       "val": 0
+      },
+      {
+       "date": "2026-11-27",
+       "opp": "STL",
+       "sog": 0,
+       "val": 0
+      },
+      {
+       "date": "2026-11-28",
+       "opp": "UTA",
+       "sog": 0,
+       "val": 0
+      },
+      {
+       "date": "2026-12-01",
+       "opp": "SEA",
+       "sog": 0,
+       "val": 0
+      },
+      {
+       "date": "2026-12-03",
+       "opp": "SEA",
+       "sog": 0,
+       "val": 0
+      },
+      {
+       "date": "2026-12-05",
+       "opp": "VAN",
+       "sog": 0,
+       "val": 0
+      }
+     ],
+     "avg_season": 0.038461538461538464,
+     "avg_l10": 0.0,
+     "hit_l10": 0.0,
+     "hit_l20": 0.0,
+     "stat": "goals",
+     "one_sided": true,
+     "captured_at": "2026-12-09T21:04:46+00:00"
+    },
+    {
+     "player_id": 8480878,
+     "name": "N. Lundkvist",
+     "team": "DAL",
+     "opp": "TOR",
+     "point": 0.5,
+     "lam": 0.06905740461284347,
+     "p_over": 0.06668242842400873,
+     "p_over_market": 0.06416772821101399,
+     "over_price": 20.0,
+     "under_price": 0.0,
+     "ev_over": 0.33364856848017455,
+     "ev_under": -1.0,
+     "edge_over": 0.0025147002129947416,
+     "take": "over",
+     "best_side": "over",
+     "n_books": 5,
+     "n_prev": 158,
+     "history": [
+      {
+       "date": "2026-11-15",
+       "opp": "FLA",
+       "sog": 0,
+       "val": 0
+      },
+      {
+       "date": "2026-11-17",
+       "opp": "VGK",
+       "sog": 1,
+       "val": 1
+      },
+      {
+       "date": "2026-11-19",
+       "opp": "VGK",
+       "sog": 0,
+       "val": 0
+      },
+      {
+       "date": "2026-11-22",
+       "opp": "PIT",
+       "sog": 0,
+       "val": 0
+      },
+      {
+       "date": "2026-11-25",
+       "opp": "NSH",
+       "sog": 0,
+       "val": 0
+      },
+      {
+       "date": "2026-11-27",
+       "opp": "STL",
+       "sog": 0,
+       "val": 0
+      },
+      {
+       "date": "2026-11-28",
+       "opp": "UTA",
+       "sog": 0,
+       "val": 0
+      },
+      {
+       "date": "2026-12-01",
+       "opp": "SEA",
+       "sog": 0,
+       "val": 0
+      },
+      {
+       "date": "2026-12-03",
+       "opp": "SEA",
+       "sog": 0,
+       "val": 0
+      },
+      {
+       "date": "2026-12-05",
+       "opp": "VAN",
+       "sog": 0,
+       "val": 0
+      }
+     ],
+     "avg_season": 0.034482758620689655,
+     "avg_l10": 0.1,
+     "hit_l10": 0.1,
+     "hit_l20": 0.05,
+     "stat": "goals",
+     "one_sided": true,
+     "captured_at": "2026-12-09T21:04:46+00:00"
+    },
+    {
+     "player_id": 8477939,
+     "name": "W. Nylander",
+     "team": "TOR",
+     "opp": "DAL",
+     "point": 0.5,
+     "lam": 0.5483306791077955,
+     "p_over": 0.4220862709263258,
+     "p_over_market": 0.5469735213240092,
+     "over_price": 1.74,
+     "under_price": 2.1,
+     "ev_over": -0.26556988858819314,
+     "ev_under": 0.2136188310547159,
+     "edge_over": -0.12488725039768345,
+     "take": "under",
+     "best_side": "under",
+     "n_books": 3,
+     "n_prev": 238,
+     "history": [
+      {
+       "date": "2026-11-14",
+       "opp": "EDM",
+       "sog": 0,
+       "val": 0
+      },
+      {
+       "date": "2026-11-17",
+       "opp": "CHI",
+       "sog": 0,
+       "val": 0
+      },
+      {
+       "date": "2026-11-19",
+       "opp": "LAK",
+       "sog": 2,
+       "val": 2
+      },
+      {
+       "date": "2026-11-21",
+       "opp": "CBJ",
+       "sog": 1,
+       "val": 1
+      },
+      {
+       "date": "2026-11-23",
+       "opp": "NYI",
+       "sog": 0,
+       "val": 0
+      },
+      {
+       "date": "2026-11-27",
+       "opp": "BOS",
+       "sog": 0,
+       "val": 0
+      },
+      {
+       "date": "2026-11-28",
+       "opp": "PIT",
+       "sog": 0,
+       "val": 0
+      },
+      {
+       "date": "2026-11-30",
+       "opp": "PHI",
+       "sog": 0,
+       "val": 0
+      },
+      {
+       "date": "2026-12-03",
+       "opp": "FLA",
+       "sog": 0,
+       "val": 0
+      },
+      {
+       "date": "2026-12-05",
+       "opp": "CAR",
+       "sog": 0,
+       "val": 0
+      }
+     ],
+     "avg_season": 0.7666666666666667,
+     "avg_l10": 0.3,
+     "hit_l10": 0.2,
+     "hit_l20": 0.35,
+     "stat": "points",
+     "one_sided": false,
+     "captured_at": "2026-12-09T21:04:29+00:00"
+    },
+    {
+     "player_id": 8481641,
+     "name": "J. Kiviranta",
+     "team": "DAL",
+     "opp": "TOR",
+     "point": 0.5,
+     "lam": 0.11656675439333052,
+     "p_over": 0.10990856637918522,
+     "p_over_market": 0.10987643279822326,
+     "over_price": 11.0,
+     "under_price": 0.0,
+     "ev_over": 0.20899423017103747,
+     "ev_under": -1.0,
+     "edge_over": 3.213358096196273e-05,
+     "take": "over",
+     "best_side": "over",
+     "n_books": 5,
+     "n_prev": 196,
+     "history": [
+      {
+       "date": "2026-11-05",
+       "opp": "CBJ",
+       "sog": 0,
+       "val": 0
+      },
+      {
+       "date": "2026-11-07",
+       "opp": "SJS",
+       "sog": 0,
+       "val": 0
+      },
+      {
+       "date": "2026-11-12",
+       "opp": "WPG",
+       "sog": 0,
+       "val": 0
+      },
+      {
+       "date": "2026-11-14",
+       "opp": "BUF",
+       "sog": 0,
+       "val": 0
+      },
+      {
+       "date": "2026-11-19",
+       "opp": "VGK",
+       "sog": 0,
+       "val": 0
+      },
+      {
+       "date": "2026-11-22",
+       "opp": "PIT",
+       "sog": 1,
+       "val": 1
+      },
+      {
+       "date": "2026-11-25",
+       "opp": "NSH",
+       "sog": 0,
+       "val": 0
+      },
+      {
+       "date": "2026-11-27",
+       "opp": "STL",
+       "sog": 0,
+       "val": 0
+      },
+      {
+       "date": "2026-12-03",
+       "opp": "SEA",
+       "sog": 0,
+       "val": 0
+      },
+      {
+       "date": "2026-12-05",
+       "opp": "VAN",
+       "sog": 0,
+       "val": 0
+      }
+     ],
+     "avg_season": 0.14285714285714285,
+     "avg_l10": 0.1,
+     "hit_l10": 0.1,
+     "hit_l20": 0.15,
+     "stat": "goals",
+     "one_sided": true,
+     "captured_at": "2026-12-09T21:04:46+00:00"
+    },
+    {
+     "player_id": 8478449,
+     "name": "R. Hintz",
+     "team": "DAL",
+     "opp": "TOR",
+     "point": 0.5,
+     "lam": 0.6262092669203817,
+     "p_over": 0.4653854542144993,
+     "p_over_market": 0.5801068905286596,
+     "over_price": 1.65,
+     "under_price": 2.25,
+     "ev_over": -0.23211400054607623,
+     "ev_under": 0.2028827280173766,
+     "edge_over": -0.11472143631416032,
+     "take": "under",
+     "best_side": "under",
+     "n_books": 3,
+     "n_prev": 216,
+     "history": [
+      {
+       "date": "2026-11-15",
+       "opp": "FLA",
+       "sog": 1,
+       "val": 1
+      },
+      {
+       "date": "2026-11-17",
+       "opp": "VGK",
+       "sog": 2,
+       "val": 2
+      },
+      {
+       "date": "2026-11-19",
+       "opp": "VGK",
+       "sog": 0,
+       "val": 0
+      },
+      {
+       "date": "2026-11-22",
+       "opp": "PIT",
+       "sog": 0,
+       "val": 0
+      },
+      {
+       "date": "2026-11-25",
+       "opp": "NSH",
+       "sog": 0,
+       "val": 0
+      },
+      {
+       "date": "2026-11-27",
+       "opp": "STL",
+       "sog": 2,
+       "val": 2
+      },
+      {
+       "date": "2026-11-28",
+       "opp": "UTA",
+       "sog": 0,
+       "val": 0
+      },
+      {
+       "date": "2026-12-01",
+       "opp": "SEA",
+       "sog": 0,
+       "val": 0
+      },
+      {
+       "date": "2026-12-03",
+       "opp": "SEA",
+       "sog": 0,
+       "val": 0
+      },
+      {
+       "date": "2026-12-05",
+       "opp": "VAN",
+       "sog": 1,
+       "val": 1
+      }
+     ],
+     "avg_season": 0.8275862068965517,
+     "avg_l10": 0.6,
+     "hit_l10": 0.4,
+     "hit_l20": 0.5,
+     "stat": "points",
+     "one_sided": false,
+     "captured_at": "2026-12-09T21:04:29+00:00"
+    },
+    {
+     "player_id": 8477426,
+     "name": "N. Paul",
+     "team": "TOR",
+     "opp": "DAL",
+     "point": 0.5,
+     "lam": 0.20080147193471204,
+     "p_over": 0.1815961302512351,
+     "p_over_market": 0.15455017689881564,
+     "over_price": 6.5,
+     "under_price": 0.0,
+     "ev_over": 0.18037484663302827,
+     "ev_under": -1.0,
+     "edge_over": 0.027045953352419466,
+     "take": "over",
+     "best_side": "over",
+     "n_books": 5,
+     "n_prev": 214,
+     "history": [
+      {
+       "date": "2026-11-14",
+       "opp": "EDM",
+       "sog": 0,
+       "val": 0
+      },
+      {
+       "date": "2026-11-17",
+       "opp": "CHI",
+       "sog": 0,
+       "val": 0
+      },
+      {
+       "date": "2026-11-19",
+       "opp": "LAK",
+       "sog": 0,
+       "val": 0
+      },
+      {
+       "date": "2026-11-21",
+       "opp": "CBJ",
+       "sog": 0,
+       "val": 0
+      },
+      {
+       "date": "2026-11-23",
+       "opp": "NYI",
+       "sog": 0,
+       "val": 0
+      },
+      {
+       "date": "2026-11-27",
+       "opp": "BOS",
+       "sog": 0,
+       "val": 0
+      },
+      {
+       "date": "2026-11-28",
+       "opp": "PIT",
+       "sog": 0,
+       "val": 0
+      },
+      {
+       "date": "2026-11-30",
+       "opp": "PHI",
+       "sog": 1,
+       "val": 1
+      },
+      {
+       "date": "2026-12-03",
+       "opp": "FLA",
+       "sog": 0,
+       "val": 0
+      },
+      {
+       "date": "2026-12-05",
+       "opp": "CAR",
+       "sog": 1,
+       "val": 1
+      }
+     ],
+     "avg_season": 0.13333333333333333,
+     "avg_l10": 0.2,
+     "hit_l10": 0.2,
+     "hit_l20": 0.1,
+     "stat": "goals",
+     "one_sided": true,
+     "captured_at": "2026-12-09T21:04:46+00:00"
+    },
+    {
+     "player_id": 8484158,
+     "name": "E. Cowan",
+     "team": "TOR",
+     "opp": "DAL",
+     "point": 0.5,
+     "lam": 0.5444163060798992,
+     "p_over": 0.41981966774173696,
+     "p_over_market": 0.3310539872019465,
+     "over_price": 2.8,
+     "under_price": 1.44,
+     "ev_over": 0.17549506967686346,
+     "ev_under": -0.16454032154810128,
+     "edge_over": 0.08876568053979045,
+     "take": "over",
+     "best_side": "over",
+     "n_books": 3,
+     "n_prev": 97,
+     "history": [
+      {
+       "date": "2026-11-14",
+       "opp": "EDM",
+       "sog": 0,
+       "val": 0
+      },
+      {
+       "date": "2026-11-17",
+       "opp": "CHI",
+       "sog": 1,
+       "val": 1
+      },
+      {
+       "date": "2026-11-19",
+       "opp": "LAK",
+       "sog": 0,
+       "val": 0
+      },
+      {
+       "date": "2026-11-21",
+       "opp": "CBJ",
+       "sog": 0,
+       "val": 0
+      },
+      {
+       "date": "2026-11-23",
+       "opp": "NYI",
+       "sog": 1,
+       "val": 1
+      },
+      {
+       "date": "2026-11-27",
+       "opp": "BOS",
+       "sog": 1,
+       "val": 1
+      },
+      {
+       "date": "2026-11-28",
+       "opp": "PIT",
+       "sog": 0,
+       "val": 0
+      },
+      {
+       "date": "2026-11-30",
+       "opp": "PHI",
+       "sog": 0,
+       "val": 0
+      },
+      {
+       "date": "2026-12-03",
+       "opp": "FLA",
+       "sog": 0,
+       "val": 0
+      },
+      {
+       "date": "2026-12-05",
+       "opp": "CAR",
+       "sog": 1,
+       "val": 1
+      }
+     ],
+     "avg_season": 0.6333333333333333,
+     "avg_l10": 0.4,
+     "hit_l10": 0.4,
+     "hit_l20": 0.45,
+     "stat": "points",
+     "one_sided": false,
+     "captured_at": "2026-12-09T21:04:29+00:00"
+    },
+    {
+     "player_id": 8478449,
+     "name": "R. Hintz",
+     "team": "DAL",
+     "opp": "TOR",
+     "point": 2.5,
+     "lam": 1.790772773367234,
+     "p_over": 0.270088254787054,
+     "p_over_market": 0.38215790609559414,
+     "over_price": 2.48,
+     "under_price": 1.59,
+     "ev_over": -0.33018112812810607,
+     "ev_under": 0.1605596748885842,
+     "edge_over": -0.11206965130854013,
+     "take": "under",
+     "best_side": "under",
+     "n_books": 5,
+     "n_prev": 216,
+     "history": [
+      {
+       "date": "2026-11-15",
+       "opp": "FLA",
+       "sog": 0,
+       "val": 0
+      },
+      {
+       "date": "2026-11-17",
+       "opp": "VGK",
+       "sog": 0,
+       "val": 0
+      },
+      {
+       "date": "2026-11-19",
+       "opp": "VGK",
+       "sog": 2,
+       "val": 2
+      },
+      {
+       "date": "2026-11-22",
+       "opp": "PIT",
+       "sog": 3,
+       "val": 3
+      },
+      {
+       "date": "2026-11-25",
+       "opp": "NSH",
+       "sog": 1,
+       "val": 1
+      },
+      {
+       "date": "2026-11-27",
+       "opp": "STL",
+       "sog": 2,
+       "val": 2
+      },
+      {
+       "date": "2026-11-28",
+       "opp": "UTA",
+       "sog": 1,
+       "val": 1
+      },
+      {
+       "date": "2026-12-01",
+       "opp": "SEA",
+       "sog": 1,
+       "val": 1
+      },
+      {
+       "date": "2026-12-03",
+       "opp": "SEA",
+       "sog": 3,
+       "val": 3
+      },
+      {
+       "date": "2026-12-05",
+       "opp": "VAN",
+       "sog": 2,
+       "val": 2
+      }
+     ],
+     "avg_season": 1.793103448275862,
+     "avg_l10": 1.5,
+     "hit_l10": 0.2,
+     "hit_l20": 0.25,
+     "stat": "sog",
+     "one_sided": false,
+     "captured_at": "2026-12-09T21:04:21+00:00"
+    }
+   ],
    "stats": [
     {
      "key": "elo",
@@ -961,49 +3729,1427 @@
    ],
    "model_side": "home",
    "odds_stale": false,
-   "odds_captured_at": "2026-12-09T13:04:12+00:00",
+   "odds_captured_at": "2026-12-09T21:03:39+00:00",
    "sides": {
     "home": {
      "team": "LAK",
      "p_model": 0.6442115760470442,
-     "p_market": 0.6600567694670404,
-     "p_adj": 0.6526506857002882,
-     "edge": -0.01584519341999624,
-     "ev": -0.027550478306570647,
+     "p_market": 0.6643604953263712,
+     "p_adj": 0.6553070142241388,
+     "edge": -0.02014891927932705,
+     "ev": -0.030145618948274555,
      "kelly_full": 0.0,
      "best_book": null,
-     "best_decimal": 1.49,
+     "best_decimal": 1.48,
      "books": {},
      "fails": [
-      "edge -1.6% below the 4% minimum (starting goalie unconfirmed)"
+      "edge -2.0% below the 4% minimum (starting goalie unconfirmed)"
      ],
      "qualifies": false
     },
     "away": {
      "team": "SJS",
      "p_model": 0.35578842395295585,
-     "p_market": 0.3399432305329596,
-     "p_adj": 0.3473493142997119,
-     "edge": 0.01584519341999624,
-     "ev": -0.017001440531815293,
+     "p_market": 0.3356395046736288,
+     "p_adj": 0.3446929857758611,
+     "edge": 0.02014891927932705,
+     "ev": -0.014178060681037219,
      "kelly_full": 0.0,
      "best_book": null,
-     "best_decimal": 2.83,
+     "best_decimal": 2.86,
      "books": {},
      "fails": [
-      "edge +1.6% below the 4% minimum (starting goalie unconfirmed)",
+      "edge +2.0% below the 4% minimum (starting goalie unconfirmed)",
       "model win probability 35.6% below the 40% confidence floor"
      ],
      "qualifies": false
     }
    },
-   "alt": [],
+   "alt": [
+    {
+     "market": "totals",
+     "side": "over",
+     "label": "Over 6.5",
+     "point": 6.5,
+     "p_model": 0.4586778550830629,
+     "p_market": 0.4823914590445464,
+     "p_push": 0.0,
+     "edge": -0.023713603961483476,
+     "ev": -0.05971039707972109,
+     "best_decimal": 2.05,
+     "best_book": null,
+     "n_books": 9
+    },
+    {
+     "market": "totals",
+     "side": "under",
+     "label": "Under 6.5",
+     "point": 6.5,
+     "p_model": 0.5413221449169371,
+     "p_market": 0.5176085409554536,
+     "p_push": 0.0,
+     "edge": 0.023713603961483476,
+     "ev": 0.02309885389301103,
+     "best_decimal": 1.89,
+     "best_book": null,
+     "n_books": 9
+    },
+    {
+     "market": "spreads",
+     "side": "home",
+     "label": "LAK -1.5",
+     "point": -1.5,
+     "p_model": 0.4274517968683361,
+     "p_market": 0.4422651182707092,
+     "p_push": 0.0,
+     "edge": -0.01481332140237307,
+     "ev": -0.059606046889660425,
+     "best_decimal": 2.2,
+     "best_book": null,
+     "n_books": 9
+    },
+    {
+     "market": "spreads",
+     "side": "away",
+     "label": "SJS +1.5",
+     "point": 1.5,
+     "p_model": 0.5725482031316639,
+     "p_market": 0.5577348817292909,
+     "p_push": 0.0,
+     "edge": 0.014813321402373014,
+     "ev": 0.019135801574361733,
+     "best_decimal": 1.78,
+     "best_book": null,
+     "n_books": 9
+    }
+   ],
    "goals": {
     "lam_home": 3.496163667864284,
     "lam_away": 2.7072985525473183,
     "exp_total": 6.307419626568583
    },
-   "props": [],
+   "props": [
+    {
+     "player_id": 8475726,
+     "name": "T. Toffoli",
+     "team": "SJS",
+     "opp": "LAK",
+     "point": 1.5,
+     "lam": 1.4578836003824693,
+     "p_over": 0.4193475586038049,
+     "p_over_market": 0.5653708109134286,
+     "over_price": 1.69,
+     "under_price": 2.2,
+     "ev_over": -0.29130262595956974,
+     "ev_under": 0.2774353710716293,
+     "edge_over": -0.14602325230962365,
+     "take": "under",
+     "best_side": "under",
+     "n_books": 5,
+     "n_prev": 248,
+     "history": [
+      {
+       "date": "2026-11-21",
+       "opp": "SEA",
+       "sog": 2,
+       "val": 2
+      },
+      {
+       "date": "2026-11-23",
+       "opp": "MIN",
+       "sog": 2,
+       "val": 2
+      },
+      {
+       "date": "2026-11-25",
+       "opp": "ANA",
+       "sog": 1,
+       "val": 1
+      },
+      {
+       "date": "2026-11-27",
+       "opp": "VGK",
+       "sog": 2,
+       "val": 2
+      },
+      {
+       "date": "2026-11-28",
+       "opp": "COL",
+       "sog": 2,
+       "val": 2
+      },
+      {
+       "date": "2026-12-01",
+       "opp": "NJD",
+       "sog": 1,
+       "val": 1
+      },
+      {
+       "date": "2026-12-03",
+       "opp": "NYR",
+       "sog": 1,
+       "val": 1
+      },
+      {
+       "date": "2026-12-04",
+       "opp": "NYI",
+       "sog": 1,
+       "val": 1
+      },
+      {
+       "date": "2026-12-06",
+       "opp": "PIT",
+       "sog": 1,
+       "val": 1
+      },
+      {
+       "date": "2026-12-08",
+       "opp": "SEA",
+       "sog": 2,
+       "val": 2
+      }
+     ],
+     "avg_season": 1.8823529411764706,
+     "avg_l10": 1.5,
+     "hit_l10": 0.5,
+     "hit_l20": 0.55,
+     "stat": "sog",
+     "one_sided": false,
+     "captured_at": "2026-12-09T21:04:54+00:00"
+    },
+    {
+     "player_id": 8477505,
+     "name": "A. Wennberg",
+     "team": "SJS",
+     "opp": "LAK",
+     "point": 1.5,
+     "lam": 1.9204494433972505,
+     "p_over": 0.5535350666041416,
+     "p_over_market": 0.4170281613371524,
+     "over_price": 2.3,
+     "under_price": 1.65,
+     "ev_over": 0.2731306531895257,
+     "ev_under": -0.26333285989683375,
+     "edge_over": 0.13650690526698922,
+     "take": "over",
+     "best_side": "over",
+     "n_books": 3,
+     "n_prev": 232,
+     "history": [
+      {
+       "date": "2026-11-21",
+       "opp": "SEA",
+       "sog": 3,
+       "val": 3
+      },
+      {
+       "date": "2026-11-23",
+       "opp": "MIN",
+       "sog": 2,
+       "val": 2
+      },
+      {
+       "date": "2026-11-25",
+       "opp": "ANA",
+       "sog": 1,
+       "val": 1
+      },
+      {
+       "date": "2026-11-27",
+       "opp": "VGK",
+       "sog": 4,
+       "val": 4
+      },
+      {
+       "date": "2026-11-28",
+       "opp": "COL",
+       "sog": 0,
+       "val": 0
+      },
+      {
+       "date": "2026-12-01",
+       "opp": "NJD",
+       "sog": 3,
+       "val": 3
+      },
+      {
+       "date": "2026-12-03",
+       "opp": "NYR",
+       "sog": 4,
+       "val": 4
+      },
+      {
+       "date": "2026-12-04",
+       "opp": "NYI",
+       "sog": 4,
+       "val": 4
+      },
+      {
+       "date": "2026-12-06",
+       "opp": "PIT",
+       "sog": 0,
+       "val": 0
+      },
+      {
+       "date": "2026-12-08",
+       "opp": "SEA",
+       "sog": 2,
+       "val": 2
+      }
+     ],
+     "avg_season": 1.8181818181818181,
+     "avg_l10": 2.3,
+     "hit_l10": 0.7,
+     "hit_l20": 0.45,
+     "stat": "sog",
+     "one_sided": false,
+     "captured_at": "2026-12-09T21:04:54+00:00"
+    },
+    {
+     "player_id": 8484152,
+     "name": "L. Cagnoni",
+     "team": "SJS",
+     "opp": "LAK",
+     "point": 0.5,
+     "lam": 0.2504606320646703,
+     "p_over": 0.22155787493023849,
+     "p_over_market": 0.3741690928260803,
+     "over_price": 2.5,
+     "under_price": 1.53,
+     "ev_over": -0.4461053126744038,
+     "ev_under": 0.19101645135673512,
+     "edge_over": -0.1526112178958418,
+     "take": "under",
+     "best_side": "under",
+     "n_books": 3,
+     "n_prev": 25,
+     "history": [
+      {
+       "date": "2026-10-15",
+       "opp": "NSH",
+       "sog": 0,
+       "val": 0
+      },
+      {
+       "date": "2026-10-19",
+       "opp": "TOR",
+       "sog": 0,
+       "val": 0
+      },
+      {
+       "date": "2026-10-27",
+       "opp": "BUF",
+       "sog": 0,
+       "val": 0
+      },
+      {
+       "date": "2026-11-27",
+       "opp": "VGK",
+       "sog": 0,
+       "val": 0
+      },
+      {
+       "date": "2026-11-28",
+       "opp": "COL",
+       "sog": 0,
+       "val": 0
+      },
+      {
+       "date": "2026-12-01",
+       "opp": "NJD",
+       "sog": 0,
+       "val": 0
+      },
+      {
+       "date": "2026-12-03",
+       "opp": "NYR",
+       "sog": 0,
+       "val": 0
+      },
+      {
+       "date": "2026-12-04",
+       "opp": "NYI",
+       "sog": 1,
+       "val": 1
+      },
+      {
+       "date": "2026-12-06",
+       "opp": "PIT",
+       "sog": 0,
+       "val": 0
+      },
+      {
+       "date": "2026-12-08",
+       "opp": "SEA",
+       "sog": 1,
+       "val": 1
+      }
+     ],
+     "avg_season": 0.25,
+     "avg_l10": 0.2,
+     "hit_l10": 0.2,
+     "hit_l20": 0.2,
+     "stat": "points",
+     "one_sided": false,
+     "captured_at": "2026-12-09T21:05:02+00:00"
+    },
+    {
+     "player_id": 8482730,
+     "name": "B. Clarke",
+     "team": "LAK",
+     "opp": "SJS",
+     "point": 0.5,
+     "lam": 0.49869515142785514,
+     "p_over": 0.392677393048833,
+     "p_over_market": 0.5127869457766373,
+     "over_price": 1.87,
+     "under_price": 1.95,
+     "ev_over": -0.2656932749986823,
+     "ev_under": 0.18427908355477562,
+     "edge_over": -0.12010955272780433,
+     "take": "under",
+     "best_side": "under",
+     "n_books": 3,
+     "n_prev": 203,
+     "history": [
+      {
+       "date": "2026-11-14",
+       "opp": "CGY",
+       "sog": 1,
+       "val": 1
+      },
+      {
+       "date": "2026-11-17",
+       "opp": "BOS",
+       "sog": 1,
+       "val": 1
+      },
+      {
+       "date": "2026-11-19",
+       "opp": "TOR",
+       "sog": 0,
+       "val": 0
+      },
+      {
+       "date": "2026-11-21",
+       "opp": "OTT",
+       "sog": 0,
+       "val": 0
+      },
+      {
+       "date": "2026-11-23",
+       "opp": "MTL",
+       "sog": 0,
+       "val": 0
+      },
+      {
+       "date": "2026-11-27",
+       "opp": "ANA",
+       "sog": 0,
+       "val": 0
+      },
+      {
+       "date": "2026-11-28",
+       "opp": "ANA",
+       "sog": 0,
+       "val": 0
+      },
+      {
+       "date": "2026-12-01",
+       "opp": "VGK",
+       "sog": 1,
+       "val": 1
+      },
+      {
+       "date": "2026-12-03",
+       "opp": "MIN",
+       "sog": 1,
+       "val": 1
+      },
+      {
+       "date": "2026-12-05",
+       "opp": "UTA",
+       "sog": 1,
+       "val": 1
+      }
+     ],
+     "avg_season": 0.6296296296296297,
+     "avg_l10": 0.5,
+     "hit_l10": 0.5,
+     "hit_l20": 0.55,
+     "stat": "points",
+     "one_sided": false,
+     "captured_at": "2026-12-09T21:05:02+00:00"
+    },
+    {
+     "player_id": 8477960,
+     "name": "A. Kempe",
+     "team": "LAK",
+     "opp": "SJS",
+     "point": 0.5,
+     "lam": 0.8261221444201003,
+     "p_over": 0.5622564946751883,
+     "p_over_market": 0.6531122854652339,
+     "over_price": 1.48,
+     "under_price": 2.7,
+     "ev_over": -0.16786038788072127,
+     "ev_under": 0.18190746437699157,
+     "edge_over": -0.09085579079004558,
+     "take": "under",
+     "best_side": "under",
+     "n_books": 2,
+     "n_prev": 244,
+     "history": [
+      {
+       "date": "2026-11-14",
+       "opp": "CGY",
+       "sog": 0,
+       "val": 0
+      },
+      {
+       "date": "2026-11-17",
+       "opp": "BOS",
+       "sog": 0,
+       "val": 0
+      },
+      {
+       "date": "2026-11-19",
+       "opp": "TOR",
+       "sog": 1,
+       "val": 1
+      },
+      {
+       "date": "2026-11-21",
+       "opp": "OTT",
+       "sog": 0,
+       "val": 0
+      },
+      {
+       "date": "2026-11-23",
+       "opp": "MTL",
+       "sog": 0,
+       "val": 0
+      },
+      {
+       "date": "2026-11-27",
+       "opp": "ANA",
+       "sog": 1,
+       "val": 1
+      },
+      {
+       "date": "2026-11-28",
+       "opp": "ANA",
+       "sog": 1,
+       "val": 1
+      },
+      {
+       "date": "2026-12-01",
+       "opp": "VGK",
+       "sog": 1,
+       "val": 1
+      },
+      {
+       "date": "2026-12-03",
+       "opp": "MIN",
+       "sog": 1,
+       "val": 1
+      },
+      {
+       "date": "2026-12-05",
+       "opp": "UTA",
+       "sog": 1,
+       "val": 1
+      }
+     ],
+     "avg_season": 0.7307692307692307,
+     "avg_l10": 0.6,
+     "hit_l10": 0.6,
+     "hit_l20": 0.55,
+     "stat": "points",
+     "one_sided": false,
+     "captured_at": "2026-12-09T21:05:02+00:00"
+    },
+    {
+     "player_id": 8482730,
+     "name": "B. Clarke",
+     "team": "LAK",
+     "opp": "SJS",
+     "point": 1.5,
+     "lam": 1.7889486501586942,
+     "p_over": 0.5181021573386102,
+     "p_over_market": 0.6184318512439951,
+     "over_price": 1.54,
+     "under_price": 2.45,
+     "ev_over": -0.20212267769854025,
+     "ev_under": 0.18064971452040512,
+     "edge_over": -0.10032969390538493,
+     "take": "under",
+     "best_side": "under",
+     "n_books": 3,
+     "n_prev": 203,
+     "history": [
+      {
+       "date": "2026-11-14",
+       "opp": "CGY",
+       "sog": 1,
+       "val": 1
+      },
+      {
+       "date": "2026-11-17",
+       "opp": "BOS",
+       "sog": 0,
+       "val": 0
+      },
+      {
+       "date": "2026-11-19",
+       "opp": "TOR",
+       "sog": 2,
+       "val": 2
+      },
+      {
+       "date": "2026-11-21",
+       "opp": "OTT",
+       "sog": 1,
+       "val": 1
+      },
+      {
+       "date": "2026-11-23",
+       "opp": "MTL",
+       "sog": 2,
+       "val": 2
+      },
+      {
+       "date": "2026-11-27",
+       "opp": "ANA",
+       "sog": 0,
+       "val": 0
+      },
+      {
+       "date": "2026-11-28",
+       "opp": "ANA",
+       "sog": 3,
+       "val": 3
+      },
+      {
+       "date": "2026-12-01",
+       "opp": "VGK",
+       "sog": 3,
+       "val": 3
+      },
+      {
+       "date": "2026-12-03",
+       "opp": "MIN",
+       "sog": 5,
+       "val": 5
+      },
+      {
+       "date": "2026-12-05",
+       "opp": "UTA",
+       "sog": 2,
+       "val": 2
+      }
+     ],
+     "avg_season": 1.7407407407407407,
+     "avg_l10": 1.9,
+     "hit_l10": 0.6,
+     "hit_l20": 0.45,
+     "stat": "sog",
+     "one_sided": false,
+     "captured_at": "2026-12-09T21:04:54+00:00"
+    },
+    {
+     "player_id": 8478550,
+     "name": "A. Panarin",
+     "team": "LAK",
+     "opp": "SJS",
+     "point": 2.5,
+     "lam": 2.783226992901774,
+     "p_over": 0.5077296514507569,
+     "p_over_market": 0.5928708809440589,
+     "over_price": 1.61,
+     "under_price": 2.3,
+     "ev_over": -0.1825552611642814,
+     "ev_under": 0.13222180166325914,
+     "edge_over": -0.08514122949330205,
+     "take": "under",
+     "best_side": "under",
+     "n_books": 3,
+     "n_prev": 240,
+     "history": [
+      {
+       "date": "2026-11-04",
+       "opp": "SJS",
+       "sog": 3,
+       "val": 3
+      },
+      {
+       "date": "2026-11-07",
+       "opp": "PIT",
+       "sog": 3,
+       "val": 3
+      },
+      {
+       "date": "2026-11-10",
+       "opp": "NSH",
+       "sog": 3,
+       "val": 3
+      },
+      {
+       "date": "2026-11-12",
+       "opp": "NYI",
+       "sog": 5,
+       "val": 5
+      },
+      {
+       "date": "2026-11-23",
+       "opp": "MTL",
+       "sog": 1,
+       "val": 1
+      },
+      {
+       "date": "2026-11-27",
+       "opp": "ANA",
+       "sog": 2,
+       "val": 2
+      },
+      {
+       "date": "2026-11-28",
+       "opp": "ANA",
+       "sog": 4,
+       "val": 4
+      },
+      {
+       "date": "2026-12-01",
+       "opp": "VGK",
+       "sog": 2,
+       "val": 2
+      },
+      {
+       "date": "2026-12-03",
+       "opp": "MIN",
+       "sog": 2,
+       "val": 2
+      },
+      {
+       "date": "2026-12-05",
+       "opp": "UTA",
+       "sog": 1,
+       "val": 1
+      }
+     ],
+     "avg_season": 2.9565217391304346,
+     "avg_l10": 2.6,
+     "hit_l10": 0.5,
+     "hit_l20": 0.65,
+     "stat": "sog",
+     "one_sided": false,
+     "captured_at": "2026-12-09T21:04:54+00:00"
+    },
+    {
+     "player_id": 8475726,
+     "name": "T. Toffoli",
+     "team": "SJS",
+     "opp": "LAK",
+     "point": 0.5,
+     "lam": 0.39692606133107733,
+     "p_over": 0.32761626104657027,
+     "p_over_market": 0.41480408429090226,
+     "over_price": 2.3,
+     "under_price": 1.67,
+     "ev_over": -0.24648259959288843,
+     "ev_under": 0.1228808440522276,
+     "edge_over": -0.087187823244332,
+     "take": "under",
+     "best_side": "under",
+     "n_books": 3,
+     "n_prev": 248,
+     "history": [
+      {
+       "date": "2026-11-21",
+       "opp": "SEA",
+       "sog": 0,
+       "val": 0
+      },
+      {
+       "date": "2026-11-23",
+       "opp": "MIN",
+       "sog": 1,
+       "val": 1
+      },
+      {
+       "date": "2026-11-25",
+       "opp": "ANA",
+       "sog": 0,
+       "val": 0
+      },
+      {
+       "date": "2026-11-27",
+       "opp": "VGK",
+       "sog": 1,
+       "val": 1
+      },
+      {
+       "date": "2026-11-28",
+       "opp": "COL",
+       "sog": 0,
+       "val": 0
+      },
+      {
+       "date": "2026-12-01",
+       "opp": "NJD",
+       "sog": 0,
+       "val": 0
+      },
+      {
+       "date": "2026-12-03",
+       "opp": "NYR",
+       "sog": 1,
+       "val": 1
+      },
+      {
+       "date": "2026-12-04",
+       "opp": "NYI",
+       "sog": 0,
+       "val": 0
+      },
+      {
+       "date": "2026-12-06",
+       "opp": "PIT",
+       "sog": 0,
+       "val": 0
+      },
+      {
+       "date": "2026-12-08",
+       "opp": "SEA",
+       "sog": 2,
+       "val": 2
+      }
+     ],
+     "avg_season": 0.5588235294117647,
+     "avg_l10": 0.5,
+     "hit_l10": 0.4,
+     "hit_l20": 0.35,
+     "stat": "points",
+     "one_sided": false,
+     "captured_at": "2026-12-09T21:05:02+00:00"
+    },
+    {
+     "player_id": 8484152,
+     "name": "L. Cagnoni",
+     "team": "SJS",
+     "opp": "LAK",
+     "point": 1.5,
+     "lam": 1.3575055978457404,
+     "p_over": 0.3868756320617366,
+     "p_over_market": 0.47650597370381015,
+     "over_price": 2.0,
+     "under_price": 1.83,
+     "ev_over": -0.22624873587652683,
+     "ev_under": 0.12201759332702211,
+     "edge_over": -0.08963034164207356,
+     "take": "under",
+     "best_side": "under",
+     "n_books": 4,
+     "n_prev": 25,
+     "history": [
+      {
+       "date": "2026-10-15",
+       "opp": "NSH",
+       "sog": 2,
+       "val": 2
+      },
+      {
+       "date": "2026-10-19",
+       "opp": "TOR",
+       "sog": 1,
+       "val": 1
+      },
+      {
+       "date": "2026-10-27",
+       "opp": "BUF",
+       "sog": 1,
+       "val": 1
+      },
+      {
+       "date": "2026-11-27",
+       "opp": "VGK",
+       "sog": 3,
+       "val": 3
+      },
+      {
+       "date": "2026-11-28",
+       "opp": "COL",
+       "sog": 3,
+       "val": 3
+      },
+      {
+       "date": "2026-12-01",
+       "opp": "NJD",
+       "sog": 4,
+       "val": 4
+      },
+      {
+       "date": "2026-12-03",
+       "opp": "NYR",
+       "sog": 1,
+       "val": 1
+      },
+      {
+       "date": "2026-12-04",
+       "opp": "NYI",
+       "sog": 2,
+       "val": 2
+      },
+      {
+       "date": "2026-12-06",
+       "opp": "PIT",
+       "sog": 2,
+       "val": 2
+      },
+      {
+       "date": "2026-12-08",
+       "opp": "SEA",
+       "sog": 1,
+       "val": 1
+      }
+     ],
+     "avg_season": 1.8125,
+     "avg_l10": 2.0,
+     "hit_l10": 0.6,
+     "hit_l20": 0.5,
+     "stat": "sog",
+     "one_sided": false,
+     "captured_at": "2026-12-09T21:04:54+00:00"
+    },
+    {
+     "player_id": 8477960,
+     "name": "A. Kempe",
+     "team": "LAK",
+     "opp": "SJS",
+     "point": 2.5,
+     "lam": 2.7052289388895754,
+     "p_over": 0.4907576099833253,
+     "p_over_market": 0.5637416160830292,
+     "over_price": 1.71,
+     "under_price": 2.2,
+     "ev_over": -0.1608044869285138,
+     "ev_under": 0.12033325803668449,
+     "edge_over": -0.0729840060997039,
+     "take": "under",
+     "best_side": "under",
+     "n_books": 5,
+     "n_prev": 244,
+     "history": [
+      {
+       "date": "2026-11-14",
+       "opp": "CGY",
+       "sog": 3,
+       "val": 3
+      },
+      {
+       "date": "2026-11-17",
+       "opp": "BOS",
+       "sog": 0,
+       "val": 0
+      },
+      {
+       "date": "2026-11-19",
+       "opp": "TOR",
+       "sog": 2,
+       "val": 2
+      },
+      {
+       "date": "2026-11-21",
+       "opp": "OTT",
+       "sog": 0,
+       "val": 0
+      },
+      {
+       "date": "2026-11-23",
+       "opp": "MTL",
+       "sog": 3,
+       "val": 3
+      },
+      {
+       "date": "2026-11-27",
+       "opp": "ANA",
+       "sog": 4,
+       "val": 4
+      },
+      {
+       "date": "2026-11-28",
+       "opp": "ANA",
+       "sog": 5,
+       "val": 5
+      },
+      {
+       "date": "2026-12-01",
+       "opp": "VGK",
+       "sog": 1,
+       "val": 1
+      },
+      {
+       "date": "2026-12-03",
+       "opp": "MIN",
+       "sog": 2,
+       "val": 2
+      },
+      {
+       "date": "2026-12-05",
+       "opp": "UTA",
+       "sog": 2,
+       "val": 2
+      }
+     ],
+     "avg_season": 2.8846153846153846,
+     "avg_l10": 2.2,
+     "hit_l10": 0.4,
+     "hit_l20": 0.55,
+     "stat": "sog",
+     "one_sided": false,
+     "captured_at": "2026-12-09T21:04:54+00:00"
+    },
+    {
+     "player_id": 8478550,
+     "name": "A. Panarin",
+     "team": "LAK",
+     "opp": "SJS",
+     "point": 1.5,
+     "lam": 1.1143815175725171,
+     "p_over": 0.3062330449573051,
+     "p_over_market": 0.3900527302305971,
+     "over_price": 2.55,
+     "under_price": 1.61,
+     "ev_over": -0.21910573535887212,
+     "ev_under": 0.1169647976187389,
+     "edge_over": -0.08381968527329203,
+     "take": "under",
+     "best_side": "under",
+     "n_books": 3,
+     "n_prev": 240,
+     "history": [
+      {
+       "date": "2026-11-04",
+       "opp": "SJS",
+       "sog": 4,
+       "val": 4
+      },
+      {
+       "date": "2026-11-07",
+       "opp": "PIT",
+       "sog": 1,
+       "val": 1
+      },
+      {
+       "date": "2026-11-10",
+       "opp": "NSH",
+       "sog": 0,
+       "val": 0
+      },
+      {
+       "date": "2026-11-12",
+       "opp": "NYI",
+       "sog": 1,
+       "val": 1
+      },
+      {
+       "date": "2026-11-23",
+       "opp": "MTL",
+       "sog": 1,
+       "val": 1
+      },
+      {
+       "date": "2026-11-27",
+       "opp": "ANA",
+       "sog": 1,
+       "val": 1
+      },
+      {
+       "date": "2026-11-28",
+       "opp": "ANA",
+       "sog": 3,
+       "val": 3
+      },
+      {
+       "date": "2026-12-01",
+       "opp": "VGK",
+       "sog": 1,
+       "val": 1
+      },
+      {
+       "date": "2026-12-03",
+       "opp": "MIN",
+       "sog": 1,
+       "val": 1
+      },
+      {
+       "date": "2026-12-05",
+       "opp": "UTA",
+       "sog": 1,
+       "val": 1
+      }
+     ],
+     "avg_season": 1.173913043478261,
+     "avg_l10": 1.4,
+     "hit_l10": 0.2,
+     "hit_l20": 0.3,
+     "stat": "points",
+     "one_sided": false,
+     "captured_at": "2026-12-09T21:05:02+00:00"
+    },
+    {
+     "player_id": 8477942,
+     "name": "K. Fiala",
+     "team": "LAK",
+     "opp": "SJS",
+     "point": 2.5,
+     "lam": 1.9652200053263338,
+     "p_over": 0.31408441404819853,
+     "p_over_market": 0.3941227048603704,
+     "over_price": 2.36,
+     "under_price": 1.59,
+     "ev_over": -0.2587607828462515,
+     "ev_under": 0.09060578166336436,
+     "edge_over": -0.08003829081217184,
+     "take": "under",
+     "best_side": "under",
+     "n_books": 3,
+     "n_prev": 209,
+     "history": [
+      {
+       "date": "2026-11-14",
+       "opp": "CGY",
+       "sog": 2,
+       "val": 2
+      },
+      {
+       "date": "2026-11-17",
+       "opp": "BOS",
+       "sog": 1,
+       "val": 1
+      },
+      {
+       "date": "2026-11-19",
+       "opp": "TOR",
+       "sog": 1,
+       "val": 1
+      },
+      {
+       "date": "2026-11-21",
+       "opp": "OTT",
+       "sog": 2,
+       "val": 2
+      },
+      {
+       "date": "2026-11-23",
+       "opp": "MTL",
+       "sog": 1,
+       "val": 1
+      },
+      {
+       "date": "2026-11-27",
+       "opp": "ANA",
+       "sog": 0,
+       "val": 0
+      },
+      {
+       "date": "2026-11-28",
+       "opp": "ANA",
+       "sog": 4,
+       "val": 4
+      },
+      {
+       "date": "2026-12-01",
+       "opp": "VGK",
+       "sog": 1,
+       "val": 1
+      },
+      {
+       "date": "2026-12-03",
+       "opp": "MIN",
+       "sog": 2,
+       "val": 2
+      },
+      {
+       "date": "2026-12-05",
+       "opp": "UTA",
+       "sog": 4,
+       "val": 4
+      }
+     ],
+     "avg_season": 1.6363636363636365,
+     "avg_l10": 1.8,
+     "hit_l10": 0.2,
+     "hit_l20": 0.2,
+     "stat": "sog",
+     "one_sided": false,
+     "captured_at": "2026-12-09T21:04:54+00:00"
+    },
+    {
+     "player_id": 8477505,
+     "name": "A. Wennberg",
+     "team": "SJS",
+     "opp": "LAK",
+     "point": 0.5,
+     "lam": 0.7125345135796884,
+     "p_over": 0.5096003036651748,
+     "p_over_market": 0.43817027246646667,
+     "over_price": 2.13,
+     "under_price": 1.68,
+     "ev_over": 0.08544864680682229,
+     "ev_under": -0.17612851015749376,
+     "edge_over": 0.07143003119870817,
+     "take": "over",
+     "best_side": "over",
+     "n_books": 3,
+     "n_prev": 232,
+     "history": [
+      {
+       "date": "2026-11-21",
+       "opp": "SEA",
+       "sog": 0,
+       "val": 0
+      },
+      {
+       "date": "2026-11-23",
+       "opp": "MIN",
+       "sog": 1,
+       "val": 1
+      },
+      {
+       "date": "2026-11-25",
+       "opp": "ANA",
+       "sog": 0,
+       "val": 0
+      },
+      {
+       "date": "2026-11-27",
+       "opp": "VGK",
+       "sog": 1,
+       "val": 1
+      },
+      {
+       "date": "2026-11-28",
+       "opp": "COL",
+       "sog": 0,
+       "val": 0
+      },
+      {
+       "date": "2026-12-01",
+       "opp": "NJD",
+       "sog": 1,
+       "val": 1
+      },
+      {
+       "date": "2026-12-03",
+       "opp": "NYR",
+       "sog": 3,
+       "val": 3
+      },
+      {
+       "date": "2026-12-04",
+       "opp": "NYI",
+       "sog": 0,
+       "val": 0
+      },
+      {
+       "date": "2026-12-06",
+       "opp": "PIT",
+       "sog": 1,
+       "val": 1
+      },
+      {
+       "date": "2026-12-08",
+       "opp": "SEA",
+       "sog": 2,
+       "val": 2
+      }
+     ],
+     "avg_season": 0.5454545454545454,
+     "avg_l10": 0.9,
+     "hit_l10": 0.6,
+     "hit_l20": 0.45,
+     "stat": "points",
+     "one_sided": false,
+     "captured_at": "2026-12-09T21:05:02+00:00"
+    },
+    {
+     "player_id": 8480748,
+     "name": "K. Sherwood",
+     "team": "SJS",
+     "opp": "LAK",
+     "point": 1.5,
+     "lam": 1.926644995041293,
+     "p_over": 0.5551503793959073,
+     "p_over_market": 0.4914474145560705,
+     "over_price": 1.92,
+     "under_price": 1.87,
+     "ev_over": 0.06588872844014193,
+     "ev_under": -0.16813120947034654,
+     "edge_over": 0.06370296483983678,
+     "take": "over",
+     "best_side": "over",
+     "n_books": 4,
+     "n_prev": 220,
+     "history": [
+      {
+       "date": "2026-11-04",
+       "opp": "LAK",
+       "sog": 2,
+       "val": 2
+      },
+      {
+       "date": "2026-11-06",
+       "opp": "MIN",
+       "sog": 1,
+       "val": 1
+      },
+      {
+       "date": "2026-11-07",
+       "opp": "DAL",
+       "sog": 1,
+       "val": 1
+      },
+      {
+       "date": "2026-11-09",
+       "opp": "NYI",
+       "sog": 3,
+       "val": 3
+      },
+      {
+       "date": "2026-11-11",
+       "opp": "PIT",
+       "sog": 2,
+       "val": 2
+      },
+      {
+       "date": "2026-11-14",
+       "opp": "UTA",
+       "sog": 0,
+       "val": 0
+      },
+      {
+       "date": "2026-11-15",
+       "opp": "NSH",
+       "sog": 2,
+       "val": 2
+      },
+      {
+       "date": "2026-12-04",
+       "opp": "NYI",
+       "sog": 1,
+       "val": 1
+      },
+      {
+       "date": "2026-12-06",
+       "opp": "PIT",
+       "sog": 5,
+       "val": 5
+      },
+      {
+       "date": "2026-12-08",
+       "opp": "SEA",
+       "sog": 3,
+       "val": 3
+      }
+     ],
+     "avg_season": 1.8846153846153846,
+     "avg_l10": 2.0,
+     "hit_l10": 0.6,
+     "hit_l20": 0.65,
+     "stat": "sog",
+     "one_sided": false,
+     "captured_at": "2026-12-09T21:04:54+00:00"
+    },
+    {
+     "player_id": 8477942,
+     "name": "K. Fiala",
+     "team": "LAK",
+     "opp": "SJS",
+     "point": 0.5,
+     "lam": 0.6557997136040172,
+     "p_over": 0.4809731762387024,
+     "p_over_market": 0.5342802693767044,
+     "over_price": 1.77,
+     "under_price": 2.03,
+     "ev_over": -0.14867747805749676,
+     "ev_under": 0.053624452235433995,
+     "edge_over": -0.05330709313800197,
+     "take": "under",
+     "best_side": "under",
+     "n_books": 3,
+     "n_prev": 209,
+     "history": [
+      {
+       "date": "2026-11-14",
+       "opp": "CGY",
+       "sog": 0,
+       "val": 0
+      },
+      {
+       "date": "2026-11-17",
+       "opp": "BOS",
+       "sog": 0,
+       "val": 0
+      },
+      {
+       "date": "2026-11-19",
+       "opp": "TOR",
+       "sog": 0,
+       "val": 0
+      },
+      {
+       "date": "2026-11-21",
+       "opp": "OTT",
+       "sog": 1,
+       "val": 1
+      },
+      {
+       "date": "2026-11-23",
+       "opp": "MTL",
+       "sog": 0,
+       "val": 0
+      },
+      {
+       "date": "2026-11-27",
+       "opp": "ANA",
+       "sog": 2,
+       "val": 2
+      },
+      {
+       "date": "2026-11-28",
+       "opp": "ANA",
+       "sog": 1,
+       "val": 1
+      },
+      {
+       "date": "2026-12-01",
+       "opp": "VGK",
+       "sog": 0,
+       "val": 0
+      },
+      {
+       "date": "2026-12-03",
+       "opp": "MIN",
+       "sog": 1,
+       "val": 1
+      },
+      {
+       "date": "2026-12-05",
+       "opp": "UTA",
+       "sog": 1,
+       "val": 1
+      }
+     ],
+     "avg_season": 0.6363636363636364,
+     "avg_l10": 0.6,
+     "hit_l10": 0.5,
+     "hit_l20": 0.55,
+     "stat": "points",
+     "one_sided": false,
+     "captured_at": "2026-12-09T21:05:02+00:00"
+    }
+   ],
    "stats": [
     {
      "key": "elo",
@@ -1354,29 +5500,63 @@
    "game": "DET @ NJD",
    "start_utc": "2026-12-10T00:00:00+00:00",
    "pick": "DET moneyline",
-   "p_model": 0.3451472495324969,
-   "p_market": 0.3305118388566016,
-   "price": 2.88,
-   "ev_raw": -0.005975921346408786,
-   "score": 0.0146354106758953,
+   "p_model": 0.3718886299199344,
+   "p_market": 0.35723837013392523,
+   "price": 2.7,
+   "ev_raw": 0.004099300783822923,
+   "score": 0.014650259786009145,
    "weight": 1.0,
    "experimental": false,
    "p_push": 0.0,
-   "captured_at": "2026-12-09T13:04:12+00:00",
+   "captured_at": "2026-12-09T21:03:39+00:00",
    "leg": {
     "game_id": 2026020496,
-    "decimal": 2.88,
-    "p_model": 0.3451472495324969,
-    "p_market": 0.3305118388566016,
+    "decimal": 2.7,
+    "p_model": 0.3718886299199344,
+    "p_market": 0.35723837013392523,
     "market": "h2h",
     "side": "away",
     "point": null,
     "player_id": 0
    },
    "recommended": false,
-   "note": "expected value after shrinkage toward the market is only -0.6% (< 1%)",
+   "note": "expected value after shrinkage toward the market is only +0.4% (< 1%)",
    "line": null,
    "rank": 1,
+   "has_edge": true
+  },
+  {
+   "kind": "player_goals",
+   "type": "Anytime goalscorer",
+   "game_id": 2026020496,
+   "game": "DET @ NJD",
+   "start_utc": "2026-12-10T00:00:00+00:00",
+   "pick": "A. Copp to score (anytime)",
+   "p_model": 0.2682456378709692,
+   "p_market": 0.16664765080744007,
+   "price": 6.0,
+   "ev_raw": 0.6094738272258153,
+   "score": 0.013937159763843106,
+   "weight": 0.13717948717948722,
+   "experimental": true,
+   "p_push": 0.0,
+   "captured_at": "2026-12-09T21:04:13+00:00",
+   "leg": {
+    "game_id": 2026020496,
+    "decimal": 6.0,
+    "p_model": 0.2682456378709692,
+    "p_market": 0.16664765080744007,
+    "market": "player_goals",
+    "side": "over",
+    "point": 0.5,
+    "player_id": 8477429
+   },
+   "recommended": false,
+   "note": "experimental player model, paper-traded only",
+   "stat": "goals",
+   "player_id": 8477429,
+   "line": 0.5,
+   "rank": 2,
    "has_edge": true
   },
   {
@@ -1386,84 +5566,2668 @@
    "game": "SJS @ LAK",
    "start_utc": "2026-12-10T02:30:00+00:00",
    "pick": "SJS moneyline",
-   "p_model": 0.3473493142997119,
-   "p_market": 0.3399432305329596,
-   "price": 2.83,
-   "ev_raw": -0.017001440531815293,
-   "score": 0.0074060837667522805,
+   "p_model": 0.3446929857758611,
+   "p_market": 0.3356395046736288,
+   "price": 2.86,
+   "ev_raw": -0.014178060681037219,
+   "score": 0.009053481102232308,
    "weight": 1.0,
    "experimental": false,
    "p_push": 0.0,
-   "captured_at": "2026-12-09T13:04:12+00:00",
+   "captured_at": "2026-12-09T21:03:39+00:00",
    "leg": {
     "game_id": 2026020498,
-    "decimal": 2.83,
-    "p_model": 0.3473493142997119,
-    "p_market": 0.3399432305329596,
+    "decimal": 2.86,
+    "p_model": 0.3446929857758611,
+    "p_market": 0.3356395046736288,
     "market": "h2h",
     "side": "away",
     "point": null,
     "player_id": 0
    },
    "recommended": false,
-   "note": "edge +1.6% below the 4% minimum (starting goalie unconfirmed); model win probability 35.6% below the 40% confidence floor",
+   "note": "edge +2.0% below the 4% minimum (starting goalie unconfirmed); model win probability 35.6% below the 40% confidence floor",
    "line": null,
-   "rank": 2,
+   "rank": 3,
    "has_edge": true
   },
   {
-   "kind": "moneyline",
-   "type": "Moneyline",
+   "kind": "player_goals",
+   "type": "Anytime goalscorer",
    "game_id": 2026020497,
    "game": "TOR @ DAL",
    "start_utc": "2026-12-10T00:30:00+00:00",
-   "pick": "TOR moneyline",
-   "p_model": 0.3692044991661463,
-   "p_market": 0.36484182177894,
-   "price": 2.65,
-   "ev_raw": -0.021608077209712362,
-   "score": 0.004362677387206304,
-   "weight": 1.0,
-   "experimental": false,
+   "pick": "E. Cowan to score (anytime)",
+   "p_model": 0.21156850348431577,
+   "p_market": 0.1547213452942831,
+   "price": 6.5,
+   "ev_raw": 0.3751952726480525,
+   "score": 0.007798264008119868,
+   "weight": 0.13717948717948722,
+   "experimental": true,
    "p_push": 0.0,
-   "captured_at": "2026-12-09T13:04:12+00:00",
+   "captured_at": "2026-12-09T21:04:46+00:00",
    "leg": {
     "game_id": 2026020497,
-    "decimal": 2.65,
-    "p_model": 0.3692044991661463,
-    "p_market": 0.36484182177894,
-    "market": "h2h",
-    "side": "away",
-    "point": null,
+    "decimal": 6.5,
+    "p_model": 0.21156850348431577,
+    "p_market": 0.1547213452942831,
+    "market": "player_goals",
+    "side": "over",
+    "point": 0.5,
+    "player_id": 8484158
+   },
+   "recommended": false,
+   "note": "experimental player model, paper-traded only",
+   "stat": "goals",
+   "player_id": 8484158,
+   "line": 0.5,
+   "rank": 4,
+   "has_edge": true
+  },
+  {
+   "kind": "player_points",
+   "type": "Player points",
+   "game_id": 2026020498,
+   "game": "SJS @ LAK",
+   "start_utc": "2026-12-10T02:30:00+00:00",
+   "pick": "L. Cagnoni Under 0.5 points",
+   "p_model": 0.7784421250697615,
+   "p_market": 0.6258309071739196,
+   "price": 1.53,
+   "ev_raw": 0.19101645135673512,
+   "score": 0.0076305608947920935,
+   "weight": 0.05,
+   "experimental": true,
+   "p_push": 0.0,
+   "captured_at": "2026-12-09T21:05:02+00:00",
+   "leg": {
+    "game_id": 2026020498,
+    "decimal": 1.53,
+    "p_model": 0.7784421250697615,
+    "p_market": 0.6258309071739196,
+    "market": "player_points",
+    "side": "under",
+    "point": 0.5,
+    "player_id": 8484152
+   },
+   "recommended": false,
+   "note": "experimental player model, paper-traded only",
+   "stat": "points",
+   "player_id": 8484152,
+   "line": 0.5,
+   "rank": 5,
+   "has_edge": true
+  },
+  {
+   "kind": "player_sog",
+   "type": "Player shots",
+   "game_id": 2026020498,
+   "game": "SJS @ LAK",
+   "start_utc": "2026-12-10T02:30:00+00:00",
+   "pick": "T. Toffoli Under 1.5 shots",
+   "p_model": 0.5806524413961951,
+   "p_market": 0.43462918908657144,
+   "price": 2.2,
+   "ev_raw": 0.2774353710716293,
+   "score": 0.007301162615481183,
+   "weight": 0.05,
+   "experimental": true,
+   "p_push": 0.0,
+   "captured_at": "2026-12-09T21:04:54+00:00",
+   "leg": {
+    "game_id": 2026020498,
+    "decimal": 2.2,
+    "p_model": 0.5806524413961951,
+    "p_market": 0.43462918908657144,
+    "market": "player_sog",
+    "side": "under",
+    "point": 1.5,
+    "player_id": 8475726
+   },
+   "recommended": false,
+   "note": "experimental player model, paper-traded only",
+   "stat": "sog",
+   "player_id": 8475726,
+   "line": 1.5,
+   "rank": 6,
+   "has_edge": true
+  },
+  {
+   "kind": "player_sog",
+   "type": "Player shots",
+   "game_id": 2026020498,
+   "game": "SJS @ LAK",
+   "start_utc": "2026-12-10T02:30:00+00:00",
+   "pick": "A. Wennberg Over 1.5 shots",
+   "p_model": 0.5535350666041416,
+   "p_market": 0.4170281613371524,
+   "price": 2.3,
+   "ev_raw": 0.2731306531895257,
+   "score": 0.006825345263349461,
+   "weight": 0.05,
+   "experimental": true,
+   "p_push": 0.0,
+   "captured_at": "2026-12-09T21:04:54+00:00",
+   "leg": {
+    "game_id": 2026020498,
+    "decimal": 2.3,
+    "p_model": 0.5535350666041416,
+    "p_market": 0.4170281613371524,
+    "market": "player_sog",
+    "side": "over",
+    "point": 1.5,
+    "player_id": 8477505
+   },
+   "recommended": false,
+   "note": "experimental player model, paper-traded only",
+   "stat": "sog",
+   "player_id": 8477505,
+   "line": 1.5,
+   "rank": 7,
+   "has_edge": true
+  },
+  {
+   "kind": "player_goals",
+   "type": "Anytime goalscorer",
+   "game_id": 2026020497,
+   "game": "TOR @ DAL",
+   "start_utc": "2026-12-10T00:30:00+00:00",
+   "pick": "T. Blueger to score (anytime)",
+   "p_model": 0.13411572859684895,
+   "p_market": 0.08598599301993301,
+   "price": 14.0,
+   "ev_raw": 0.8776202003558854,
+   "score": 0.00660241244452565,
+   "weight": 0.13717948717948722,
+   "experimental": true,
+   "p_push": 0.0,
+   "captured_at": "2026-12-09T21:04:46+00:00",
+   "leg": {
+    "game_id": 2026020497,
+    "decimal": 14.0,
+    "p_model": 0.13411572859684895,
+    "p_market": 0.08598599301993301,
+    "market": "player_goals",
+    "side": "over",
+    "point": 0.5,
+    "player_id": 8476927
+   },
+   "recommended": false,
+   "note": "experimental player model, paper-traded only",
+   "stat": "goals",
+   "player_id": 8476927,
+   "line": 0.5,
+   "rank": 8,
+   "has_edge": true
+  },
+  {
+   "kind": "player_goals",
+   "type": "Anytime goalscorer",
+   "game_id": 2026020496,
+   "game": "DET @ NJD",
+   "start_utc": "2026-12-10T00:00:00+00:00",
+   "pick": "C. Brown to score (anytime)",
+   "p_model": 0.33182501377232376,
+   "p_market": 0.28533730247944167,
+   "price": 3.4,
+   "ev_raw": 0.12820504682590073,
+   "score": 0.006377160395305622,
+   "weight": 0.13717948717948722,
+   "experimental": true,
+   "p_push": 0.0,
+   "captured_at": "2026-12-09T21:04:13+00:00",
+   "leg": {
+    "game_id": 2026020496,
+    "decimal": 3.4,
+    "p_model": 0.33182501377232376,
+    "p_market": 0.28533730247944167,
+    "market": "player_goals",
+    "side": "over",
+    "point": 0.5,
+    "player_id": 8477015
+   },
+   "recommended": false,
+   "note": "experimental player model, paper-traded only",
+   "stat": "goals",
+   "player_id": 8477015,
+   "line": 0.5,
+   "rank": 9,
+   "has_edge": true
+  },
+  {
+   "kind": "player_goals",
+   "type": "Anytime goalscorer",
+   "game_id": 2026020496,
+   "game": "DET @ NJD",
+   "start_utc": "2026-12-10T00:00:00+00:00",
+   "pick": "J. Compher to score (anytime)",
+   "p_model": 0.19034764992474007,
+   "p_market": 0.14464268784211615,
+   "price": 7.25,
+   "ev_raw": 0.38002046195436545,
+   "score": 0.006269783260052258,
+   "weight": 0.13717948717948722,
+   "experimental": true,
+   "p_push": 0.0,
+   "captured_at": "2026-12-09T21:04:13+00:00",
+   "leg": {
+    "game_id": 2026020496,
+    "decimal": 7.25,
+    "p_model": 0.19034764992474007,
+    "p_market": 0.14464268784211615,
+    "market": "player_goals",
+    "side": "over",
+    "point": 0.5,
+    "player_id": 8477456
+   },
+   "recommended": false,
+   "note": "experimental player model, paper-traded only",
+   "stat": "goals",
+   "player_id": 8477456,
+   "line": 0.5,
+   "rank": 10,
+   "has_edge": true
+  },
+  {
+   "kind": "player_points",
+   "type": "Player points",
+   "game_id": 2026020497,
+   "game": "TOR @ DAL",
+   "start_utc": "2026-12-10T00:30:00+00:00",
+   "pick": "W. Nylander Under 0.5 points",
+   "p_model": 0.5779137290736742,
+   "p_market": 0.4530264786759908,
+   "price": 2.1,
+   "ev_raw": 0.2136188310547159,
+   "score": 0.006244362519884173,
+   "weight": 0.05,
+   "experimental": true,
+   "p_push": 0.0,
+   "captured_at": "2026-12-09T21:04:29+00:00",
+   "leg": {
+    "game_id": 2026020497,
+    "decimal": 2.1,
+    "p_model": 0.5779137290736742,
+    "p_market": 0.4530264786759908,
+    "market": "player_points",
+    "side": "under",
+    "point": 0.5,
+    "player_id": 8477939
+   },
+   "recommended": false,
+   "note": "experimental player model, paper-traded only",
+   "stat": "points",
+   "player_id": 8477939,
+   "line": 0.5,
+   "rank": 11,
+   "has_edge": true
+  },
+  {
+   "kind": "player_points",
+   "type": "Player points",
+   "game_id": 2026020498,
+   "game": "SJS @ LAK",
+   "start_utc": "2026-12-10T02:30:00+00:00",
+   "pick": "B. Clarke Under 0.5 points",
+   "p_model": 0.607322606951167,
+   "p_market": 0.4872130542233627,
+   "price": 1.95,
+   "ev_raw": 0.18427908355477562,
+   "score": 0.006005477636390217,
+   "weight": 0.05,
+   "experimental": true,
+   "p_push": 0.0,
+   "captured_at": "2026-12-09T21:05:02+00:00",
+   "leg": {
+    "game_id": 2026020498,
+    "decimal": 1.95,
+    "p_model": 0.607322606951167,
+    "p_market": 0.4872130542233627,
+    "market": "player_points",
+    "side": "under",
+    "point": 0.5,
+    "player_id": 8482730
+   },
+   "recommended": false,
+   "note": "experimental player model, paper-traded only",
+   "stat": "points",
+   "player_id": 8482730,
+   "line": 0.5,
+   "rank": 12,
+   "has_edge": true
+  },
+  {
+   "kind": "player_goals",
+   "type": "Anytime goalscorer",
+   "game_id": 2026020497,
+   "game": "TOR @ DAL",
+   "start_utc": "2026-12-10T00:30:00+00:00",
+   "pick": "C. Sissons to score (anytime)",
+   "p_model": 0.15872279260678546,
+   "p_market": 0.11545656003068198,
+   "price": 10.0,
+   "ev_raw": 0.5872279260678547,
+   "score": 0.0059352395969782985,
+   "weight": 0.13717948717948722,
+   "experimental": true,
+   "p_push": 0.0,
+   "captured_at": "2026-12-09T21:04:46+00:00",
+   "leg": {
+    "game_id": 2026020497,
+    "decimal": 10.0,
+    "p_model": 0.15872279260678546,
+    "p_market": 0.11545656003068198,
+    "market": "player_goals",
+    "side": "over",
+    "point": 0.5,
+    "player_id": 8476925
+   },
+   "recommended": false,
+   "note": "experimental player model, paper-traded only",
+   "stat": "goals",
+   "player_id": 8476925,
+   "line": 0.5,
+   "rank": 13,
+   "has_edge": true
+  },
+  {
+   "kind": "player_points",
+   "type": "Player points",
+   "game_id": 2026020497,
+   "game": "TOR @ DAL",
+   "start_utc": "2026-12-10T00:30:00+00:00",
+   "pick": "R. Hintz Under 0.5 points",
+   "p_model": 0.5346145457855007,
+   "p_market": 0.4198931094713404,
+   "price": 2.25,
+   "ev_raw": 0.2028827280173766,
+   "score": 0.0057360718157080165,
+   "weight": 0.05,
+   "experimental": true,
+   "p_push": 0.0,
+   "captured_at": "2026-12-09T21:04:29+00:00",
+   "leg": {
+    "game_id": 2026020497,
+    "decimal": 2.25,
+    "p_model": 0.5346145457855007,
+    "p_market": 0.4198931094713404,
+    "market": "player_points",
+    "side": "under",
+    "point": 0.5,
+    "player_id": 8478449
+   },
+   "recommended": false,
+   "note": "experimental player model, paper-traded only",
+   "stat": "points",
+   "player_id": 8478449,
+   "line": 0.5,
+   "rank": 14,
+   "has_edge": true
+  },
+  {
+   "kind": "player_goals",
+   "type": "Anytime goalscorer",
+   "game_id": 2026020497,
+   "game": "TOR @ DAL",
+   "start_utc": "2026-12-10T00:30:00+00:00",
+   "pick": "J. Roslovic to score (anytime)",
+   "p_model": 0.23985772015727957,
+   "p_market": 0.19805418428188964,
+   "price": 4.8,
+   "ev_raw": 0.1513170567549419,
+   "score": 0.005734587613675287,
+   "weight": 0.13717948717948722,
+   "experimental": true,
+   "p_push": 0.0,
+   "captured_at": "2026-12-09T21:04:46+00:00",
+   "leg": {
+    "game_id": 2026020497,
+    "decimal": 4.8,
+    "p_model": 0.23985772015727957,
+    "p_market": 0.19805418428188964,
+    "market": "player_goals",
+    "side": "over",
+    "point": 0.5,
+    "player_id": 8478458
+   },
+   "recommended": false,
+   "note": "experimental player model, paper-traded only",
+   "stat": "goals",
+   "player_id": 8478458,
+   "line": 0.5,
+   "rank": 15,
+   "has_edge": true
+  },
+  {
+   "kind": "player_sog",
+   "type": "Player shots",
+   "game_id": 2026020497,
+   "game": "TOR @ DAL",
+   "start_utc": "2026-12-10T00:30:00+00:00",
+   "pick": "R. Hintz Under 2.5 shots",
+   "p_model": 0.729911745212946,
+   "p_market": 0.6178420939044058,
+   "price": 1.59,
+   "ev_raw": 0.1605596748885842,
+   "score": 0.00560348256542701,
+   "weight": 0.05,
+   "experimental": true,
+   "p_push": 0.0,
+   "captured_at": "2026-12-09T21:04:21+00:00",
+   "leg": {
+    "game_id": 2026020497,
+    "decimal": 1.59,
+    "p_model": 0.729911745212946,
+    "p_market": 0.6178420939044058,
+    "market": "player_sog",
+    "side": "under",
+    "point": 2.5,
+    "player_id": 8478449
+   },
+   "recommended": false,
+   "note": "experimental player model, paper-traded only",
+   "stat": "sog",
+   "player_id": 8478449,
+   "line": 2.5,
+   "rank": 16,
+   "has_edge": true
+  },
+  {
+   "kind": "player_sog",
+   "type": "Player shots",
+   "game_id": 2026020496,
+   "game": "DET @ NJD",
+   "start_utc": "2026-12-10T00:00:00+00:00",
+   "pick": "T. Meier Under 3.5 shots",
+   "p_model": 0.6631217675577328,
+   "p_market": 0.5584572612402077,
+   "price": 1.77,
+   "ev_raw": 0.17372552857718704,
+   "score": 0.005233225315876256,
+   "weight": 0.05,
+   "experimental": true,
+   "p_push": 0.0,
+   "captured_at": "2026-12-09T21:03:47+00:00",
+   "leg": {
+    "game_id": 2026020496,
+    "decimal": 1.77,
+    "p_model": 0.6631217675577328,
+    "p_market": 0.5584572612402077,
+    "market": "player_sog",
+    "side": "under",
+    "point": 3.5,
+    "player_id": 8478414
+   },
+   "recommended": false,
+   "note": "experimental player model, paper-traded only",
+   "stat": "sog",
+   "player_id": 8478414,
+   "line": 3.5,
+   "rank": 17,
+   "has_edge": true
+  },
+  {
+   "kind": "player_assists",
+   "type": "Player assists",
+   "game_id": 2026020497,
+   "game": "TOR @ DAL",
+   "start_utc": "2026-12-10T00:30:00+00:00",
+   "pick": "R. Hintz Under 0.5 assists",
+   "p_model": 0.6993792136613758,
+   "p_market": 0.597273944030688,
+   "price": 1.62,
+   "ev_raw": 0.13299432613142886,
+   "score": 0.005105263481534389,
+   "weight": 0.05,
+   "experimental": true,
+   "p_push": 0.0,
+   "captured_at": "2026-12-09T21:04:37+00:00",
+   "leg": {
+    "game_id": 2026020497,
+    "decimal": 1.62,
+    "p_model": 0.6993792136613758,
+    "p_market": 0.597273944030688,
+    "market": "player_assists",
+    "side": "under",
+    "point": 0.5,
+    "player_id": 8478449
+   },
+   "recommended": false,
+   "note": "experimental player model, paper-traded only",
+   "stat": "assists",
+   "player_id": 8478449,
+   "line": 0.5,
+   "rank": 18,
+   "has_edge": true
+  },
+  {
+   "kind": "player_sog",
+   "type": "Player shots",
+   "game_id": 2026020498,
+   "game": "SJS @ LAK",
+   "start_utc": "2026-12-10T02:30:00+00:00",
+   "pick": "B. Clarke Under 1.5 shots",
+   "p_model": 0.4818978426613898,
+   "p_market": 0.38156814875600487,
+   "price": 2.45,
+   "ev_raw": 0.18064971452040512,
+   "score": 0.0050164846952692466,
+   "weight": 0.05,
+   "experimental": true,
+   "p_push": 0.0,
+   "captured_at": "2026-12-09T21:04:54+00:00",
+   "leg": {
+    "game_id": 2026020498,
+    "decimal": 2.45,
+    "p_model": 0.4818978426613898,
+    "p_market": 0.38156814875600487,
+    "market": "player_sog",
+    "side": "under",
+    "point": 1.5,
+    "player_id": 8482730
+   },
+   "recommended": false,
+   "note": "experimental player model, paper-traded only",
+   "stat": "sog",
+   "player_id": 8482730,
+   "line": 1.5,
+   "rank": 19,
+   "has_edge": true
+  },
+  {
+   "kind": "player_assists",
+   "type": "Player assists",
+   "game_id": 2026020497,
+   "game": "TOR @ DAL",
+   "start_utc": "2026-12-10T00:30:00+00:00",
+   "pick": "W. Nylander Under 0.5 assists",
+   "p_model": 0.7192592659610114,
+   "p_market": 0.6214197198485423,
+   "price": 1.57,
+   "ev_raw": 0.12923704755878795,
+   "score": 0.004891977305623458,
+   "weight": 0.05,
+   "experimental": true,
+   "p_push": 0.0,
+   "captured_at": "2026-12-09T21:04:37+00:00",
+   "leg": {
+    "game_id": 2026020497,
+    "decimal": 1.57,
+    "p_model": 0.7192592659610114,
+    "p_market": 0.6214197198485423,
+    "market": "player_assists",
+    "side": "under",
+    "point": 0.5,
+    "player_id": 8477939
+   },
+   "recommended": false,
+   "note": "experimental player model, paper-traded only",
+   "stat": "assists",
+   "player_id": 8477939,
+   "line": 0.5,
+   "rank": 20,
+   "has_edge": true
+  },
+  {
+   "kind": "player_points",
+   "type": "Player points",
+   "game_id": 2026020496,
+   "game": "DET @ NJD",
+   "start_utc": "2026-12-10T00:00:00+00:00",
+   "pick": "A. Copp Over 0.5 points",
+   "p_model": 0.4940010685955274,
+   "p_market": 0.398319241626048,
+   "price": 2.35,
+   "ev_raw": 0.1609025111994894,
+   "score": 0.004784091348473971,
+   "weight": 0.05,
+   "experimental": true,
+   "p_push": 0.0,
+   "captured_at": "2026-12-09T21:03:56+00:00",
+   "leg": {
+    "game_id": 2026020496,
+    "decimal": 2.35,
+    "p_model": 0.4940010685955274,
+    "p_market": 0.398319241626048,
+    "market": "player_points",
+    "side": "over",
+    "point": 0.5,
+    "player_id": 8477429
+   },
+   "recommended": false,
+   "note": "experimental player model, paper-traded only",
+   "stat": "points",
+   "player_id": 8477429,
+   "line": 0.5,
+   "rank": 21,
+   "has_edge": true
+  },
+  {
+   "kind": "player_assists",
+   "type": "Player assists",
+   "game_id": 2026020497,
+   "game": "TOR @ DAL",
+   "start_utc": "2026-12-10T00:30:00+00:00",
+   "pick": "J. Benn Under 0.5 assists",
+   "p_model": 0.8340516155888386,
+   "p_market": 0.740538075695331,
+   "price": 1.29,
+   "ev_raw": 0.07592658410960176,
+   "score": 0.004675676994675376,
+   "weight": 0.05,
+   "experimental": true,
+   "p_push": 0.0,
+   "captured_at": "2026-12-09T21:04:37+00:00",
+   "leg": {
+    "game_id": 2026020497,
+    "decimal": 1.29,
+    "p_model": 0.8340516155888386,
+    "p_market": 0.740538075695331,
+    "market": "player_assists",
+    "side": "under",
+    "point": 0.5,
+    "player_id": 8473994
+   },
+   "recommended": false,
+   "note": "experimental player model, paper-traded only",
+   "stat": "assists",
+   "player_id": 8473994,
+   "line": 0.5,
+   "rank": 22,
+   "has_edge": true
+  },
+  {
+   "kind": "player_points",
+   "type": "Player points",
+   "game_id": 2026020497,
+   "game": "TOR @ DAL",
+   "start_utc": "2026-12-10T00:30:00+00:00",
+   "pick": "J. Roslovic Over 0.5 points",
+   "p_model": 0.4823881591958019,
+   "p_market": 0.3889893818215846,
+   "price": 2.39,
+   "ev_raw": 0.15290770047796665,
+   "score": 0.004669938868710866,
+   "weight": 0.05,
+   "experimental": true,
+   "p_push": 0.0,
+   "captured_at": "2026-12-09T21:04:29+00:00",
+   "leg": {
+    "game_id": 2026020497,
+    "decimal": 2.39,
+    "p_model": 0.4823881591958019,
+    "p_market": 0.3889893818215846,
+    "market": "player_points",
+    "side": "over",
+    "point": 0.5,
+    "player_id": 8478458
+   },
+   "recommended": false,
+   "note": "experimental player model, paper-traded only",
+   "stat": "points",
+   "player_id": 8478458,
+   "line": 0.5,
+   "rank": 23,
+   "has_edge": true
+  },
+  {
+   "kind": "player_points",
+   "type": "Player points",
+   "game_id": 2026020498,
+   "game": "SJS @ LAK",
+   "start_utc": "2026-12-10T02:30:00+00:00",
+   "pick": "A. Kempe Under 0.5 points",
+   "p_model": 0.43774350532481165,
+   "p_market": 0.3468877145347661,
+   "price": 2.7,
+   "ev_raw": 0.18190746437699157,
+   "score": 0.004542789539502279,
+   "weight": 0.05,
+   "experimental": true,
+   "p_push": 0.0,
+   "captured_at": "2026-12-09T21:05:02+00:00",
+   "leg": {
+    "game_id": 2026020498,
+    "decimal": 2.7,
+    "p_model": 0.43774350532481165,
+    "p_market": 0.3468877145347661,
+    "market": "player_points",
+    "side": "under",
+    "point": 0.5,
+    "player_id": 8477960
+   },
+   "recommended": false,
+   "note": "experimental player model, paper-traded only",
+   "stat": "points",
+   "player_id": 8477960,
+   "line": 0.5,
+   "rank": 24,
+   "has_edge": true
+  },
+  {
+   "kind": "player_goals",
+   "type": "Anytime goalscorer",
+   "game_id": 2026020497,
+   "game": "TOR @ DAL",
+   "start_utc": "2026-12-10T00:30:00+00:00",
+   "pick": "S. Steel to score (anytime)",
+   "p_model": 0.14883994481937501,
+   "p_market": 0.11609706187771059,
+   "price": 9.0,
+   "ev_raw": 0.3395595033743751,
+   "score": 0.004491651890715506,
+   "weight": 0.13717948717948722,
+   "experimental": true,
+   "p_push": 0.0,
+   "captured_at": "2026-12-09T21:04:46+00:00",
+   "leg": {
+    "game_id": 2026020497,
+    "decimal": 9.0,
+    "p_model": 0.14883994481937501,
+    "p_market": 0.11609706187771059,
+    "market": "player_goals",
+    "side": "over",
+    "point": 0.5,
+    "player_id": 8479351
+   },
+   "recommended": false,
+   "note": "experimental player model, paper-traded only",
+   "stat": "goals",
+   "player_id": 8479351,
+   "line": 0.5,
+   "rank": 25,
+   "has_edge": true
+  },
+  {
+   "kind": "player_sog",
+   "type": "Player shots",
+   "game_id": 2026020498,
+   "game": "SJS @ LAK",
+   "start_utc": "2026-12-10T02:30:00+00:00",
+   "pick": "L. Cagnoni Under 1.5 shots",
+   "p_model": 0.6131243679382634,
+   "p_market": 0.5234940262961898,
+   "price": 1.83,
+   "ev_raw": 0.12201759332702211,
+   "score": 0.0044815170821036815,
+   "weight": 0.05,
+   "experimental": true,
+   "p_push": 0.0,
+   "captured_at": "2026-12-09T21:04:54+00:00",
+   "leg": {
+    "game_id": 2026020498,
+    "decimal": 1.83,
+    "p_model": 0.6131243679382634,
+    "p_market": 0.5234940262961898,
+    "market": "player_sog",
+    "side": "under",
+    "point": 1.5,
+    "player_id": 8484152
+   },
+   "recommended": false,
+   "note": "experimental player model, paper-traded only",
+   "stat": "sog",
+   "player_id": 8484152,
+   "line": 1.5,
+   "rank": 26,
+   "has_edge": true
+  },
+  {
+   "kind": "player_points",
+   "type": "Player points",
+   "game_id": 2026020496,
+   "game": "DET @ NJD",
+   "start_utc": "2026-12-10T00:00:00+00:00",
+   "pick": "A. DeBrincat Under 0.5 points",
+   "p_model": 0.5325504667601418,
+   "p_market": 0.44309808369467063,
+   "price": 2.15,
+   "ev_raw": 0.1449835035343049,
+   "score": 0.00447261915327356,
+   "weight": 0.05,
+   "experimental": true,
+   "p_push": 0.0,
+   "captured_at": "2026-12-09T21:03:56+00:00",
+   "leg": {
+    "game_id": 2026020496,
+    "decimal": 2.15,
+    "p_model": 0.5325504667601418,
+    "p_market": 0.44309808369467063,
+    "market": "player_points",
+    "side": "under",
+    "point": 0.5,
+    "player_id": 8479337
+   },
+   "recommended": false,
+   "note": "experimental player model, paper-traded only",
+   "stat": "points",
+   "player_id": 8479337,
+   "line": 0.5,
+   "rank": 27,
+   "has_edge": true
+  },
+  {
+   "kind": "player_assists",
+   "type": "Player assists",
+   "game_id": 2026020496,
+   "game": "DET @ NJD",
+   "start_utc": "2026-12-10T00:00:00+00:00",
+   "pick": "L. Hughes Under 0.5 assists",
+   "p_model": 0.6602533915677737,
+   "p_market": 0.5713376037727438,
+   "price": 1.67,
+   "ev_raw": 0.1026231639181821,
+   "score": 0.004445789389751498,
+   "weight": 0.05,
+   "experimental": true,
+   "p_push": 0.0,
+   "captured_at": "2026-12-09T21:04:04+00:00",
+   "leg": {
+    "game_id": 2026020496,
+    "decimal": 1.67,
+    "p_model": 0.6602533915677737,
+    "p_market": 0.5713376037727438,
+    "market": "player_assists",
+    "side": "under",
+    "point": 0.5,
+    "player_id": 8482684
+   },
+   "recommended": false,
+   "note": "experimental player model, paper-traded only",
+   "stat": "assists",
+   "player_id": 8482684,
+   "line": 0.5,
+   "rank": 28,
+   "has_edge": true
+  },
+  {
+   "kind": "player_points",
+   "type": "Player points",
+   "game_id": 2026020497,
+   "game": "TOR @ DAL",
+   "start_utc": "2026-12-10T00:30:00+00:00",
+   "pick": "E. Cowan Over 0.5 points",
+   "p_model": 0.41981966774173696,
+   "p_market": 0.3310539872019465,
+   "price": 2.8,
+   "ev_raw": 0.17549506967686346,
+   "score": 0.004438284026989522,
+   "weight": 0.05,
+   "experimental": true,
+   "p_push": 0.0,
+   "captured_at": "2026-12-09T21:04:29+00:00",
+   "leg": {
+    "game_id": 2026020497,
+    "decimal": 2.8,
+    "p_model": 0.41981966774173696,
+    "p_market": 0.3310539872019465,
+    "market": "player_points",
+    "side": "over",
+    "point": 0.5,
+    "player_id": 8484158
+   },
+   "recommended": false,
+   "note": "experimental player model, paper-traded only",
+   "stat": "points",
+   "player_id": 8484158,
+   "line": 0.5,
+   "rank": 29,
+   "has_edge": true
+  },
+  {
+   "kind": "player_sog",
+   "type": "Player shots",
+   "game_id": 2026020496,
+   "game": "DET @ NJD",
+   "start_utc": "2026-12-10T00:00:00+00:00",
+   "pick": "D. Hamilton Under 2.5 shots",
+   "p_model": 0.6497798834142025,
+   "p_market": 0.562357234747753,
+   "price": 1.74,
+   "ev_raw": 0.1306169971407123,
+   "score": 0.004371132433322472,
+   "weight": 0.05,
+   "experimental": true,
+   "p_push": 0.0,
+   "captured_at": "2026-12-09T21:03:47+00:00",
+   "leg": {
+    "game_id": 2026020496,
+    "decimal": 1.74,
+    "p_model": 0.6497798834142025,
+    "p_market": 0.562357234747753,
+    "market": "player_sog",
+    "side": "under",
+    "point": 2.5,
+    "player_id": 8476462
+   },
+   "recommended": false,
+   "note": "experimental player model, paper-traded only",
+   "stat": "sog",
+   "player_id": 8476462,
+   "line": 2.5,
+   "rank": 30,
+   "has_edge": true
+  },
+  {
+   "kind": "player_points",
+   "type": "Player points",
+   "game_id": 2026020498,
+   "game": "SJS @ LAK",
+   "start_utc": "2026-12-10T02:30:00+00:00",
+   "pick": "T. Toffoli Under 0.5 points",
+   "p_model": 0.6723837389534297,
+   "p_market": 0.5851959157090978,
+   "price": 1.67,
+   "ev_raw": 0.1228808440522276,
+   "score": 0.004359391162216598,
+   "weight": 0.05,
+   "experimental": true,
+   "p_push": 0.0,
+   "captured_at": "2026-12-09T21:05:02+00:00",
+   "leg": {
+    "game_id": 2026020498,
+    "decimal": 1.67,
+    "p_model": 0.6723837389534297,
+    "p_market": 0.5851959157090978,
+    "market": "player_points",
+    "side": "under",
+    "point": 0.5,
+    "player_id": 8475726
+   },
+   "recommended": false,
+   "note": "experimental player model, paper-traded only",
+   "stat": "points",
+   "player_id": 8475726,
+   "line": 0.5,
+   "rank": 31,
+   "has_edge": true
+  },
+  {
+   "kind": "player_sog",
+   "type": "Player shots",
+   "game_id": 2026020498,
+   "game": "SJS @ LAK",
+   "start_utc": "2026-12-10T02:30:00+00:00",
+   "pick": "A. Panarin Under 2.5 shots",
+   "p_model": 0.4922703485492431,
+   "p_market": 0.40712911905594107,
+   "price": 2.3,
+   "ev_raw": 0.13222180166325914,
+   "score": 0.004257061474665103,
+   "weight": 0.05,
+   "experimental": true,
+   "p_push": 0.0,
+   "captured_at": "2026-12-09T21:04:54+00:00",
+   "leg": {
+    "game_id": 2026020498,
+    "decimal": 2.3,
+    "p_model": 0.4922703485492431,
+    "p_market": 0.40712911905594107,
+    "market": "player_sog",
+    "side": "under",
+    "point": 2.5,
+    "player_id": 8478550
+   },
+   "recommended": false,
+   "note": "experimental player model, paper-traded only",
+   "stat": "sog",
+   "player_id": 8478550,
+   "line": 2.5,
+   "rank": 32,
+   "has_edge": true
+  },
+  {
+   "kind": "player_points",
+   "type": "Player points",
+   "game_id": 2026020498,
+   "game": "SJS @ LAK",
+   "start_utc": "2026-12-10T02:30:00+00:00",
+   "pick": "A. Panarin Under 1.5 points",
+   "p_model": 0.6937669550426949,
+   "p_market": 0.6099472697694028,
+   "price": 1.61,
+   "ev_raw": 0.1169647976187389,
+   "score": 0.004190984263664605,
+   "weight": 0.05,
+   "experimental": true,
+   "p_push": 0.0,
+   "captured_at": "2026-12-09T21:05:02+00:00",
+   "leg": {
+    "game_id": 2026020498,
+    "decimal": 1.61,
+    "p_model": 0.6937669550426949,
+    "p_market": 0.6099472697694028,
+    "market": "player_points",
+    "side": "under",
+    "point": 1.5,
+    "player_id": 8478550
+   },
+   "recommended": false,
+   "note": "experimental player model, paper-traded only",
+   "stat": "points",
+   "player_id": 8478550,
+   "line": 1.5,
+   "rank": 33,
+   "has_edge": true
+  },
+  {
+   "kind": "player_points",
+   "type": "Player points",
+   "game_id": 2026020497,
+   "game": "TOR @ DAL",
+   "start_utc": "2026-12-10T00:30:00+00:00",
+   "pick": "K. Marchenko Under 0.5 points",
+   "p_model": 0.5774605227698103,
+   "p_market": 0.4948256144013151,
+   "price": 1.95,
+   "ev_raw": 0.12604801940113008,
+   "score": 0.004131745418424759,
+   "weight": 0.05,
+   "experimental": true,
+   "p_push": 0.0,
+   "captured_at": "2026-12-09T21:04:29+00:00",
+   "leg": {
+    "game_id": 2026020497,
+    "decimal": 1.95,
+    "p_model": 0.5774605227698103,
+    "p_market": 0.4948256144013151,
+    "market": "player_points",
+    "side": "under",
+    "point": 0.5,
+    "player_id": 8480893
+   },
+   "recommended": false,
+   "note": "experimental player model, paper-traded only",
+   "stat": "points",
+   "player_id": 8480893,
+   "line": 0.5,
+   "rank": 34,
+   "has_edge": true
+  },
+  {
+   "kind": "player_sog",
+   "type": "Player shots",
+   "game_id": 2026020498,
+   "game": "SJS @ LAK",
+   "start_utc": "2026-12-10T02:30:00+00:00",
+   "pick": "K. Fiala Under 2.5 shots",
+   "p_model": 0.6859155859518015,
+   "p_market": 0.6058772951396296,
+   "price": 1.59,
+   "ev_raw": 0.09060578166336436,
+   "score": 0.004001914540608592,
+   "weight": 0.05,
+   "experimental": true,
+   "p_push": 0.0,
+   "captured_at": "2026-12-09T21:04:54+00:00",
+   "leg": {
+    "game_id": 2026020498,
+    "decimal": 1.59,
+    "p_model": 0.6859155859518015,
+    "p_market": 0.6058772951396296,
+    "market": "player_sog",
+    "side": "under",
+    "point": 2.5,
+    "player_id": 8477942
+   },
+   "recommended": false,
+   "note": "experimental player model, paper-traded only",
+   "stat": "sog",
+   "player_id": 8477942,
+   "line": 2.5,
+   "rank": 35,
+   "has_edge": true
+  },
+  {
+   "kind": "player_assists",
+   "type": "Player assists",
+   "game_id": 2026020496,
+   "game": "DET @ NJD",
+   "start_utc": "2026-12-10T00:00:00+00:00",
+   "pick": "T. Meier Under 0.5 assists",
+   "p_model": 0.685286935477168,
+   "p_market": 0.6062689898093678,
+   "price": 1.61,
+   "ev_raw": 0.10331196611824056,
+   "score": 0.0039508972833900095,
+   "weight": 0.05,
+   "experimental": true,
+   "p_push": 0.0,
+   "captured_at": "2026-12-09T21:04:04+00:00",
+   "leg": {
+    "game_id": 2026020496,
+    "decimal": 1.61,
+    "p_model": 0.685286935477168,
+    "p_market": 0.6062689898093678,
+    "market": "player_assists",
+    "side": "under",
+    "point": 0.5,
+    "player_id": 8478414
+   },
+   "recommended": false,
+   "note": "experimental player model, paper-traded only",
+   "stat": "assists",
+   "player_id": 8478414,
+   "line": 0.5,
+   "rank": 36,
+   "has_edge": true
+  },
+  {
+   "kind": "player_points",
+   "type": "Player points",
+   "game_id": 2026020497,
+   "game": "TOR @ DAL",
+   "start_utc": "2026-12-10T00:30:00+00:00",
+   "pick": "J. Benn Under 0.5 points",
+   "p_model": 0.7028427267017061,
+   "p_market": 0.6243933336253783,
+   "price": 1.53,
+   "ev_raw": 0.07534937185361035,
+   "score": 0.00392246965381639,
+   "weight": 0.05,
+   "experimental": true,
+   "p_push": 0.0,
+   "captured_at": "2026-12-09T21:04:29+00:00",
+   "leg": {
+    "game_id": 2026020497,
+    "decimal": 1.53,
+    "p_model": 0.7028427267017061,
+    "p_market": 0.6243933336253783,
+    "market": "player_points",
+    "side": "under",
+    "point": 0.5,
+    "player_id": 8473994
+   },
+   "recommended": false,
+   "note": "experimental player model, paper-traded only",
+   "stat": "points",
+   "player_id": 8473994,
+   "line": 0.5,
+   "rank": 37,
+   "has_edge": true
+  },
+  {
+   "kind": "player_sog",
+   "type": "Player shots",
+   "game_id": 2026020497,
+   "game": "TOR @ DAL",
+   "start_utc": "2026-12-10T00:30:00+00:00",
+   "pick": "E. Cowan Over 1.5 shots",
+   "p_model": 0.490684273417896,
+   "p_market": 0.4123558324077126,
+   "price": 2.26,
+   "ev_raw": 0.1089464579244449,
+   "score": 0.003916422050509169,
+   "weight": 0.05,
+   "experimental": true,
+   "p_push": 0.0,
+   "captured_at": "2026-12-09T21:04:21+00:00",
+   "leg": {
+    "game_id": 2026020497,
+    "decimal": 2.26,
+    "p_model": 0.490684273417896,
+    "p_market": 0.4123558324077126,
+    "market": "player_sog",
+    "side": "over",
+    "point": 1.5,
+    "player_id": 8484158
+   },
+   "recommended": false,
+   "note": "experimental player model, paper-traded only",
+   "stat": "sog",
+   "player_id": 8484158,
+   "line": 1.5,
+   "rank": 38,
+   "has_edge": true
+  },
+  {
+   "kind": "player_points",
+   "type": "Player points",
+   "game_id": 2026020496,
+   "game": "DET @ NJD",
+   "start_utc": "2026-12-10T00:00:00+00:00",
+   "pick": "V. Arvidsson Under 0.5 points",
+   "p_model": 0.5622822118836122,
+   "p_market": 0.48469718106388127,
+   "price": 1.95,
+   "ev_raw": 0.09645031317304364,
+   "score": 0.003879251540986545,
+   "weight": 0.05,
+   "experimental": true,
+   "p_push": 0.0,
+   "captured_at": "2026-12-09T21:03:56+00:00",
+   "leg": {
+    "game_id": 2026020496,
+    "decimal": 1.95,
+    "p_model": 0.5622822118836122,
+    "p_market": 0.48469718106388127,
+    "market": "player_points",
+    "side": "under",
+    "point": 0.5,
+    "player_id": 8478042
+   },
+   "recommended": false,
+   "note": "experimental player model, paper-traded only",
+   "stat": "points",
+   "player_id": 8478042,
+   "line": 0.5,
+   "rank": 39,
+   "has_edge": true
+  },
+  {
+   "kind": "player_sog",
+   "type": "Player shots",
+   "game_id": 2026020497,
+   "game": "TOR @ DAL",
+   "start_utc": "2026-12-10T00:30:00+00:00",
+   "pick": "J. Roslovic Over 1.5 shots",
+   "p_model": 0.6241382011036885,
+   "p_market": 0.5474045259993698,
+   "price": 1.74,
+   "ev_raw": 0.08600046992041788,
+   "score": 0.0038366837552159306,
+   "weight": 0.05,
+   "experimental": true,
+   "p_push": 0.0,
+   "captured_at": "2026-12-09T21:04:21+00:00",
+   "leg": {
+    "game_id": 2026020497,
+    "decimal": 1.74,
+    "p_model": 0.6241382011036885,
+    "p_market": 0.5474045259993698,
+    "market": "player_sog",
+    "side": "over",
+    "point": 1.5,
+    "player_id": 8478458
+   },
+   "recommended": false,
+   "note": "experimental player model, paper-traded only",
+   "stat": "sog",
+   "player_id": 8478458,
+   "line": 1.5,
+   "rank": 40,
+   "has_edge": true
+  },
+  {
+   "kind": "player_goals",
+   "type": "Anytime goalscorer",
+   "game_id": 2026020497,
+   "game": "TOR @ DAL",
+   "start_utc": "2026-12-10T00:30:00+00:00",
+   "pick": "N. Paul to score (anytime)",
+   "p_model": 0.1815961302512351,
+   "p_market": 0.15455017689881564,
+   "price": 6.5,
+   "ev_raw": 0.18037484663302827,
+   "score": 0.0037101500111652356,
+   "weight": 0.13717948717948722,
+   "experimental": true,
+   "p_push": 0.0,
+   "captured_at": "2026-12-09T21:04:46+00:00",
+   "leg": {
+    "game_id": 2026020497,
+    "decimal": 6.5,
+    "p_model": 0.1815961302512351,
+    "p_market": 0.15455017689881564,
+    "market": "player_goals",
+    "side": "over",
+    "point": 0.5,
+    "player_id": 8477426
+   },
+   "recommended": false,
+   "note": "experimental player model, paper-traded only",
+   "stat": "goals",
+   "player_id": 8477426,
+   "line": 0.5,
+   "rank": 41,
+   "has_edge": true
+  },
+  {
+   "kind": "player_sog",
+   "type": "Player shots",
+   "game_id": 2026020496,
+   "game": "DET @ NJD",
+   "start_utc": "2026-12-10T00:00:00+00:00",
+   "pick": "L. Hughes Under 2.5 shots",
+   "p_model": 0.6730025507103417,
+   "p_market": 0.5994529208060829,
+   "price": 1.61,
+   "ev_raw": 0.08353410664365013,
+   "score": 0.0036774814952129364,
+   "weight": 0.05,
+   "experimental": true,
+   "p_push": 0.0,
+   "captured_at": "2026-12-09T21:03:47+00:00",
+   "leg": {
+    "game_id": 2026020496,
+    "decimal": 1.61,
+    "p_model": 0.6730025507103417,
+    "p_market": 0.5994529208060829,
+    "market": "player_sog",
+    "side": "under",
+    "point": 2.5,
+    "player_id": 8482684
+   },
+   "recommended": false,
+   "note": "experimental player model, paper-traded only",
+   "stat": "sog",
+   "player_id": 8482684,
+   "line": 2.5,
+   "rank": 42,
+   "has_edge": true
+  },
+  {
+   "kind": "player_sog",
+   "type": "Player shots",
+   "game_id": 2026020498,
+   "game": "SJS @ LAK",
+   "start_utc": "2026-12-10T02:30:00+00:00",
+   "pick": "A. Kempe Under 2.5 shots",
+   "p_model": 0.5092423900166747,
+   "p_market": 0.4362583839169708,
+   "price": 2.2,
+   "ev_raw": 0.12033325803668449,
+   "score": 0.003649200304985195,
+   "weight": 0.05,
+   "experimental": true,
+   "p_push": 0.0,
+   "captured_at": "2026-12-09T21:04:54+00:00",
+   "leg": {
+    "game_id": 2026020498,
+    "decimal": 2.2,
+    "p_model": 0.5092423900166747,
+    "p_market": 0.4362583839169708,
+    "market": "player_sog",
+    "side": "under",
+    "point": 2.5,
+    "player_id": 8477960
+   },
+   "recommended": false,
+   "note": "experimental player model, paper-traded only",
+   "stat": "sog",
+   "player_id": 8477960,
+   "line": 2.5,
+   "rank": 43,
+   "has_edge": true
+  },
+  {
+   "kind": "player_points",
+   "type": "Player points",
+   "game_id": 2026020497,
+   "game": "TOR @ DAL",
+   "start_utc": "2026-12-10T00:30:00+00:00",
+   "pick": "J. Tavares Under 0.5 points",
+   "p_model": 0.5907671570519681,
+   "p_market": 0.5181709580873837,
+   "price": 1.83,
+   "ev_raw": 0.08110389740510171,
+   "score": 0.0036298099482292238,
+   "weight": 0.05,
+   "experimental": true,
+   "p_push": 0.0,
+   "captured_at": "2026-12-09T21:04:29+00:00",
+   "leg": {
+    "game_id": 2026020497,
+    "decimal": 1.83,
+    "p_model": 0.5907671570519681,
+    "p_market": 0.5181709580873837,
+    "market": "player_points",
+    "side": "under",
+    "point": 0.5,
+    "player_id": 8475166
+   },
+   "recommended": false,
+   "note": "experimental player model, paper-traded only",
+   "stat": "points",
+   "player_id": 8475166,
+   "line": 0.5,
+   "rank": 44,
+   "has_edge": true
+  },
+  {
+   "kind": "player_points",
+   "type": "Player points",
+   "game_id": 2026020498,
+   "game": "SJS @ LAK",
+   "start_utc": "2026-12-10T02:30:00+00:00",
+   "pick": "A. Wennberg Over 0.5 points",
+   "p_model": 0.5096003036651748,
+   "p_market": 0.43817027246646667,
+   "price": 2.13,
+   "ev_raw": 0.08544864680682229,
+   "score": 0.0035715015599354083,
+   "weight": 0.05,
+   "experimental": true,
+   "p_push": 0.0,
+   "captured_at": "2026-12-09T21:05:02+00:00",
+   "leg": {
+    "game_id": 2026020498,
+    "decimal": 2.13,
+    "p_model": 0.5096003036651748,
+    "p_market": 0.43817027246646667,
+    "market": "player_points",
+    "side": "over",
+    "point": 0.5,
+    "player_id": 8477505
+   },
+   "recommended": false,
+   "note": "experimental player model, paper-traded only",
+   "stat": "points",
+   "player_id": 8477505,
+   "line": 0.5,
+   "rank": 45,
+   "has_edge": true
+  },
+  {
+   "kind": "player_goals",
+   "type": "Anytime goalscorer",
+   "game_id": 2026020496,
+   "game": "DET @ NJD",
+   "start_utc": "2026-12-10T00:00:00+00:00",
+   "pick": "E. Rodrigues to score (anytime)",
+   "p_model": 0.21027194354289414,
+   "p_market": 0.18691588785046728,
+   "price": 5.0,
+   "ev_raw": 0.051359717714470676,
+   "score": 0.003203971742422659,
+   "weight": 0.13717948717948722,
+   "experimental": true,
+   "p_push": 0.0,
+   "captured_at": "2026-12-09T21:04:13+00:00",
+   "leg": {
+    "game_id": 2026020496,
+    "decimal": 5.0,
+    "p_model": 0.21027194354289414,
+    "p_market": 0.18691588785046728,
+    "market": "player_goals",
+    "side": "over",
+    "point": 0.5,
+    "player_id": 8478542
+   },
+   "recommended": false,
+   "note": "experimental player model, paper-traded only",
+   "stat": "goals",
+   "player_id": 8478542,
+   "line": 0.5,
+   "rank": 46,
+   "has_edge": true
+  },
+  {
+   "kind": "player_sog",
+   "type": "Player shots",
+   "game_id": 2026020498,
+   "game": "SJS @ LAK",
+   "start_utc": "2026-12-10T02:30:00+00:00",
+   "pick": "K. Sherwood Over 1.5 shots",
+   "p_model": 0.5551503793959073,
+   "p_market": 0.4914474145560705,
+   "price": 1.92,
+   "ev_raw": 0.06588872844014193,
+   "score": 0.0031851482419918394,
+   "weight": 0.05,
+   "experimental": true,
+   "p_push": 0.0,
+   "captured_at": "2026-12-09T21:04:54+00:00",
+   "leg": {
+    "game_id": 2026020498,
+    "decimal": 1.92,
+    "p_model": 0.5551503793959073,
+    "p_market": 0.4914474145560705,
+    "market": "player_sog",
+    "side": "over",
+    "point": 1.5,
+    "player_id": 8480748
+   },
+   "recommended": false,
+   "note": "experimental player model, paper-traded only",
+   "stat": "sog",
+   "player_id": 8480748,
+   "line": 1.5,
+   "rank": 47,
+   "has_edge": true
+  },
+  {
+   "kind": "player_goals",
+   "type": "Anytime goalscorer",
+   "game_id": 2026020497,
+   "game": "TOR @ DAL",
+   "start_utc": "2026-12-10T00:30:00+00:00",
+   "pick": "B. Duhaime to score (anytime)",
+   "p_model": 0.10209852381747264,
+   "p_market": 0.0798923981412914,
+   "price": 15.0,
+   "ev_raw": 0.5314778572620896,
+   "score": 0.003046224932501787,
+   "weight": 0.13717948717948722,
+   "experimental": true,
+   "p_push": 0.0,
+   "captured_at": "2026-12-09T21:04:46+00:00",
+   "leg": {
+    "game_id": 2026020497,
+    "decimal": 15.0,
+    "p_model": 0.10209852381747264,
+    "p_market": 0.0798923981412914,
+    "market": "player_goals",
+    "side": "over",
+    "point": 0.5,
+    "player_id": 8479520
+   },
+   "recommended": false,
+   "note": "experimental player model, paper-traded only",
+   "stat": "goals",
+   "player_id": 8479520,
+   "line": 0.5,
+   "rank": 48,
+   "has_edge": true
+  },
+  {
+   "kind": "player_sog",
+   "type": "Player shots",
+   "game_id": 2026020497,
+   "game": "TOR @ DAL",
+   "start_utc": "2026-12-10T00:30:00+00:00",
+   "pick": "M. Heiskanen Under 1.5 shots",
+   "p_model": 0.48192359099235016,
+   "p_market": 0.4224924605106869,
+   "price": 2.22,
+   "ev_raw": 0.06987037200301749,
+   "score": 0.0029715565240831633,
+   "weight": 0.05,
+   "experimental": true,
+   "p_push": 0.0,
+   "captured_at": "2026-12-09T21:04:21+00:00",
+   "leg": {
+    "game_id": 2026020497,
+    "decimal": 2.22,
+    "p_model": 0.48192359099235016,
+    "p_market": 0.4224924605106869,
+    "market": "player_sog",
+    "side": "under",
+    "point": 1.5,
+    "player_id": 8480036
+   },
+   "recommended": false,
+   "note": "experimental player model, paper-traded only",
+   "stat": "sog",
+   "player_id": 8480036,
+   "line": 1.5,
+   "rank": 49,
+   "has_edge": true
+  },
+  {
+   "kind": "player_sog",
+   "type": "Player shots",
+   "game_id": 2026020497,
+   "game": "TOR @ DAL",
+   "start_utc": "2026-12-10T00:30:00+00:00",
+   "pick": "A. Matthews Under 2.5 shots",
+   "p_model": 0.47691599714261046,
+   "p_market": 0.4175397871049942,
+   "price": 2.25,
+   "ev_raw": 0.07306099357087348,
+   "score": 0.0029688105018808144,
+   "weight": 0.05,
+   "experimental": true,
+   "p_push": 0.0,
+   "captured_at": "2026-12-09T21:04:21+00:00",
+   "leg": {
+    "game_id": 2026020497,
+    "decimal": 2.25,
+    "p_model": 0.47691599714261046,
+    "p_market": 0.4175397871049942,
+    "market": "player_sog",
+    "side": "under",
+    "point": 2.5,
+    "player_id": 8479318
+   },
+   "recommended": false,
+   "note": "experimental player model, paper-traded only",
+   "stat": "sog",
+   "player_id": 8479318,
+   "line": 2.5,
+   "rank": 50,
+   "has_edge": true
+  },
+  {
+   "kind": "player_assists",
+   "type": "Player assists",
+   "game_id": 2026020496,
+   "game": "DET @ NJD",
+   "start_utc": "2026-12-10T00:00:00+00:00",
+   "pick": "E. Rodrigues Under 0.5 assists",
+   "p_model": 0.778287760749926,
+   "p_market": 0.7196898496240651,
+   "price": 1.33,
+   "ev_raw": 0.03512272179740167,
+   "score": 0.0029298955562930443,
+   "weight": 0.05,
+   "experimental": true,
+   "p_push": 0.0,
+   "captured_at": "2026-12-09T21:04:04+00:00",
+   "leg": {
+    "game_id": 2026020496,
+    "decimal": 1.33,
+    "p_model": 0.778287760749926,
+    "p_market": 0.7196898496240651,
+    "market": "player_assists",
+    "side": "under",
+    "point": 0.5,
+    "player_id": 8478542
+   },
+   "recommended": false,
+   "note": "experimental player model, paper-traded only",
+   "stat": "assists",
+   "player_id": 8478542,
+   "line": 0.5,
+   "rank": 51,
+   "has_edge": true
+  },
+  {
+   "kind": "player_assists",
+   "type": "Player assists",
+   "game_id": 2026020496,
+   "game": "DET @ NJD",
+   "start_utc": "2026-12-10T00:00:00+00:00",
+   "pick": "C. Brown Under 0.5 assists",
+   "p_model": 0.6883317749396243,
+   "p_market": 0.6301117293764777,
+   "price": 1.53,
+   "ev_raw": 0.05314761565762516,
+   "score": 0.0029110022781573264,
+   "weight": 0.05,
+   "experimental": true,
+   "p_push": 0.0,
+   "captured_at": "2026-12-09T21:04:04+00:00",
+   "leg": {
+    "game_id": 2026020496,
+    "decimal": 1.53,
+    "p_model": 0.6883317749396243,
+    "p_market": 0.6301117293764777,
+    "market": "player_assists",
+    "side": "under",
+    "point": 0.5,
+    "player_id": 8477015
+   },
+   "recommended": false,
+   "note": "experimental player model, paper-traded only",
+   "stat": "assists",
+   "player_id": 8477015,
+   "line": 0.5,
+   "rank": 52,
+   "has_edge": true
+  },
+  {
+   "kind": "player_assists",
+   "type": "Player assists",
+   "game_id": 2026020497,
+   "game": "TOR @ DAL",
+   "start_utc": "2026-12-10T00:30:00+00:00",
+   "pick": "K. Marchenko Under 0.5 assists",
+   "p_model": 0.7219671267100833,
+   "p_market": 0.6644187355886602,
+   "price": 1.44,
+   "ev_raw": 0.03963266246251995,
+   "score": 0.002877419556071159,
+   "weight": 0.05,
+   "experimental": true,
+   "p_push": 0.0,
+   "captured_at": "2026-12-09T21:04:37+00:00",
+   "leg": {
+    "game_id": 2026020497,
+    "decimal": 1.44,
+    "p_model": 0.7219671267100833,
+    "p_market": 0.6644187355886602,
+    "market": "player_assists",
+    "side": "under",
+    "point": 0.5,
+    "player_id": 8480893
+   },
+   "recommended": false,
+   "note": "experimental player model, paper-traded only",
+   "stat": "assists",
+   "player_id": 8480893,
+   "line": 0.5,
+   "rank": 53,
+   "has_edge": true
+  },
+  {
+   "kind": "player_sog",
+   "type": "Player shots",
+   "game_id": 2026020497,
+   "game": "TOR @ DAL",
+   "start_utc": "2026-12-10T00:30:00+00:00",
+   "pick": "W. Nylander Under 2.5 shots",
+   "p_model": 0.6662323105161387,
+   "p_market": 0.6088984431797357,
+   "price": 1.57,
+   "ev_raw": 0.045984727510337886,
+   "score": 0.0028666933668201502,
+   "weight": 0.05,
+   "experimental": true,
+   "p_push": 0.0,
+   "captured_at": "2026-12-09T21:04:21+00:00",
+   "leg": {
+    "game_id": 2026020497,
+    "decimal": 1.57,
+    "p_model": 0.6662323105161387,
+    "p_market": 0.6088984431797357,
+    "market": "player_sog",
+    "side": "under",
+    "point": 2.5,
+    "player_id": 8477939
+   },
+   "recommended": false,
+   "note": "experimental player model, paper-traded only",
+   "stat": "sog",
+   "player_id": 8477939,
+   "line": 2.5,
+   "rank": 54,
+   "has_edge": true
+  },
+  {
+   "kind": "player_assists",
+   "type": "Player assists",
+   "game_id": 2026020497,
+   "game": "TOR @ DAL",
+   "start_utc": "2026-12-10T00:30:00+00:00",
+   "pick": "J. Roslovic Over 0.5 assists",
+   "p_model": 0.3176419131684851,
+   "p_market": 0.2603198389244132,
+   "price": 3.5,
+   "ev_raw": 0.1117466960896979,
+   "score": 0.0028661037122035965,
+   "weight": 0.05,
+   "experimental": true,
+   "p_push": 0.0,
+   "captured_at": "2026-12-09T21:04:37+00:00",
+   "leg": {
+    "game_id": 2026020497,
+    "decimal": 3.5,
+    "p_model": 0.3176419131684851,
+    "p_market": 0.2603198389244132,
+    "market": "player_assists",
+    "side": "over",
+    "point": 0.5,
+    "player_id": 8478458
+   },
+   "recommended": false,
+   "note": "experimental player model, paper-traded only",
+   "stat": "assists",
+   "player_id": 8478458,
+   "line": 0.5,
+   "rank": 55,
+   "has_edge": true
+  },
+  {
+   "kind": "player_assists",
+   "type": "Player assists",
+   "game_id": 2026020497,
+   "game": "TOR @ DAL",
+   "start_utc": "2026-12-10T00:30:00+00:00",
+   "pick": "T. Harley Over 0.5 assists",
+   "p_model": 0.3814065874554696,
+   "p_market": 0.3243184120844256,
+   "price": 2.8,
+   "ev_raw": 0.06793844487531486,
+   "score": 0.0028544087685522025,
+   "weight": 0.05,
+   "experimental": true,
+   "p_push": 0.0,
+   "captured_at": "2026-12-09T21:04:37+00:00",
+   "leg": {
+    "game_id": 2026020497,
+    "decimal": 2.8,
+    "p_model": 0.3814065874554696,
+    "p_market": 0.3243184120844256,
+    "market": "player_assists",
+    "side": "over",
+    "point": 0.5,
+    "player_id": 8481581
+   },
+   "recommended": false,
+   "note": "experimental player model, paper-traded only",
+   "stat": "assists",
+   "player_id": 8481581,
+   "line": 0.5,
+   "rank": 56,
+   "has_edge": true
+  },
+  {
+   "kind": "player_points",
+   "type": "Player points",
+   "game_id": 2026020497,
+   "game": "TOR @ DAL",
+   "start_utc": "2026-12-10T00:30:00+00:00",
+   "pick": "T. Seguin Under 0.5 points",
+   "p_model": 0.6332870355467393,
+   "p_market": 0.5764822443463689,
+   "price": 1.65,
+   "ev_raw": 0.04492360865211975,
+   "score": 0.0028402395600185208,
+   "weight": 0.05,
+   "experimental": true,
+   "p_push": 0.0,
+   "captured_at": "2026-12-09T21:04:29+00:00",
+   "leg": {
+    "game_id": 2026020497,
+    "decimal": 1.65,
+    "p_model": 0.6332870355467393,
+    "p_market": 0.5764822443463689,
+    "market": "player_points",
+    "side": "under",
+    "point": 0.5,
+    "player_id": 8475794
+   },
+   "recommended": false,
+   "note": "experimental player model, paper-traded only",
+   "stat": "points",
+   "player_id": 8475794,
+   "line": 0.5,
+   "rank": 57,
+   "has_edge": true
+  },
+  {
+   "kind": "player_points",
+   "type": "Player points",
+   "game_id": 2026020496,
+   "game": "DET @ NJD",
+   "start_utc": "2026-12-10T00:00:00+00:00",
+   "pick": "T. Meier Under 0.5 points",
+   "p_model": 0.46149364580233143,
+   "p_market": 0.4061133320654883,
+   "price": 2.3,
+   "ev_raw": 0.06143538534536219,
+   "score": 0.002769015686842158,
+   "weight": 0.05,
+   "experimental": true,
+   "p_push": 0.0,
+   "captured_at": "2026-12-09T21:03:56+00:00",
+   "leg": {
+    "game_id": 2026020496,
+    "decimal": 2.3,
+    "p_model": 0.46149364580233143,
+    "p_market": 0.4061133320654883,
+    "market": "player_points",
+    "side": "under",
+    "point": 0.5,
+    "player_id": 8478414
+   },
+   "recommended": false,
+   "note": "experimental player model, paper-traded only",
+   "stat": "points",
+   "player_id": 8478414,
+   "line": 0.5,
+   "rank": 58,
+   "has_edge": true
+  },
+  {
+   "kind": "player_assists",
+   "type": "Player assists",
+   "game_id": 2026020497,
+   "game": "TOR @ DAL",
+   "start_utc": "2026-12-10T00:30:00+00:00",
+   "pick": "M. Heiskanen Under 0.5 assists",
+   "p_model": 0.5761396188480155,
+   "p_market": 0.5213675213675169,
+   "price": 1.8,
+   "ev_raw": 0.037051313926427853,
+   "score": 0.0027386048740249305,
+   "weight": 0.05,
+   "experimental": true,
+   "p_push": 0.0,
+   "captured_at": "2026-12-09T21:04:37+00:00",
+   "leg": {
+    "game_id": 2026020497,
+    "decimal": 1.8,
+    "p_model": 0.5761396188480155,
+    "p_market": 0.5213675213675169,
+    "market": "player_assists",
+    "side": "under",
+    "point": 0.5,
+    "player_id": 8480036
+   },
+   "recommended": false,
+   "note": "experimental player model, paper-traded only",
+   "stat": "assists",
+   "player_id": 8480036,
+   "line": 0.5,
+   "rank": 59,
+   "has_edge": true
+  },
+  {
+   "kind": "player_assists",
+   "type": "Player assists",
+   "game_id": 2026020497,
+   "game": "TOR @ DAL",
+   "start_utc": "2026-12-10T00:30:00+00:00",
+   "pick": "J. Tavares Under 0.5 assists",
+   "p_model": 0.7442883446581581,
+   "p_market": 0.6899298970256864,
+   "price": 1.4,
+   "ev_raw": 0.042003682521421226,
+   "score": 0.002717922381623583,
+   "weight": 0.05,
+   "experimental": true,
+   "p_push": 0.0,
+   "captured_at": "2026-12-09T21:04:37+00:00",
+   "leg": {
+    "game_id": 2026020497,
+    "decimal": 1.4,
+    "p_model": 0.7442883446581581,
+    "p_market": 0.6899298970256864,
+    "market": "player_assists",
+    "side": "under",
+    "point": 0.5,
+    "player_id": 8475166
+   },
+   "recommended": false,
+   "note": "experimental player model, paper-traded only",
+   "stat": "assists",
+   "player_id": 8475166,
+   "line": 0.5,
+   "rank": 60,
+   "has_edge": true
+  },
+  {
+   "kind": "player_points",
+   "type": "Player points",
+   "game_id": 2026020496,
+   "game": "DET @ NJD",
+   "start_utc": "2026-12-10T00:00:00+00:00",
+   "pick": "D. Hamilton Under 0.5 points",
+   "p_model": 0.647092405893815,
+   "p_market": 0.5931744619083046,
+   "price": 1.62,
+   "ev_raw": 0.04828969754798035,
+   "score": 0.002695897199275521,
+   "weight": 0.05,
+   "experimental": true,
+   "p_push": 0.0,
+   "captured_at": "2026-12-09T21:03:56+00:00",
+   "leg": {
+    "game_id": 2026020496,
+    "decimal": 1.62,
+    "p_model": 0.647092405893815,
+    "p_market": 0.5931744619083046,
+    "market": "player_points",
+    "side": "under",
+    "point": 0.5,
+    "player_id": 8476462
+   },
+   "recommended": false,
+   "note": "experimental player model, paper-traded only",
+   "stat": "points",
+   "player_id": 8476462,
+   "line": 0.5,
+   "rank": 61,
+   "has_edge": true
+  },
+  {
+   "kind": "player_points",
+   "type": "Player points",
+   "game_id": 2026020497,
+   "game": "TOR @ DAL",
+   "start_utc": "2026-12-10T00:30:00+00:00",
+   "pick": "T. Harley Over 0.5 points",
+   "p_model": 0.45246340310836264,
+   "p_market": 0.3989671595710964,
+   "price": 2.32,
+   "ev_raw": 0.04971509521140127,
+   "score": 0.0026748121768633117,
+   "weight": 0.05,
+   "experimental": true,
+   "p_push": 0.0,
+   "captured_at": "2026-12-09T21:04:29+00:00",
+   "leg": {
+    "game_id": 2026020497,
+    "decimal": 2.32,
+    "p_model": 0.45246340310836264,
+    "p_market": 0.3989671595710964,
+    "market": "player_points",
+    "side": "over",
+    "point": 0.5,
+    "player_id": 8481581
+   },
+   "recommended": false,
+   "note": "experimental player model, paper-traded only",
+   "stat": "points",
+   "player_id": 8481581,
+   "line": 0.5,
+   "rank": 62,
+   "has_edge": true
+  },
+  {
+   "kind": "player_points",
+   "type": "Player points",
+   "game_id": 2026020498,
+   "game": "SJS @ LAK",
+   "start_utc": "2026-12-10T02:30:00+00:00",
+   "pick": "K. Fiala Under 0.5 points",
+   "p_model": 0.5190268237612976,
+   "p_market": 0.46571973062329564,
+   "price": 2.03,
+   "ev_raw": 0.053624452235433995,
+   "score": 0.0026653546569000985,
+   "weight": 0.05,
+   "experimental": true,
+   "p_push": 0.0,
+   "captured_at": "2026-12-09T21:05:02+00:00",
+   "leg": {
+    "game_id": 2026020498,
+    "decimal": 2.03,
+    "p_model": 0.5190268237612976,
+    "p_market": 0.46571973062329564,
+    "market": "player_points",
+    "side": "under",
+    "point": 0.5,
+    "player_id": 8477942
+   },
+   "recommended": false,
+   "note": "experimental player model, paper-traded only",
+   "stat": "points",
+   "player_id": 8477942,
+   "line": 0.5,
+   "rank": 63,
+   "has_edge": true
+  },
+  {
+   "kind": "player_goals",
+   "type": "Anytime goalscorer",
+   "game_id": 2026020497,
+   "game": "TOR @ DAL",
+   "start_utc": "2026-12-10T00:30:00+00:00",
+   "pick": "J. Hryckowian to score (anytime)",
+   "p_model": 0.1779924616410259,
+   "p_market": 0.1585805228227008,
+   "price": 6.25,
+   "ev_raw": 0.11245288525641184,
+   "score": 0.0026629198122574173,
+   "weight": 0.13717948717948722,
+   "experimental": true,
+   "p_push": 0.0,
+   "captured_at": "2026-12-09T21:04:46+00:00",
+   "leg": {
+    "game_id": 2026020497,
+    "decimal": 6.25,
+    "p_model": 0.1779924616410259,
+    "p_market": 0.1585805228227008,
+    "market": "player_goals",
+    "side": "over",
+    "point": 0.5,
+    "player_id": 8484829
+   },
+   "recommended": false,
+   "note": "experimental player model, paper-traded only",
+   "stat": "goals",
+   "player_id": 8484829,
+   "line": 0.5,
+   "rank": 64,
+   "has_edge": true
+  },
+  {
+   "kind": "player_assists",
+   "type": "Player assists",
+   "game_id": 2026020496,
+   "game": "DET @ NJD",
+   "start_utc": "2026-12-10T00:00:00+00:00",
+   "pick": "A. DeBrincat Under 0.5 assists",
+   "p_model": 0.7010638867283651,
+   "p_market": 0.6485419342562473,
+   "price": 1.5,
+   "ev_raw": 0.05159583009254759,
+   "score": 0.0026260976236058887,
+   "weight": 0.05,
+   "experimental": true,
+   "p_push": 0.0,
+   "captured_at": "2026-12-09T21:04:04+00:00",
+   "leg": {
+    "game_id": 2026020496,
+    "decimal": 1.5,
+    "p_model": 0.7010638867283651,
+    "p_market": 0.6485419342562473,
+    "market": "player_assists",
+    "side": "under",
+    "point": 0.5,
+    "player_id": 8479337
+   },
+   "recommended": false,
+   "note": "experimental player model, paper-traded only",
+   "stat": "assists",
+   "player_id": 8479337,
+   "line": 0.5,
+   "rank": 65,
+   "has_edge": true
+  },
+  {
+   "kind": "totals",
+   "type": "Total",
+   "game_id": 2026020496,
+   "game": "DET @ NJD",
+   "start_utc": "2026-12-10T00:00:00+00:00",
+   "pick": "Over 6",
+   "p_model": 0.5268210277763083,
+   "p_market": 0.47435889466098885,
+   "price": 2.07,
+   "ev_raw": 0.07913524669528393,
+   "score": 0.002623106655765975,
+   "weight": 0.05,
+   "experimental": true,
+   "p_push": 0.1257660210616631,
+   "captured_at": "2026-12-09T21:03:39+00:00",
+   "leg": {
+    "game_id": 2026020496,
+    "decimal": 2.07,
+    "p_model": 0.5268210277763083,
+    "p_market": 0.47435889466098885,
+    "market": "totals",
+    "side": "over",
+    "point": 6.0,
     "player_id": 0
    },
    "recommended": false,
-   "note": "edge +0.9% below the 4% minimum (starting goalie unconfirmed); model win probability 37.4% below the 40% confidence floor",
-   "line": null,
-   "rank": 3,
+   "note": "experimental goals model, paper-traded only",
+   "line": 6.0,
+   "rank": 66,
+   "has_edge": true
+  },
+  {
+   "kind": "player_sog",
+   "type": "Player shots",
+   "game_id": 2026020497,
+   "game": "TOR @ DAL",
+   "start_utc": "2026-12-10T00:30:00+00:00",
+   "pick": "T. Harley Under 1.5 shots",
+   "p_model": 0.4982697849574401,
+   "p_market": 0.4459410900619598,
+   "price": 2.2,
+   "ev_raw": 0.0961935269063684,
+   "score": 0.002616434744774016,
+   "weight": 0.05,
+   "experimental": true,
+   "p_push": 0.0,
+   "captured_at": "2026-12-09T21:04:21+00:00",
+   "leg": {
+    "game_id": 2026020497,
+    "decimal": 2.2,
+    "p_model": 0.4982697849574401,
+    "p_market": 0.4459410900619598,
+    "market": "player_sog",
+    "side": "under",
+    "point": 1.5,
+    "player_id": 8481581
+   },
+   "recommended": false,
+   "note": "experimental player model, paper-traded only",
+   "stat": "sog",
+   "player_id": 8481581,
+   "line": 1.5,
+   "rank": 67,
+   "has_edge": true
+  },
+  {
+   "kind": "player_assists",
+   "type": "Player assists",
+   "game_id": 2026020497,
+   "game": "TOR @ DAL",
+   "start_utc": "2026-12-10T00:30:00+00:00",
+   "pick": "M. Rielly Under 0.5 assists",
+   "p_model": 0.7996030581535193,
+   "p_market": 0.7476749871039763,
+   "price": 1.29,
+   "ev_raw": 0.03148794501803992,
+   "score": 0.00259640355247715,
+   "weight": 0.05,
+   "experimental": true,
+   "p_push": 0.0,
+   "captured_at": "2026-12-09T21:04:37+00:00",
+   "leg": {
+    "game_id": 2026020497,
+    "decimal": 1.29,
+    "p_model": 0.7996030581535193,
+    "p_market": 0.7476749871039763,
+    "market": "player_assists",
+    "side": "under",
+    "point": 0.5,
+    "player_id": 8476853
+   },
+   "recommended": false,
+   "note": "experimental player model, paper-traded only",
+   "stat": "assists",
+   "player_id": 8476853,
+   "line": 0.5,
+   "rank": 68,
+   "has_edge": true
+  },
+  {
+   "kind": "player_sog",
+   "type": "Player shots",
+   "game_id": 2026020496,
+   "game": "DET @ NJD",
+   "start_utc": "2026-12-10T00:00:00+00:00",
+   "pick": "A. DeBrincat Under 2.5 shots",
+   "p_model": 0.4574870101690319,
+   "p_market": 0.40679077860725255,
+   "price": 2.32,
+   "ev_raw": 0.06136986359215402,
+   "score": 0.002534811578088969,
+   "weight": 0.05,
+   "experimental": true,
+   "p_push": 0.0,
+   "captured_at": "2026-12-09T21:03:47+00:00",
+   "leg": {
+    "game_id": 2026020496,
+    "decimal": 2.32,
+    "p_model": 0.4574870101690319,
+    "p_market": 0.40679077860725255,
+    "market": "player_sog",
+    "side": "under",
+    "point": 2.5,
+    "player_id": 8479337
+   },
+   "recommended": false,
+   "note": "experimental player model, paper-traded only",
+   "stat": "sog",
+   "player_id": 8479337,
+   "line": 2.5,
+   "rank": 69,
+   "has_edge": true
+  },
+  {
+   "kind": "player_assists",
+   "type": "Player assists",
+   "game_id": 2026020497,
+   "game": "TOR @ DAL",
+   "start_utc": "2026-12-10T00:30:00+00:00",
+   "pick": "W. Johnston Over 0.5 assists",
+   "p_model": 0.4686338301279561,
+   "p_market": 0.4186307519640653,
+   "price": 2.2,
+   "ev_raw": 0.030994426281503507,
+   "score": 0.0025001539081945415,
+   "weight": 0.05,
+   "experimental": true,
+   "p_push": 0.0,
+   "captured_at": "2026-12-09T21:04:37+00:00",
+   "leg": {
+    "game_id": 2026020497,
+    "decimal": 2.2,
+    "p_model": 0.4686338301279561,
+    "p_market": 0.4186307519640653,
+    "market": "player_assists",
+    "side": "over",
+    "point": 0.5,
+    "player_id": 8482740
+   },
+   "recommended": false,
+   "note": "experimental player model, paper-traded only",
+   "stat": "assists",
+   "player_id": 8482740,
+   "line": 0.5,
+   "rank": 70,
+   "has_edge": true
+  },
+  {
+   "kind": "player_sog",
+   "type": "Player shots",
+   "game_id": 2026020497,
+   "game": "TOR @ DAL",
+   "start_utc": "2026-12-10T00:30:00+00:00",
+   "pick": "A. Hyry Under 1.5 shots",
+   "p_model": 0.5791807554884123,
+   "p_market": 0.5294554794013497,
+   "price": 1.8,
+   "ev_raw": 0.04252535987914219,
+   "score": 0.002486263804353128,
+   "weight": 0.05,
+   "experimental": true,
+   "p_push": 0.0,
+   "captured_at": "2026-12-09T21:04:21+00:00",
+   "leg": {
+    "game_id": 2026020497,
+    "decimal": 1.8,
+    "p_model": 0.5791807554884123,
+    "p_market": 0.5294554794013497,
+    "market": "player_sog",
+    "side": "under",
+    "point": 1.5,
+    "player_id": 8484938
+   },
+   "recommended": false,
+   "note": "experimental player model, paper-traded only",
+   "stat": "sog",
+   "player_id": 8484938,
+   "line": 1.5,
+   "rank": 71,
+   "has_edge": true
+  },
+  {
+   "kind": "player_points",
+   "type": "Player points",
+   "game_id": 2026020498,
+   "game": "SJS @ LAK",
+   "start_utc": "2026-12-10T02:30:00+00:00",
+   "pick": "Q. Byfield Under 0.5 points",
+   "p_model": 0.473481400203313,
+   "p_market": 0.42447959590714424,
+   "price": 2.2,
+   "ev_raw": 0.04165908044728861,
+   "score": 0.002450090214808437,
+   "weight": 0.05,
+   "experimental": true,
+   "p_push": 0.0,
+   "captured_at": "2026-12-09T21:05:02+00:00",
+   "leg": {
+    "game_id": 2026020498,
+    "decimal": 2.2,
+    "p_model": 0.473481400203313,
+    "p_market": 0.42447959590714424,
+    "market": "player_points",
+    "side": "under",
+    "point": 0.5,
+    "player_id": 8482124
+   },
+   "recommended": false,
+   "note": "experimental player model, paper-traded only",
+   "stat": "points",
+   "player_id": 8482124,
+   "line": 0.5,
+   "rank": 72,
+   "has_edge": true
+  },
+  {
+   "kind": "player_sog",
+   "type": "Player shots",
+   "game_id": 2026020496,
+   "game": "DET @ NJD",
+   "start_utc": "2026-12-10T00:00:00+00:00",
+   "pick": "N. Hischier Under 2.5 shots",
+   "p_model": 0.6402603037167742,
+   "p_market": 0.591442817960472,
+   "price": 1.61,
+   "ev_raw": 0.030819088984006593,
+   "score": 0.0024408742878151094,
+   "weight": 0.05,
+   "experimental": true,
+   "p_push": 0.0,
+   "captured_at": "2026-12-09T21:03:47+00:00",
+   "leg": {
+    "game_id": 2026020496,
+    "decimal": 1.61,
+    "p_model": 0.6402603037167742,
+    "p_market": 0.591442817960472,
+    "market": "player_sog",
+    "side": "under",
+    "point": 2.5,
+    "player_id": 8480002
+   },
+   "recommended": false,
+   "note": "experimental player model, paper-traded only",
+   "stat": "sog",
+   "player_id": 8480002,
+   "line": 2.5,
+   "rank": 73,
+   "has_edge": true
+  },
+  {
+   "kind": "player_goals",
+   "type": "Anytime goalscorer",
+   "game_id": 2026020497,
+   "game": "TOR @ DAL",
+   "start_utc": "2026-12-10T00:30:00+00:00",
+   "pick": "J. McCabe to score (anytime)",
+   "p_model": 0.06992644495351263,
+   "p_market": 0.05220269962458631,
+   "price": 23.0,
+   "ev_raw": 0.6083082339307906,
+   "score": 0.002431334295121945,
+   "weight": 0.13717948717948722,
+   "experimental": true,
+   "p_push": 0.0,
+   "captured_at": "2026-12-09T21:04:46+00:00",
+   "leg": {
+    "game_id": 2026020497,
+    "decimal": 23.0,
+    "p_model": 0.06992644495351263,
+    "p_market": 0.05220269962458631,
+    "market": "player_goals",
+    "side": "over",
+    "point": 0.5,
+    "player_id": 8476931
+   },
+   "recommended": false,
+   "note": "experimental player model, paper-traded only",
+   "stat": "goals",
+   "player_id": 8476931,
+   "line": 0.5,
+   "rank": 74,
+   "has_edge": true
+  },
+  {
+   "kind": "player_sog",
+   "type": "Player shots",
+   "game_id": 2026020498,
+   "game": "SJS @ LAK",
+   "start_utc": "2026-12-10T02:30:00+00:00",
+   "pick": "J. Armia Under 1.5 shots",
+   "p_model": 0.5748269989599144,
+   "p_market": 0.526926698536859,
+   "price": 1.8,
+   "ev_raw": 0.03468859812784597,
+   "score": 0.002395015021152769,
+   "weight": 0.05,
+   "experimental": true,
+   "p_push": 0.0,
+   "captured_at": "2026-12-09T21:04:54+00:00",
+   "leg": {
+    "game_id": 2026020498,
+    "decimal": 1.8,
+    "p_model": 0.5748269989599144,
+    "p_market": 0.526926698536859,
+    "market": "player_sog",
+    "side": "under",
+    "point": 1.5,
+    "player_id": 8476469
+   },
+   "recommended": false,
+   "note": "experimental player model, paper-traded only",
+   "stat": "sog",
+   "player_id": 8476469,
+   "line": 1.5,
+   "rank": 75,
+   "has_edge": true
+  },
+  {
+   "kind": "player_assists",
+   "type": "Player assists",
+   "game_id": 2026020497,
+   "game": "TOR @ DAL",
+   "start_utc": "2026-12-10T00:30:00+00:00",
+   "pick": "E. Cowan Over 0.5 assists",
+   "p_model": 0.27401166818533895,
+   "p_market": 0.22829914107982152,
+   "price": 4.0,
+   "ev_raw": 0.09604667274135581,
+   "score": 0.0022856263552758715,
+   "weight": 0.05,
+   "experimental": true,
+   "p_push": 0.0,
+   "captured_at": "2026-12-09T21:04:37+00:00",
+   "leg": {
+    "game_id": 2026020497,
+    "decimal": 4.0,
+    "p_model": 0.27401166818533895,
+    "p_market": 0.22829914107982152,
+    "market": "player_assists",
+    "side": "over",
+    "point": 0.5,
+    "player_id": 8484158
+   },
+   "recommended": false,
+   "note": "experimental player model, paper-traded only",
+   "stat": "assists",
+   "player_id": 8484158,
+   "line": 0.5,
+   "rank": 76,
+   "has_edge": true
+  },
+  {
+   "kind": "player_goals",
+   "type": "Anytime goalscorer",
+   "game_id": 2026020496,
+   "game": "DET @ NJD",
+   "start_utc": "2026-12-10T00:00:00+00:00",
+   "pick": "E. Finnie to score (anytime)",
+   "p_model": 0.2542000772150712,
+   "p_market": 0.23757248316722865,
+   "price": 4.25,
+   "ev_raw": 0.08035032816405263,
+   "score": 0.002280964824511736,
+   "weight": 0.13717948717948722,
+   "experimental": true,
+   "p_push": 0.0,
+   "captured_at": "2026-12-09T21:04:13+00:00",
+   "leg": {
+    "game_id": 2026020496,
+    "decimal": 4.25,
+    "p_model": 0.2542000772150712,
+    "p_market": 0.23757248316722865,
+    "market": "player_goals",
+    "side": "over",
+    "point": 0.5,
+    "player_id": 8484471
+   },
+   "recommended": false,
+   "note": "experimental player model, paper-traded only",
+   "stat": "goals",
+   "player_id": 8484471,
+   "line": 0.5,
+   "rank": 77,
+   "has_edge": true
+  },
+  {
+   "kind": "player_goals",
+   "type": "Anytime goalscorer",
+   "game_id": 2026020497,
+   "game": "TOR @ DAL",
+   "start_utc": "2026-12-10T00:30:00+00:00",
+   "pick": "M. Rantanen to score (anytime)",
+   "p_model": 0.38679300511034664,
+   "p_market": 0.3701918811206283,
+   "price": 2.7,
+   "ev_raw": 0.04434111379793604,
+   "score": 0.0022773336755126474,
+   "weight": 0.13717948717948722,
+   "experimental": true,
+   "p_push": 0.0,
+   "captured_at": "2026-12-09T21:04:46+00:00",
+   "leg": {
+    "game_id": 2026020497,
+    "decimal": 2.7,
+    "p_model": 0.38679300511034664,
+    "p_market": 0.3701918811206283,
+    "market": "player_goals",
+    "side": "over",
+    "point": 0.5,
+    "player_id": 8478420
+   },
+   "recommended": false,
+   "note": "experimental player model, paper-traded only",
+   "stat": "goals",
+   "player_id": 8478420,
+   "line": 0.5,
+   "rank": 78,
+   "has_edge": true
+  },
+  {
+   "kind": "player_assists",
+   "type": "Player assists",
+   "game_id": 2026020497,
+   "game": "TOR @ DAL",
+   "start_utc": "2026-12-10T00:30:00+00:00",
+   "pick": "J. Robertson Over 0.5 assists",
+   "p_model": 0.5296022797166398,
+   "p_market": 0.48424402136619416,
+   "price": 2.0,
+   "ev_raw": 0.05920455943327957,
+   "score": 0.0022679129175222803,
+   "weight": 0.05,
+   "experimental": true,
+   "p_push": 5.551115123125783e-17,
+   "captured_at": "2026-12-09T21:04:37+00:00",
+   "leg": {
+    "game_id": 2026020497,
+    "decimal": 2.0,
+    "p_model": 0.5296022797166398,
+    "p_market": 0.48424402136619416,
+    "market": "player_assists",
+    "side": "over",
+    "point": 0.5,
+    "player_id": 8480027
+   },
+   "recommended": false,
+   "note": "experimental player model, paper-traded only",
+   "stat": "assists",
+   "player_id": 8480027,
+   "line": 0.5,
+   "rank": 79,
+   "has_edge": true
+  },
+  {
+   "kind": "player_sog",
+   "type": "Player shots",
+   "game_id": 2026020496,
+   "game": "DET @ NJD",
+   "start_utc": "2026-12-10T00:00:00+00:00",
+   "pick": "L. Raymond Under 2.5 shots",
+   "p_model": 0.6365006689505389,
+   "p_market": 0.5915915450413614,
+   "price": 1.61,
+   "ev_raw": 0.024766077010367704,
+   "score": 0.002245456195458878,
+   "weight": 0.05,
+   "experimental": true,
+   "p_push": 0.0,
+   "captured_at": "2026-12-09T21:03:47+00:00",
+   "leg": {
+    "game_id": 2026020496,
+    "decimal": 1.61,
+    "p_model": 0.6365006689505389,
+    "p_market": 0.5915915450413614,
+    "market": "player_sog",
+    "side": "under",
+    "point": 2.5,
+    "player_id": 8482078
+   },
+   "recommended": false,
+   "note": "experimental player model, paper-traded only",
+   "stat": "sog",
+   "player_id": 8482078,
+   "line": 2.5,
+   "rank": 80,
    "has_edge": true
   }
  ],
  "evidence": [
   [
-   "Model vs market, 480 games",
-   "log loss +0.0131 (95% interval +0.0052 to +0.0205). The model's probabilities are WORSE than the market's closing probabilities (the interval is above zero)."
+   "Model vs market, 490 games",
+   "log loss +0.0136 (95% interval +0.0059 to +0.0209). The model's probabilities are WORSE than the market's closing probabilities (the interval is above zero)."
   ],
   [
    "Moneyline picks, one per game",
-   "480 picks, ROI -0.1% (95% interval -7.7% to +7.1%), win rate 59.6% against a break-even 59.2%. Random sides at the same margin match or beat this 19% of the time. Line movement toward the pick after it was made: +0.04 probability points on average (zero means no closing-line value)."
+   "490 picks, ROI -0.6% (95% interval -8.0% to +6.7%), win rate 59.4% against a break-even 59.2%. Random sides at the same margin match or beat this 21% of the time. Line movement toward the pick after it was made: +0.05 probability points on average (zero means no closing-line value)."
   ],
   [
    "How many bets before ROI can be trusted",
-   "At the observed spread of results, detecting a true 3% ROI takes about 4,835 bets and a 5% ROI about 1,741; a 1% edge takes 43,509. Closing-line value converges much faster, which is why it is the primary measure."
+   "At the observed spread of results, detecting a true 3% ROI takes about 4,829 bets and a 5% ROI about 1,739; a 1% edge takes 43,460. Closing-line value converges much faster, which is why it is the primary measure."
   ],
   [
    "moneyline",
-   "754 picks, ROI -7.3% (-11.6% to -2.6%): credibly LOSING."
+   "771 picks, ROI -7.7% (-11.9% to -3.3%): credibly LOSING."
   ],
   [
    "parlay",
-   "137 picks, ROI -40.2% (-84.2% to +22.2%): insufficient evidence (interval spans 0)."
+   "140 picks, ROI -41.5% (-84.2% to +23.8%): insufficient evidence (interval spans 0)."
   ]
  ],
  "ranking_weights": {
@@ -1480,25 +8244,25 @@
    "strategy": "parlay_top2",
    "description": "The model's 2 best-ranked picks from different games combined into one ticket",
    "n_legs": 2,
-   "decimal": 8.1504,
-   "p_model": 0.11988666045754436,
-   "p_market": 0.11235526223030212,
+   "decimal": 7.722,
+   "p_model": 0.1281874022231964,
+   "p_market": 0.11990330960216514,
    "stake": 10.0,
-   "ev": -0.022875762606830552,
+   "ev": -0.010136880032477258,
    "legs": [
     {
      "label": "DET moneyline",
      "game": "DET @ NJD",
-     "decimal": 2.88,
-     "p_model": 0.3451472495324969,
-     "p_market": 0.3305118388566016
+     "decimal": 2.7,
+     "p_model": 0.3718886299199344,
+     "p_market": 0.35723837013392523
     },
     {
      "label": "SJS moneyline",
      "game": "SJS @ LAK",
-     "decimal": 2.83,
-     "p_model": 0.3473493142997119,
-     "p_market": 0.3399432305329596
+     "decimal": 2.86,
+     "p_model": 0.3446929857758611,
+     "p_market": 0.3356395046736288
     }
    ]
   },
@@ -1506,32 +8270,65 @@
    "strategy": "parlay_top3",
    "description": "The model's 3 best-ranked picks from different games combined into one ticket",
    "n_legs": 3,
-   "decimal": 21.59856,
-   "p_model": 0.0442626944309295,
-   "p_market": 0.04099189855855395,
+   "decimal": 50.193000000000005,
+   "p_model": 0.027120416853903716,
+   "p_market": 0.018551601366883923,
    "stake": 10.0,
-   "ev": -0.043989538571903464,
+   "ev": 0.3612550831479894,
    "legs": [
     {
      "label": "DET moneyline",
      "game": "DET @ NJD",
-     "decimal": 2.88,
-     "p_model": 0.3451472495324969,
-     "p_market": 0.3305118388566016
+     "decimal": 2.7,
+     "p_model": 0.3718886299199344,
+     "p_market": 0.35723837013392523
     },
     {
      "label": "SJS moneyline",
      "game": "SJS @ LAK",
-     "decimal": 2.83,
-     "p_model": 0.3473493142997119,
-     "p_market": 0.3399432305329596
+     "decimal": 2.86,
+     "p_model": 0.3446929857758611,
+     "p_market": 0.3356395046736288
     },
     {
-     "label": "TOR moneyline",
+     "label": "E. Cowan to score (anytime)",
      "game": "TOR @ DAL",
-     "decimal": 2.65,
-     "p_model": 0.3692044991661463,
-     "p_market": 0.36484182177894
+     "decimal": 6.5,
+     "p_model": 0.21156850348431577,
+     "p_market": 0.1547213452942831
+    }
+   ]
+  },
+  {
+   "strategy": "parlay_players3",
+   "description": "The 3 best-ranked PLAYER props (shots, points, assists, anytime goals) from different games in one ticket",
+   "n_legs": 3,
+   "decimal": 59.67,
+   "p_model": 0.044178402943744616,
+   "p_market": 0.016136392019877873,
+   "stake": 10.0,
+   "ev": 1.6361253036532415,
+   "legs": [
+    {
+     "label": "A. Copp to score (anytime)",
+     "game": "DET @ NJD",
+     "decimal": 6.0,
+     "p_model": 0.2682456378709692,
+     "p_market": 0.16664765080744007
+    },
+    {
+     "label": "E. Cowan to score (anytime)",
+     "game": "TOR @ DAL",
+     "decimal": 6.5,
+     "p_model": 0.21156850348431577,
+     "p_market": 0.1547213452942831
+    },
+    {
+     "label": "L. Cagnoni Under 0.5 points",
+     "game": "SJS @ LAK",
+     "decimal": 1.53,
+     "p_model": 0.7784421250697615,
+     "p_market": 0.6258309071739196
     }
    ]
   },
@@ -1539,32 +8336,32 @@
    "strategy": "parlay_favorites_control",
    "description": "CONTROL: flat $10 on the market favourites of 3 different games (no model; shows what parlay margin costs)",
    "n_legs": 3,
-   "decimal": 3.3501160000000003,
+   "decimal": 3.532464,
    "p_model": 0.23984692608883032,
-   "p_market": 0.2806765214402601,
+   "p_market": 0.26863473986745,
    "stake": 10.0,
-   "ev": -0.19648497535899212,
+   "ev": -0.15274936808054607,
    "legs": [
     {
      "label": "NJD moneyline",
      "game": "DET @ NJD",
-     "decimal": 1.46,
+     "decimal": 1.53,
      "p_model": 0.5945176979781019,
-     "p_market": 0.6694881611433984
+     "p_market": 0.6427616298660748
     },
     {
      "label": "DAL moneyline",
      "game": "TOR @ DAL",
-     "decimal": 1.54,
+     "decimal": 1.56,
      "p_model": 0.6262400589046596,
-     "p_market": 0.63515817822106
+     "p_market": 0.629083698484276
     },
     {
      "label": "LAK moneyline",
      "game": "SJS @ LAK",
-     "decimal": 1.49,
+     "decimal": 1.48,
      "p_model": 0.6442115760470442,
-     "p_market": 0.6600567694670404
+     "p_market": 0.6643604953263712
     }
    ]
   }
@@ -1613,10 +8410,10 @@
    "strategy": "always_over",
    "bets": 469.0,
    "staked": 4690.0,
-   "profit": -151.8000000000001,
-   "roi": -0.03236673773987209,
-   "roi_lo": -0.12296481876332624,
-   "roi_hi": 0.05614285714285712,
+   "profit": -151.80000000000007,
+   "roi": -0.03236673773987208,
+   "roi_lo": -0.12025799573560768,
+   "roi_hi": 0.05403198294243068,
    "win_rate": 0.5031982942430704,
    "avg_clv": null,
    "n_clv": 0.0
@@ -1627,8 +8424,8 @@
    "staked": 4240.0,
    "profit": -98.9,
    "roi": -0.02332547169811321,
-   "roi_lo": -0.11994398584905659,
-   "roi_hi": 0.06517511792452825,
+   "roi_lo": -0.1210984669811321,
+   "roi_hi": 0.06734433962264147,
    "win_rate": 0.49764150943396224,
    "avg_clv": null,
    "n_clv": 0.0
@@ -1639,8 +8436,8 @@
    "staked": 2200.0,
    "profit": -73.29999999999997,
    "roi": -0.0333181818181818,
-   "roi_lo": -0.15437386363636363,
-   "roi_hi": 0.09598977272727253,
+   "roi_lo": -0.15318295454545452,
+   "roi_hi": 0.08904545454545454,
    "win_rate": 0.5772727272727273,
    "avg_clv": null,
    "n_clv": 0.0
@@ -1651,8 +8448,8 @@
    "staked": 2220.0,
    "profit": 123.30000000000001,
    "roi": 0.05554054054054054,
-   "roi_lo": -0.07601126126126126,
-   "roi_hi": 0.18848986486486477,
+   "roi_lo": -0.07470157657657657,
+   "roi_hi": 0.18327139639639628,
    "win_rate": 0.5405405405405406,
    "avg_clv": null,
    "n_clv": 0.0
@@ -1663,8 +8460,8 @@
    "staked": 1680.0,
    "profit": -353.70000000000005,
    "roi": -0.21053571428571433,
-   "roi_lo": -0.4234523809523809,
-   "roi_hi": 0.010553571428571332,
+   "roi_lo": -0.4144836309523809,
+   "roi_hi": 0.0022738095238094614,
    "win_rate": 0.26785714285714285,
    "avg_clv": null,
    "n_clv": 0.0
@@ -1673,10 +8470,10 @@
    "strategy": "ast_under_edge",
    "bets": 219.0,
    "staked": 2190.0,
-   "profit": -143.29999999999995,
-   "roi": -0.06543378995433788,
-   "roi_lo": -0.1675079908675799,
-   "roi_hi": 0.03607420091324202,
+   "profit": -143.29999999999998,
+   "roi": -0.06543378995433789,
+   "roi_lo": -0.16742123287671234,
+   "roi_hi": 0.0336541095890411,
    "win_rate": 0.6164383561643836,
    "avg_clv": null,
    "n_clv": 0.0
@@ -1687,8 +8484,8 @@
    "staked": 690.0,
    "profit": -229.2,
    "roi": -0.33217391304347826,
-   "roi_lo": -0.5664130434782609,
-   "roi_hi": -0.08971014492753626,
+   "roi_lo": -0.5606268115942029,
+   "roi_hi": -0.09100000000000003,
    "win_rate": 0.30434782608695654,
    "avg_clv": -0.01680571987087747,
    "n_clv": 69.0
@@ -1697,22 +8494,22 @@
    "strategy": "every_game",
    "bets": 490.0,
    "staked": 4900.0,
-   "profit": -27.900000000000002,
-   "roi": -0.005693877551020409,
-   "roi_lo": -0.08276734693877551,
-   "roi_hi": 0.06633214285714283,
+   "profit": -27.900000000000016,
+   "roi": -0.0056938775510204116,
+   "roi_lo": -0.08114795918367347,
+   "roi_hi": 0.06883673469387754,
    "win_rate": 0.5938775510204082,
-   "avg_clv": -0.020956516901678372,
+   "avg_clv": -0.02095651690167837,
    "n_clv": 490.0
   },
   {
    "strategy": "every_puckline",
    "bets": 489.0,
    "staked": 4890.0,
-   "profit": -288.90000000000003,
-   "roi": -0.059079754601227004,
-   "roi_lo": -0.12628629856850718,
-   "roi_hi": 0.004558282208588744,
+   "profit": -288.9000000000001,
+   "roi": -0.05907975460122701,
+   "roi_lo": -0.12887781186094072,
+   "roi_hi": 0.008493865030674801,
    "win_rate": 0.6134969325153374,
    "avg_clv": null,
    "n_clv": 0.0
@@ -1721,10 +8518,10 @@
    "strategy": "every_total",
    "bets": 469.0,
    "staked": 4690.0,
-   "profit": -266.20000000000005,
-   "roi": -0.05675906183368871,
-   "roi_lo": -0.14086780383795308,
-   "roi_hi": 0.029663646055437077,
+   "profit": -266.2,
+   "roi": -0.056759061833688694,
+   "roi_lo": -0.14280117270788914,
+   "roi_hi": 0.032369402985074604,
    "win_rate": 0.4925373134328358,
    "avg_clv": null,
    "n_clv": 0.0
@@ -1733,10 +8530,10 @@
    "strategy": "flat_model_side",
    "bets": 490.0,
    "staked": 4900.0,
-   "profit": -840.1999999999999,
-   "roi": -0.17146938775510204,
-   "roi_lo": -0.2633505102040817,
-   "roi_hi": -0.07535051020408173,
+   "profit": -840.1999999999998,
+   "roi": -0.171469387755102,
+   "roi_lo": -0.26611326530612245,
+   "roi_hi": -0.07660867346938777,
    "win_rate": 0.3877551020408163,
    "avg_clv": -0.02715780144627545,
    "n_clv": 490.0
@@ -1747,8 +8544,8 @@
    "staked": 2230.0,
    "profit": -70.20000000000002,
    "roi": -0.0314798206278027,
-   "roi_lo": -0.2121177130044843,
-   "roi_hi": 0.1475414798206275,
+   "roi_lo": -0.20819058295964124,
+   "roi_hi": 0.15165358744394597,
    "win_rate": 0.34080717488789236,
    "avg_clv": null,
    "n_clv": 0.0
@@ -1759,8 +8556,8 @@
    "staked": 1330.0,
    "profit": -171.5,
    "roi": -0.12894736842105264,
-   "roi_lo": -0.517312030075188,
-   "roi_hi": 0.26429511278195483,
+   "roi_lo": -0.5151691729323308,
+   "roi_hi": 0.2861654135338342,
    "win_rate": 0.13533834586466165,
    "avg_clv": null,
    "n_clv": 0.0
@@ -1771,10 +8568,10 @@
    "staked": 4430.0,
    "profit": -318.79999999999995,
    "roi": -0.07196388261851015,
-   "roi_lo": -0.16012076749435666,
-   "roi_hi": 0.017776523702031543,
+   "roi_lo": -0.15839221218961627,
+   "roi_hi": 0.01592099322799082,
    "win_rate": 0.5146726862302483,
-   "avg_clv": -0.025198646812073743,
+   "avg_clv": -0.02519864681207375,
    "n_clv": 443.0
   },
   {
@@ -1783,8 +8580,8 @@
    "staked": 4900.0,
    "profit": 216.90000000000003,
    "roi": 0.044265306122448986,
-   "roi_lo": -0.03025408163265307,
-   "roi_hi": 0.11841071428571429,
+   "roi_lo": -0.024918367346938777,
+   "roi_hi": 0.11895153061224482,
    "win_rate": 0.6265306122448979,
    "avg_clv": -0.02123977138502225,
    "n_clv": 490.0
@@ -1805,10 +8602,10 @@
    "strategy": "no_shrink",
    "bets": 67.0,
    "staked": 670.0,
-   "profit": -171.89999999999998,
+   "profit": -171.9,
    "roi": -0.25656716417910447,
-   "roi_lo": -0.49492910447761196,
-   "roi_hi": -0.005511194029850806,
+   "roi_lo": -0.49882089552238806,
+   "roi_hi": -0.01639925373134338,
    "win_rate": 0.3582089552238806,
    "avg_clv": -0.024955271191057143,
    "n_clv": 67.0
@@ -1817,10 +8614,10 @@
    "strategy": "over_edge",
    "bets": 107.0,
    "staked": 1070.0,
-   "profit": -83.90000000000003,
-   "roi": -0.07841121495327107,
-   "roi_lo": -0.2578948598130841,
-   "roi_hi": 0.10178037383177566,
+   "profit": -83.90000000000002,
+   "roi": -0.07841121495327105,
+   "roi_lo": -0.25535280373831776,
+   "roi_hi": 0.0981425233644859,
    "win_rate": 0.48598130841121495,
    "avg_clv": null,
    "n_clv": 0.0
@@ -1879,8 +8676,8 @@
    "staked": 3560.0,
    "profit": -541.2,
    "roi": -0.15202247191011237,
-   "roi_lo": -0.25562219101123596,
-   "roi_hi": -0.04834199438202261,
+   "roi_lo": -0.24837710674157307,
+   "roi_hi": -0.04858918539325845,
    "win_rate": 0.45224719101123595,
    "avg_clv": null,
    "n_clv": 0.0
@@ -1889,10 +8686,10 @@
    "strategy": "pts_over_control",
    "bets": 363.0,
    "staked": 3630.0,
-   "profit": -49.89999999999998,
-   "roi": -0.013746556473829195,
-   "roi_lo": -0.1031026170798898,
-   "roi_hi": 0.08143457300275482,
+   "profit": -49.89999999999999,
+   "roi": -0.013746556473829198,
+   "roi_lo": -0.10030371900826447,
+   "roi_hi": 0.08153030303030294,
    "win_rate": 0.5730027548209367,
    "avg_clv": null,
    "n_clv": 0.0
@@ -1903,8 +8700,8 @@
    "staked": 3060.0,
    "profit": -573.6,
    "roi": -0.18745098039215688,
-   "roi_lo": -0.3087254901960784,
-   "roi_hi": -0.06279901960784319,
+   "roi_lo": -0.3118660130718954,
+   "roi_hi": -0.06460539215686277,
    "win_rate": 0.37254901960784315,
    "avg_clv": null,
    "n_clv": 0.0
@@ -1915,8 +8712,8 @@
    "staked": 3490.0,
    "profit": -271.1,
    "roi": -0.07767908309455589,
-   "roi_lo": -0.17707736389684814,
-   "roi_hi": 0.019524355300859546,
+   "roi_lo": -0.17281446991404012,
+   "roi_hi": 0.022100286532951256,
    "win_rate": 0.5071633237822349,
    "avg_clv": null,
    "n_clv": 0.0
@@ -1927,8 +8724,8 @@
    "staked": 4420.0,
    "profit": -232.00000000000003,
    "roi": -0.05248868778280544,
-   "roi_lo": -0.1261329185520362,
-   "roi_hi": 0.016811651583710386,
+   "roi_lo": -0.12262613122171945,
+   "roi_hi": 0.018917420814479613,
    "win_rate": 0.6131221719457014,
    "avg_clv": null,
    "n_clv": 0.0
@@ -1937,10 +8734,10 @@
    "strategy": "puckline_dog_edge",
    "bets": 156.0,
    "staked": 1560.0,
-   "profit": -115.4,
+   "profit": -115.39999999999999,
    "roi": -0.07397435897435897,
-   "roi_lo": -0.19481570512820512,
-   "roi_hi": 0.047338141025640865,
+   "roi_lo": -0.19199038461538462,
+   "roi_hi": 0.04822435897435888,
    "win_rate": 0.5897435897435898,
    "avg_clv": null,
    "n_clv": 0.0
@@ -1949,10 +8746,10 @@
    "strategy": "puckline_edge",
    "bets": 219.0,
    "staked": 2190.0,
-   "profit": -173.29999999999998,
-   "roi": -0.0791324200913242,
-   "roi_lo": -0.2114623287671233,
-   "roi_hi": 0.05878767123287659,
+   "profit": -173.3,
+   "roi": -0.07913242009132421,
+   "roi_lo": -0.2088618721461187,
+   "roi_hi": 0.06384132420091322,
    "win_rate": 0.4840182648401826,
    "avg_clv": null,
    "n_clv": 0.0
@@ -1963,8 +8760,8 @@
    "staked": 1090.0,
    "profit": -117.29999999999998,
    "roi": -0.10761467889908255,
-   "roi_lo": -0.3440665137614679,
-   "roi_hi": 0.13646330275229335,
+   "roi_lo": -0.35295642201834865,
+   "roi_hi": 0.1321353211009173,
    "win_rate": 0.3302752293577982,
    "avg_clv": null,
    "n_clv": 0.0
@@ -1973,10 +8770,10 @@
    "strategy": "sog_edge",
    "bets": 412.0,
    "staked": 4120.0,
-   "profit": -218.80000000000004,
-   "roi": -0.053106796116504866,
-   "roi_lo": -0.14292475728155338,
-   "roi_hi": 0.04022936893203878,
+   "profit": -218.8,
+   "roi": -0.05310679611650486,
+   "roi_lo": -0.14792233009708733,
+   "roi_hi": 0.041557038834951446,
    "win_rate": 0.5024271844660194,
    "avg_clv": null,
    "n_clv": 0.0
@@ -1985,10 +8782,10 @@
    "strategy": "sog_over_control",
    "bets": 415.0,
    "staked": 4150.0,
-   "profit": -117.39999999999995,
-   "roi": -0.028289156626506013,
-   "roi_lo": -0.12361927710843373,
-   "roi_hi": 0.07333614457831293,
+   "profit": -117.39999999999998,
+   "roi": -0.02828915662650602,
+   "roi_lo": -0.1259801204819277,
+   "roi_hi": 0.06988433734939757,
    "win_rate": 0.4867469879518072,
    "avg_clv": null,
    "n_clv": 0.0
@@ -1999,8 +8796,8 @@
    "staked": 3120.0,
    "profit": -320.5,
    "roi": -0.10272435897435897,
-   "roi_lo": -0.21923317307692308,
-   "roi_hi": 0.0059447115384614535,
+   "roi_lo": -0.22096875000000002,
+   "roi_hi": 0.006174679487179371,
    "win_rate": 0.4519230769230769,
    "avg_clv": null,
    "n_clv": 0.0
@@ -2011,8 +8808,8 @@
    "staked": 3720.0,
    "profit": -191.89999999999998,
    "roi": -0.05158602150537634,
-   "roi_lo": -0.14452352150537637,
-   "roi_hi": 0.04755577956989246,
+   "roi_lo": -0.14377083333333332,
+   "roi_hi": 0.04712432795698924,
    "win_rate": 0.5080645161290323,
    "avg_clv": null,
    "n_clv": 0.0
@@ -2021,10 +8818,10 @@
    "strategy": "totals_edge",
    "bets": 274.0,
    "staked": 2740.0,
-   "profit": -222.60000000000002,
-   "roi": -0.08124087591240876,
-   "roi_lo": -0.19883850364963507,
-   "roi_hi": 0.030218978102189775,
+   "profit": -222.59999999999997,
+   "roi": -0.08124087591240875,
+   "roi_lo": -0.19519251824817516,
+   "roi_hi": 0.02775182481751817,
    "win_rate": 0.4744525547445255,
    "avg_clv": null,
    "n_clv": 0.0
@@ -2035,8 +8832,8 @@
    "staked": 1940.0,
    "profit": -119.4,
    "roi": -0.061546391752577326,
-   "roi_lo": -0.19278737113402064,
-   "roi_hi": 0.07274355670103089,
+   "roi_lo": -0.20036984536082478,
+   "roi_hi": 0.06840979381443293,
    "win_rate": 0.4793814432989691,
    "avg_clv": null,
    "n_clv": 0.0
@@ -2047,8 +8844,8 @@
    "staked": 2360.0,
    "profit": -567.3,
    "roi": -0.24038135593220336,
-   "roi_lo": -0.3906101694915254,
-   "roi_hi": -0.08812182203389834,
+   "roi_lo": -0.3871641949152543,
+   "roi_hi": -0.08427754237288136,
    "win_rate": 0.3093220338983051,
    "avg_clv": -0.028773267198254435,
    "n_clv": 236.0
@@ -2059,8 +8856,8 @@
    "staked": 4430.0,
    "profit": -611.0999999999999,
    "roi": -0.13794582392776522,
-   "roi_lo": -0.25047460496613994,
-   "roi_hi": -0.03502878103837486,
+   "roi_lo": -0.24840970654627542,
+   "roi_hi": -0.03318905191873597,
    "win_rate": 0.36794582392776526,
    "avg_clv": -0.027670700344677807,
    "n_clv": 443.0
