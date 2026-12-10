@@ -11,7 +11,7 @@ Updated automatically every day. Most days the honest answer is "no bet".
 
 ### Today's picks: 2026-12-10
 
-**11 game(s) · 2 recommended bet(s)** · morning run · model health **WARN** · updated 2026-12-10 13:07 UTC
+**11 game(s) · 1 recommended bet(s)** · late run · model health **WARN** · updated 2026-12-10 21:10 UTC
 
 | | |
 |---|---|
@@ -23,17 +23,17 @@ Updated automatically every day. Most days the honest answer is "no bet".
 
 | Game | Model: home win | Market (no-vig) | Decision |
 |---|---|---|---|
-| EDM @ BUF | 51.1% | 47.8% | no bet |
-| ANA @ MTL | 56.9% | 59.6% | no bet |
-| VGK @ OTT | 55.5% | 53.6% | no bet |
-| BOS @ TBL | 58.6% | 58.1% | no bet |
-| PIT @ FLA | 56.9% | 62.4% | **BET PIT** $2.43 |
-| CGY @ NYI | 54.1% | 61.0% | no bet |
-| MIN @ CBJ | 44.7% | 42.1% | no bet |
-| CHI @ WPG | 61.5% | 67.6% | no bet |
-| STL @ UTA | 56.7% | 54.9% | no bet |
-| NSH @ VAN | 40.4% | 32.0% | **BET VAN** $2.19 |
-| WSH @ SEA | 39.8% | 37.2% | no bet |
+| EDM @ BUF | 51.1% | 45.7% | **BET BUF** $2.97 |
+| ANA @ MTL | 56.9% | 60.8% | no bet |
+| VGK @ OTT | 55.5% | 54.8% | no bet |
+| BOS @ TBL | 58.6% | 60.4% | no bet |
+| PIT @ FLA | 56.9% | 64.5% | no bet |
+| CGY @ NYI | 54.1% | 61.9% | no bet |
+| MIN @ CBJ | 44.7% | 43.6% | no bet |
+| CHI @ WPG | 61.5% | 67.5% | no bet |
+| STL @ UTA | 56.7% | 57.4% | no bet |
+| NSH @ VAN | 40.4% | 28.2% | no bet |
+| WSH @ SEA | 39.8% | 36.1% | no bet |
 
 *Research and educational project; no guarantee of profit. The numbers above are not betting advice.*
 
