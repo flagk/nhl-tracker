@@ -1,210 +1,210 @@
 {
- "data_through": "2026-12-09",
- "games_with_results": 490,
+ "data_through": "2026-12-10",
+ "games_with_results": 493,
  "game_level": {
-  "n": 490,
-  "home_win_rate": 0.5204081632653061,
+  "n": 493,
+  "home_win_rate": 0.5233265720081136,
   "models": {
    "model": {
-    "log_loss": 0.663215807081941,
-    "brier": 0.23543684291527142,
-    "n": 490,
-    "linear_slope_on_logit": 0.3556291735415933
+    "log_loss": 0.6620760624040449,
+    "brier": 0.23487778969442394,
+    "n": 493,
+    "linear_slope_on_logit": 0.3612462929575471
    },
    "market_at_pick": {
-    "log_loss": 0.65090889763589,
-    "brier": 0.22958662640599592,
-    "n": 490,
-    "linear_slope_on_logit": 0.3381170841714569
+    "log_loss": 0.6496141221064048,
+    "brier": 0.22895598137167952,
+    "n": 493,
+    "linear_slope_on_logit": 0.3427500587765294
    },
    "market_close": {
-    "log_loss": 0.6495854741322377,
-    "brier": 0.22892805432802857,
-    "n": 490,
-    "linear_slope_on_logit": 0.33900647014478186
+    "log_loss": 0.6484421654347012,
+    "brier": 0.22836710262498985,
+    "n": 493,
+    "linear_slope_on_logit": 0.3432066809199714
    },
    "elo": {
-    "log_loss": 0.6630328160221118,
-    "brier": 0.23536455715776733,
-    "n": 490,
-    "linear_slope_on_logit": 0.3027107757211578
+    "log_loss": 0.6616224030686412,
+    "brier": 0.234680596995858,
+    "n": 493,
+    "linear_slope_on_logit": 0.3085394144875813
    },
    "home_rate": {
-    "log_loss": 0.6923139628612518,
-    "brier": 0.24958350687213662,
-    "n": 490
+    "log_loss": 0.6920585275241209,
+    "brier": 0.24945587103835032,
+    "n": 493
    }
   },
   "model_minus_close_log_loss": {
-   "diff": 0.013630332949703181,
+   "diff": 0.013633896969343763,
    "ci": [
-    0.005931296071034099,
-    0.020919183605726085
+    0.005842788311904656,
+    0.021036993263775734
    ],
-   "p_value_model_better": 0.9996257323714925
+   "p_value_model_better": 0.9996519506527327
   },
   "reliability": [
    {
     "bin": "(0.287, 0.471]",
-    "n": 98,
-    "model": 0.41689837755102044,
-    "market_close": 0.39095243877551017,
-    "actual": 0.3469387755102041
+    "n": 99,
+    "model": 0.41744266666666663,
+    "market_close": 0.39129136363636363,
+    "actual": 0.3434343434343434
    },
    {
-    "bin": "(0.471, 0.517]",
+    "bin": "(0.471, 0.518]",
     "n": 98,
-    "model": 0.49457718367346937,
-    "market_close": 0.49281455102040816,
+    "model": 0.4950501428571428,
+    "market_close": 0.4931519999999999,
     "actual": 0.41836734693877553
    },
    {
-    "bin": "(0.517, 0.56]",
-    "n": 98,
-    "model": 0.537959142857143,
-    "market_close": 0.526225,
-    "actual": 0.5408163265306123
+    "bin": "(0.518, 0.561]",
+    "n": 99,
+    "model": 0.5386241717171717,
+    "market_close": 0.5268538282828283,
+    "actual": 0.5353535353535354
    },
    {
-    "bin": "(0.56, 0.607]",
+    "bin": "(0.561, 0.609]",
     "n": 98,
-    "model": 0.5836735816326531,
-    "market_close": 0.5808334285714285,
-    "actual": 0.5408163265306123
+    "model": 0.5845014489795919,
+    "market_close": 0.5832835918367347,
+    "actual": 0.5612244897959183
    },
    {
-    "bin": "(0.607, 0.768]",
-    "n": 98,
-    "model": 0.6597652755102041,
-    "market_close": 0.669138193877551,
-    "actual": 0.7551020408163265
+    "bin": "(0.609, 0.768]",
+    "n": 99,
+    "model": 0.6597970303030302,
+    "market_close": 0.6684849090909092,
+    "actual": 0.7575757575757576
    }
   ]
  },
  "picks": {
   "every_game": {
-   "n": 490,
-   "days": 68,
-   "win_rate": 0.5938775510204082,
-   "avg_price": 1.7158163265306123,
-   "units": -2.790000000000002,
-   "roi": -0.005693877551020413,
+   "n": 493,
+   "days": 69,
+   "win_rate": 0.5963488843813387,
+   "avg_price": 1.7146450304259635,
+   "units": -1.2200000000000015,
+   "roi": -0.0024746450304259713,
    "roi_ci": [
-    -0.08012004283525781,
-    0.06730240705547925
+    -0.07789679590196867,
+    0.06632647886498216
    ],
-   "p_roi_not_above_0": 0.5597171173751411,
+   "p_roi_not_above_0": 0.5261609794110824,
    "max_drawdown_units": 26.64,
    "longest_losing_streak": 12,
-   "mean_edge_vs_no_vig": -0.00430627959183673,
-   "break_even_win_rate": 0.5920016321622806,
-   "expected_win_rate_if_market_right": 0.5793234612244897,
+   "mean_edge_vs_no_vig": -0.00442456997971602,
+   "break_even_win_rate": 0.5923957319421108,
+   "expected_win_rate_if_market_right": 0.5797255618661258,
    "clv": {
-    "n": 490,
-    "mean_ev": -0.020956516286530613,
+    "n": 493,
+    "mean_ev": -0.02107210523407708,
     "ci": [
-     -0.022940856906471907,
-     -0.019026137207394864
+     -0.023121988084249378,
+     -0.01911309605695308
     ],
-    "share_positive": 0.11020408163265306,
-    "mean_prob_points": 0.04521673469387778,
+    "share_positive": 0.10953346855983773,
+    "mean_prob_points": 0.035697768762677724,
     "p_clv_not_above_0": 1.0,
-    "sd": 0.022688684553196146
+    "sd": 0.022732833426555788
    },
-   "sd_unit_return": 0.8384143838839737
+   "sd_unit_return": 0.8368722995767683
   },
   "flat_model_side": {
-   "n": 490,
-   "days": 68,
-   "win_rate": 0.3877551020408163,
-   "avg_price": 2.2834489795918365,
-   "units": -84.02000000000001,
-   "roi": -0.17146938775510204,
+   "n": 493,
+   "days": 69,
+   "win_rate": 0.385395537525355,
+   "avg_price": 2.286105476673428,
+   "units": -87.02000000000001,
+   "roi": -0.1765111561866126,
    "roi_ci": [
-    -0.28186521593347635,
-    -0.057546157453966545
+    -0.2877322041166381,
+    -0.06213764174707352
    ],
-   "p_roi_not_above_0": 0.9997496198948033,
-   "max_drawdown_units": 89.14999999999998,
+   "p_roi_not_above_0": 0.9998389601857499,
+   "max_drawdown_units": 90.43999999999998,
    "longest_losing_streak": 14,
-   "mean_edge_vs_no_vig": 0.03475632040816327,
-   "break_even_win_rate": 0.4608862064196284,
-   "expected_win_rate_if_market_right": 0.4491567142857143,
+   "mean_edge_vs_no_vig": 0.03468931643002028,
+   "break_even_win_rate": 0.4603222662276958,
+   "expected_win_rate_if_market_right": 0.4485813062880325,
    "clv": {
-    "n": 490,
-    "mean_ev": -0.027157804342857143,
+    "n": 493,
+    "mean_ev": -0.02695658305882353,
     "ci": [
-     -0.029672577003354253,
-     -0.024547421742030937
+     -0.029523626185345608,
+     -0.024284573851082784
     ],
-    "share_positive": 0.11020408163265306,
-    "mean_prob_points": -0.037386530612244596,
+    "share_positive": 0.11156186612576065,
+    "mean_prob_points": -0.027915212981744132,
     "p_clv_not_above_0": 1.0,
-    "sd": 0.028502727510610254
+    "sd": 0.028718974087704578
    },
-   "sd_unit_return": 1.0832843550741882
+   "sd_unit_return": 1.081900991056232
   },
   "market_favorite": {
-   "n": 490,
-   "days": 68,
-   "win_rate": 0.6265306122448979,
-   "avg_price": 1.6874285714285715,
-   "units": 21.69,
-   "roi": 0.044265306122448986,
+   "n": 493,
+   "days": 69,
+   "win_rate": 0.6288032454361054,
+   "avg_price": 1.6864300202839755,
+   "units": 23.26,
+   "roi": 0.04718052738336714,
    "roi_ci": [
-    -0.027507012195121944,
-    0.11057257129363747
+    -0.022615489447328115,
+    0.11328268817658206
    ],
-   "p_roi_not_above_0": 0.11622876279655642,
+   "p_roi_not_above_0": 0.10044415712878763,
    "max_drawdown_units": 12.610000000000001,
    "longest_losing_streak": 6,
-   "mean_edge_vs_no_vig": -0.019546659183673466,
-   "break_even_win_rate": 0.5993844424071488,
-   "expected_win_rate_if_market_right": 0.5865026530612245,
+   "mean_edge_vs_no_vig": -0.019572208924949288,
+   "break_even_win_rate": 0.599733616363988,
+   "expected_win_rate_if_market_right": 0.5868610669371196,
    "clv": {
-    "n": 490,
-    "mean_ev": -0.021239771857959184,
+    "n": 493,
+    "mean_ev": -0.021353637140770793,
     "ci": [
-     -0.023202640687735792,
-     -0.019427914556477577
+     -0.023365297297460428,
+     -0.019520129618989062
     ],
-    "share_positive": 0.11020408163265306,
-    "mean_prob_points": 0.03312081632653064,
+    "share_positive": 0.10953346855983773,
+    "mean_prob_points": 0.023675456389452374,
     "p_clv_not_above_0": 1.0,
-    "sd": 0.022277809347777452
+    "sd": 0.022323844301545975
    },
-   "sd_unit_return": 0.8195948741235385
+   "sd_unit_return": 0.8179470396181201
   },
   "home_ml_control": {
-   "n": 443,
-   "days": 61,
-   "win_rate": 0.5146726862302483,
-   "avg_price": 1.9123476297968398,
-   "units": -31.879999999999995,
-   "roi": -0.07196388261851015,
+   "n": 446,
+   "days": 62,
+   "win_rate": 0.5179372197309418,
+   "avg_price": 1.9097309417040358,
+   "units": -30.309999999999995,
+   "roi": -0.06795964125560537,
    "roi_ci": [
-    -0.1593678965907314,
-    0.017479520385253636
+    -0.15687418641631087,
+    0.017942278508454985
    ],
-   "p_roi_not_above_0": 0.9456069933218934,
+   "p_roi_not_above_0": 0.9361073750077235,
    "max_drawdown_units": 51.22,
    "longest_losing_streak": 15,
-   "mean_edge_vs_no_vig": 0.005264562076749436,
-   "break_even_win_rate": 0.545229268786705,
-   "expected_win_rate_if_market_right": 0.5329718826185101,
+   "mean_edge_vs_no_vig": 0.005069428251121078,
+   "break_even_win_rate": 0.5459795115705235,
+   "expected_win_rate_if_market_right": 0.533728139013453,
    "clv": {
-    "n": 443,
-    "mean_ev": -0.025198645748081262,
+    "n": 446,
+    "mean_ev": -0.025297881090582956,
     "ci": [
-     -0.027201683439790594,
-     -0.023261048825960404
+     -0.02728121228071757,
+     -0.0232979204212874
     ],
-    "share_positive": 0.10158013544018059,
-    "mean_prob_points": -0.10071783295711066,
+    "share_positive": 0.10089686098654709,
+    "mean_prob_points": -0.11025829596412559,
     "p_clv_not_above_0": 1.0,
-    "sd": 0.02534614584687676
+    "sd": 0.025353962827254307
    },
-   "sd_unit_return": 0.9425886079093343
+   "sd_unit_return": 0.9406720562813775
   }
  },
  "splits": {
@@ -239,12 +239,12 @@
     },
     {
      "month": "2026-12",
-     "n": 60,
-     "win_rate": 0.7167,
-     "roi": 0.171,
-     "units": 10.26,
-     "avg_edge_pts": -1.9648,
-     "clv_ev": -0.0224
+     "n": 63,
+     "win_rate": 0.7302,
+     "roi": 0.1878,
+     "units": 11.83,
+     "avg_edge_pts": -1.9843,
+     "clv_ev": -0.0232
     }
    ],
    "side": [
@@ -259,23 +259,23 @@
     },
     {
      "side": "home",
-     "n": 328,
-     "win_rate": 0.5854,
-     "roi": -0.0322,
-     "units": -10.57,
-     "avg_edge_pts": 0.0988,
-     "clv_ev": -0.0222
+     "n": 331,
+     "win_rate": 0.5891,
+     "roi": -0.0272,
+     "units": -9.0,
+     "avg_edge_pts": 0.0764,
+     "clv_ev": -0.0223
     }
    ],
    "role": [
     {
      "role": "favorite",
-     "n": 420,
-     "win_rate": 0.6286,
-     "roi": 0.0274,
-     "units": 11.49,
-     "avg_edge_pts": -1.3914,
-     "clv_ev": -0.0205
+     "n": 423,
+     "win_rate": 0.6312,
+     "roi": 0.0309,
+     "units": 13.06,
+     "avg_edge_pts": -1.3984,
+     "clv_ev": -0.0206
     },
     {
      "role": "underdog",
@@ -290,12 +290,12 @@
    "odds_bucket": [
     {
      "odds_bucket": "<1.60",
-     "n": 140,
-     "win_rate": 0.7286,
-     "roi": 0.0593,
-     "units": 8.3,
-     "avg_edge_pts": -3.5442,
-     "clv_ev": -0.0177
+     "n": 143,
+     "win_rate": 0.7343,
+     "roi": 0.069,
+     "units": 9.87,
+     "avg_edge_pts": -3.5197,
+     "clv_ev": -0.0181
     },
     {
      "odds_bucket": "1.60-2.00",
@@ -348,23 +348,23 @@
     },
     {
      "month": "2026-12",
-     "n": 60,
-     "win_rate": 0.3,
-     "roi": -0.3427,
-     "units": -20.56,
-     "avg_edge_pts": 3.3363,
-     "clv_ev": -0.0308
+     "n": 63,
+     "win_rate": 0.2857,
+     "roi": -0.374,
+     "units": -23.56,
+     "avg_edge_pts": 3.2905,
+     "clv_ev": -0.0291
     }
    ],
    "side": [
     {
      "side": "away",
-     "n": 215,
-     "win_rate": 0.3488,
-     "roi": -0.1837,
-     "units": -39.49,
-     "avg_edge_pts": 3.3192,
-     "clv_ev": -0.0262
+     "n": 218,
+     "win_rate": 0.344,
+     "roi": -0.1949,
+     "units": -42.49,
+     "avg_edge_pts": 3.3062,
+     "clv_ev": -0.0258
     },
     {
      "side": "home",
@@ -388,12 +388,12 @@
     },
     {
      "role": "underdog",
-     "n": 351,
-     "win_rate": 0.3333,
-     "roi": -0.203,
-     "units": -71.24,
-     "avg_edge_pts": 3.7904,
-     "clv_ev": -0.0287
+     "n": 354,
+     "win_rate": 0.3305,
+     "roi": -0.2097,
+     "units": -74.24,
+     "avg_edge_pts": 3.7784,
+     "clv_ev": -0.0284
     }
    ],
    "odds_bucket": [
@@ -426,44 +426,44 @@
     },
     {
      "odds_bucket": ">2.50",
-     "n": 127,
-     "win_rate": 0.2598,
-     "roi": -0.2434,
-     "units": -30.91,
-     "avg_edge_pts": 4.404,
-     "clv_ev": -0.0335
+     "n": 130,
+     "win_rate": 0.2538,
+     "roi": -0.2608,
+     "units": -33.91,
+     "avg_edge_pts": 4.3571,
+     "clv_ev": -0.0326
     }
    ]
   }
  },
  "random_baseline": {
   "every_game": {
-   "n": 490,
-   "observed_roi": -0.005693877551020413,
-   "random_mean_roi": -0.041391820556381013,
+   "n": 493,
+   "observed_roi": -0.0024746450304259713,
+   "random_mean_roi": -0.042217731063965945,
    "random_roi_95": [
-    -0.1280925198943837,
-    0.04425846241810902
+    -0.12901360021304786,
+    0.046057137129571685
    ],
-   "p_random_at_least_as_good": 0.2077
+   "p_random_at_least_as_good": 0.1851
   },
   "flat_model_side": {
-   "n": 490,
-   "observed_roi": -0.17146938775510204,
-   "random_mean_roi": -0.04563614013519275,
+   "n": 493,
+   "observed_roi": -0.1765111561866126,
+   "random_mean_roi": -0.046521234457873165,
    "random_roi_95": [
-    -0.13197722949962198,
-    0.03975563330839043
+    -0.13278033858498642,
+    0.041276463669855414
    ],
-   "p_random_at_least_as_good": 0.9977
+   "p_random_at_least_as_good": 0.9986
   }
  },
  "required_bets": {
   "roi": {
-   "1%": 43460,
-   "2%": 10865,
-   "3%": 4829,
-   "5%": 1739
+   "1%": 43300,
+   "2%": 10825,
+   "3%": 4812,
+   "5%": 1732
   },
   "clv_ev": {
    "0.5%": 128,
@@ -473,250 +473,250 @@
  },
  "by_market": {
   "moneyline": {
-   "picks": 771,
-   "win_rate": 0.49416342412451364,
-   "roi": -0.07749675745784695,
+   "picks": 777,
+   "win_rate": 0.4942084942084942,
+   "roi": -0.07873873873873874,
    "roi_ci": [
-    -0.1192619006886871,
-    -0.03308689434213983
+    -0.12256600942349884,
+    -0.03461198641433195
    ],
-   "units": -59.75,
-   "p_roi_not_above_0": 0.9853781737873856,
-   "picks_needed_for_5pct_roi": 2401,
-   "picks_needed_for_2pct_roi": 15001,
+   "units": -61.17999999999999,
+   "p_roi_not_above_0": 0.9870212286755149,
+   "picks_needed_for_5pct_roi": 2394,
+   "picks_needed_for_2pct_roi": 14958,
    "verdict": "credibly LOSING"
   },
   "parlay": {
-   "picks": 140,
-   "win_rate": 0.06428571428571428,
-   "roi": -0.41485235714285706,
+   "picks": 143,
+   "win_rate": 0.06293706293706294,
+   "roi": -0.42712818181818174,
    "roi_ci": [
-    -0.8420330341614907,
-    0.23821974282234684
+    -0.8478600134979466,
+    0.18758412539397246
    ],
-   "units": -58.079330000000006,
-   "p_roi_not_above_0": 0.927447456372273,
-   "picks_needed_for_5pct_roi": 27753,
-   "picks_needed_for_2pct_roi": 173456,
+   "units": -61.079330000000006,
+   "p_roi_not_above_0": 0.9371774892111338,
+   "picks_needed_for_5pct_roi": 27184,
+   "picks_needed_for_2pct_roi": 169900,
    "verdict": "insufficient evidence (interval spans 0)"
   },
   "player_assists": {
-   "picks": 387,
-   "win_rate": 0.46511627906976744,
-   "roi": -0.12842377260981913,
+   "picks": 401,
+   "win_rate": 0.456359102244389,
+   "roi": -0.14586034912718204,
    "roi_ci": [
-    -0.23985873997487678,
-    -0.011374070143324424
+    -0.2575683513556312,
+    -0.03307500250692538
    ],
-   "units": -49.7,
-   "p_roi_not_above_0": 0.9886827381924627,
-   "picks_needed_for_5pct_roi": 3014,
-   "picks_needed_for_2pct_roi": 18834,
+   "units": -58.489999999999995,
+   "p_roi_not_above_0": 0.9959737629678781,
+   "picks_needed_for_5pct_roi": 2975,
+   "picks_needed_for_2pct_roi": 18592,
    "verdict": "credibly LOSING"
   },
   "player_goals": {
-   "picks": 133,
-   "win_rate": 0.13533834586466165,
-   "roi": -0.12894736842105262,
+   "picks": 141,
+   "win_rate": 0.1276595744680851,
+   "roi": -0.17836879432624114,
    "roi_ci": [
-    -0.45715895784543326,
-    0.20738330091692136
+    -0.4930262947570332,
+    0.1466894144144147
    ],
-   "units": -17.15,
-   "p_roi_not_above_0": 0.7311468670911665,
-   "picks_needed_for_5pct_roi": 14325,
-   "picks_needed_for_2pct_roi": 89527,
+   "units": -25.15,
+   "p_roi_not_above_0": 0.8159489530945081,
+   "picks_needed_for_5pct_roi": 13607,
+   "picks_needed_for_2pct_roi": 85043,
    "verdict": "insufficient evidence (interval spans 0)"
   },
   "player_points": {
-   "picks": 655,
-   "win_rate": 0.4442748091603053,
-   "roi": -0.1289618320610687,
+   "picks": 671,
+   "win_rate": 0.4426229508196721,
+   "roi": -0.13324888226527573,
    "roi_ci": [
-    -0.20680418367101977,
-    -0.04992221675466947
+    -0.20655025647531222,
+    -0.057612692424425
    ],
-   "units": -84.46999999999998,
-   "p_roi_not_above_0": 0.9993236054955523,
-   "picks_needed_for_5pct_roi": 2601,
-   "picks_needed_for_2pct_roi": 16256,
+   "units": -89.41,
+   "p_roi_not_above_0": 0.9996074029851517,
+   "picks_needed_for_5pct_roi": 2590,
+   "picks_needed_for_2pct_roi": 16182,
    "verdict": "credibly LOSING"
   },
   "player_sog": {
-   "picks": 722,
-   "win_rate": 0.48614958448753465,
-   "roi": -0.07148199445983379,
+   "picks": 738,
+   "win_rate": 0.4905149051490515,
+   "roi": -0.06220867208672086,
    "roi_ci": [
-    -0.13226605293440735,
-    -0.007755450909177202
+    -0.12405011431796659,
+    0.002676738879192428
    ],
-   "units": -51.60999999999999,
-   "p_roi_not_above_0": 0.9756228241048697,
-   "picks_needed_for_5pct_roi": 2342,
-   "picks_needed_for_2pct_roi": 14633,
-   "verdict": "credibly LOSING"
+   "units": -45.90999999999999,
+   "p_roi_not_above_0": 0.9583601800549014,
+   "picks_needed_for_5pct_roi": 2349,
+   "picks_needed_for_2pct_roi": 14677,
+   "verdict": "insufficient evidence (interval spans 0)"
   },
   "spreads": {
-   "picks": 601,
-   "win_rate": 0.5590682196339434,
-   "roi": -0.07126455906821963,
+   "picks": 604,
+   "win_rate": 0.5562913907284768,
+   "roi": -0.07587748344370861,
    "roi_ci": [
-    -0.1265415940661149,
-    -0.020414614595357167
+    -0.13012274871355062,
+    -0.025468305504019774
    ],
-   "units": -42.830000000000005,
-   "p_roi_not_above_0": 0.9762845038985102,
-   "picks_needed_for_5pct_roi": 1913,
-   "picks_needed_for_2pct_roi": 11955,
+   "units": -45.830000000000005,
+   "p_roi_not_above_0": 0.9827842744572424,
+   "picks_needed_for_5pct_roi": 1914,
+   "picks_needed_for_2pct_roi": 11962,
    "verdict": "credibly LOSING"
   },
   "totals": {
-   "picks": 471,
-   "win_rate": 0.49044585987261147,
-   "roi": -0.060764331210191085,
+   "picks": 474,
+   "win_rate": 0.48945147679324896,
+   "roi": -0.06234177215189873,
    "roi_ci": [
-    -0.14453537551422838,
-    0.021550596595428788
+    -0.1465637064824386,
+    0.020804000501388465
    ],
-   "units": -28.619999999999997,
-   "p_roi_not_above_0": 0.9148337596448933,
-   "picks_needed_for_5pct_roi": 2281,
-   "picks_needed_for_2pct_roi": 14254,
+   "units": -29.55,
+   "p_roi_not_above_0": 0.9208320547009777,
+   "picks_needed_for_5pct_roi": 2283,
+   "picks_needed_for_2pct_roi": 14263,
    "verdict": "insufficient evidence (interval spans 0)"
   }
  },
  "controls_by_market": {
   "moneyline": {
-   "picks": 933,
-   "win_rate": 0.5037513397642015,
-   "roi": -0.042250803858520904,
+   "picks": 939,
+   "win_rate": 0.503727369542066,
+   "roi": -0.04350372736954207,
    "roi_ci": [
-    -0.06432489007842623,
-    -0.019861245365422425
+    -0.06675818193130911,
+    -0.02072586337581127
    ],
-   "units": -39.42,
-   "p_roi_not_above_0": 0.901900408320288,
-   "picks_needed_for_5pct_roi": 2463,
-   "picks_needed_for_2pct_roi": 15389,
+   "units": -40.85000000000001,
+   "p_roi_not_above_0": 0.9093297306289,
+   "picks_needed_for_5pct_roi": 2457,
+   "picks_needed_for_2pct_roi": 15352,
    "verdict": "credibly LOSING"
   },
   "parlay": {
-   "picks": 59,
-   "win_rate": 0.22033898305084745,
-   "roi": -0.05174559322033899,
+   "picks": 60,
+   "win_rate": 0.23333333333333334,
+   "roi": -0.008675500000000006,
    "roi_ci": [
-    -0.48776674576271184,
-    0.43218058050847463
+    -0.45452204583333333,
+    0.48438871250000043
    ],
-   "units": -3.0529899999999977,
-   "p_roi_not_above_0": 0.5847690029337635,
-   "picks_needed_for_5pct_roi": 8446,
-   "picks_needed_for_2pct_roi": 52787,
+   "units": -0.5205299999999976,
+   "p_roi_not_above_0": 0.5143307219556814,
+   "picks_needed_for_5pct_roi": 8578,
+   "picks_needed_for_2pct_roi": 53612,
    "verdict": "insufficient evidence (interval spans 0)"
   },
   "player_assists": {
-   "picks": 222,
-   "win_rate": 0.5405405405405406,
-   "roi": 0.05554054054054054,
+   "picks": 230,
+   "win_rate": 0.5434782608695652,
+   "roi": 0.0633913043478261,
    "roi_ci": [
-    -0.08144160450042806,
-    0.19058735886451
+    -0.07078506265426236,
+    0.19430434782608694
    ],
-   "units": 12.330000000000002,
-   "p_roi_not_above_0": 0.201593553446419,
-   "picks_needed_for_5pct_roi": 2415,
-   "picks_needed_for_2pct_roi": 15089,
+   "units": 14.580000000000002,
+   "p_roi_not_above_0": 0.16625195711219548,
+   "picks_needed_for_5pct_roi": 2424,
+   "picks_needed_for_2pct_roi": 15148,
    "verdict": "insufficient evidence (interval spans 0)"
   },
   "player_goals": {
-   "picks": 223,
-   "win_rate": 0.34080717488789236,
-   "roi": -0.03147982062780271,
+   "picks": 231,
+   "win_rate": 0.341991341991342,
+   "roi": -0.029090909090909094,
    "roi_ci": [
-    -0.18619909502262444,
-    0.11884760369955162
+    -0.17692340704647674,
+    0.11212421630094045
    ],
-   "units": -7.019999999999999,
-   "p_roi_not_above_0": 0.6343812605423147,
-   "picks_needed_for_5pct_roi": 4621,
-   "picks_needed_for_2pct_roi": 28879,
+   "units": -6.720000000000001,
+   "p_roi_not_above_0": 0.6267236014207719,
+   "picks_needed_for_5pct_roi": 4618,
+   "picks_needed_for_2pct_roi": 28859,
    "verdict": "insufficient evidence (interval spans 0)"
   },
   "player_points": {
-   "picks": 363,
-   "win_rate": 0.5730027548209367,
-   "roi": -0.013746556473829195,
+   "picks": 371,
+   "win_rate": 0.5741239892183289,
+   "roi": -0.009649595687331529,
    "roi_ci": [
-    -0.11270673952641165,
-    0.08796487603305787
+    -0.10614766240973232,
+    0.0902451436007064
    ],
-   "units": -4.989999999999999,
-   "p_roi_not_above_0": 0.6143997998148834,
-   "picks_needed_for_5pct_roi": 2003,
-   "picks_needed_for_2pct_roi": 12519,
+   "units": -3.580000000000004,
+   "p_roi_not_above_0": 0.5815469921563974,
+   "picks_needed_for_5pct_roi": 2014,
+   "picks_needed_for_2pct_roi": 12583,
    "verdict": "insufficient evidence (interval spans 0)"
   },
   "player_sog": {
-   "picks": 415,
-   "win_rate": 0.4867469879518072,
-   "roi": -0.028289156626506023,
+   "picks": 423,
+   "win_rate": 0.48226950354609927,
+   "roi": -0.039054373522458635,
    "roi_ci": [
-    -0.1385038838494422,
-    0.08244641979857532
+    -0.14842524416459318,
+    0.07075139674149408
    ],
-   "units": -11.739999999999995,
-   "p_roi_not_above_0": 0.7148258994454494,
-   "picks_needed_for_5pct_roi": 2546,
-   "picks_needed_for_2pct_roi": 15912,
+   "units": -16.519999999999992,
+   "p_roi_not_above_0": 0.7859779729136636,
+   "picks_needed_for_5pct_roi": 2536,
+   "picks_needed_for_2pct_roi": 15846,
    "verdict": "insufficient evidence (interval spans 0)"
   },
   "spreads": {
-   "picks": 442,
-   "win_rate": 0.6131221719457014,
-   "roi": -0.05248868778280544,
+   "picks": 445,
+   "win_rate": 0.6089887640449438,
+   "roi": -0.05887640449438202,
    "roi_ci": [
-    -0.11619077046548956,
-    0.01061105782548478
+    -0.12458877599651182,
+    0.004356827731092462
    ],
-   "units": -23.2,
-   "p_roi_not_above_0": 0.9255632843317407,
-   "picks_needed_for_5pct_roi": 1441,
-   "picks_needed_for_2pct_roi": 9002,
+   "units": -26.2,
+   "p_roi_not_above_0": 0.9475225928868766,
+   "picks_needed_for_5pct_roi": 1446,
+   "picks_needed_for_2pct_roi": 9034,
    "verdict": "insufficient evidence (interval spans 0)"
   },
   "totals": {
-   "picks": 893,
-   "win_rate": 0.5005599104143337,
-   "roi": -0.028073908174692047,
+   "picks": 899,
+   "win_rate": 0.5005561735261401,
+   "roi": -0.027853170189098997,
    "roi_ci": [
-    -0.04602583540499324,
-    -0.009673276040588104
+    -0.04495545162509447,
+    -0.009794580041049725
    ],
-   "units": -25.069999999999997,
-   "p_roi_not_above_0": 0.8054752847526171,
-   "picks_needed_for_5pct_roi": 2344,
-   "picks_needed_for_2pct_roi": 14649,
+   "units": -25.04,
+   "p_roi_not_above_0": 0.8043442514882173,
+   "picks_needed_for_5pct_roi": 2345,
+   "picks_needed_for_2pct_roi": 14656,
    "verdict": "credibly LOSING"
   }
  },
  "log_integrity": {
-  "games_with_known_start": 479,
+  "games_with_known_start": 490,
   "recommendations": {
-   "rows": 1092,
+   "rows": 1103,
    "duplicate_keys": 0,
-   "rows_with_known_start": 1064,
+   "rows_with_known_start": 1075,
    "logged_at_or_after_puck_drop": 0,
    "odds_age_minutes_median": 0.38333333333333336,
    "odds_age_minutes_max": 8.166666666666666,
    "odds_captured_after_run": 0,
    "rows_without_odds": 0,
    "rows_without_model_version": 0,
-   "model_versions": 71
+   "model_versions": 72
   },
   "shadow_bets": {
-   "rows": 20277,
+   "rows": 20497,
    "duplicate_keys": 0,
-   "rows_with_known_start": 19951,
+   "rows_with_known_start": 20171,
    "logged_at_or_after_puck_drop": 0
   },
   "prop_bets": {
@@ -732,7 +732,7 @@
    "logged_at_or_after_puck_drop": 0
   },
   "parlay_bets": {
-   "rows": 404,
+   "rows": 407,
    "duplicate_keys": 0
   }
  },
