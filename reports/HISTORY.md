@@ -6,15 +6,16 @@ Every recommendation is logged **before** its game and settled afterwards; passe
 
 ## Overall
 
-- Games with a logged recommendation and a result: **504** (bet on 20; passed on 96%)
+- Games with a logged recommendation and a result: **508** (bet on 20; passed on 96%)
 - Bets: staked $54.66 · profit $-49.78 · **ROI -91.1%** · win rate 5.0%
-- **Closing-line value**: -1.98% per $1 (95% CI -2.94% to -0.93%), beat the close on 20% of 20 bets
+- **Closing-line value**: -1.98% per $1 (95% CI -2.95% to -0.94%), beat the close on 20% of 20 bets
 - ⚠️ Far too few bets to separate skill from luck (about 6,900 would be needed to detect a true 3% ROI). Closing-line value converges much faster.
 
 ## By day
 
 | Date | Games | Bets | Staked | Profit | ROI | Pending | Links |
 |---|---|---|---|---|---|---|---|
+| 2026-12-12 | 13 | 0 | - | - | - | - | [report](daily/2026-12-12-morning.md) · [page](../site/archive/2026-12-12.html) |
 | 2026-12-11 | 4 | 0 | - | - | - | - | [report](daily/2026-12-11-late.md) · [page](../site/archive/2026-12-11.html) |
 | 2026-12-10 | 11 | 1 | $2.97 | $-2.97 | -100.0% | - | [report](daily/2026-12-10-late.md) · [page](../site/archive/2026-12-10.html) |
 | 2026-12-09 | 3 | 0 | - | - | - | - | [report](daily/2026-12-09-late.md) · [page](../site/archive/2026-12-09.html) |
@@ -106,8 +107,8 @@ Every recommendation is logged **before** its game and settled afterwards; passe
 | 2026-11-09 | NYR @ EDM | NYR | 2.47 | $2.94 | +5.0% | lost | $-2.94 | -1.3% |
 | 2026-11-07 | DET @ COL | DET | 2.95 | $2.58 | +7.4% | lost | $-2.58 | -2.5% |
 | 2026-11-05 | CAR @ NYI | NYI | 2.71 | $1.62 | +6.8% | lost | $-1.62 | -4.5% |
-| 2026-10-31 | TOR @ VAN | VAN | 2.60 | $1.76 | +7.6% | lost | $-1.76 | -4.8% |
 | 2026-10-31 | STL @ DET | DET | 2.04 | $3.25 | +7.2% | lost | $-3.25 | +4.5% |
+| 2026-10-31 | TOR @ VAN | VAN | 2.60 | $1.76 | +7.6% | lost | $-1.76 | -4.8% |
 | 2026-10-29 | NYI @ MIN | NYI | 2.68 | $1.82 | +4.3% | won | $+3.06 | -3.2% |
 | 2026-10-27 | MTL @ STL | STL | 2.03 | $4.75 | +5.4% | lost | $-4.75 | -1.8% |
 | 2026-10-25 | MIN @ VAN | VAN | 2.71 | $2.34 | +5.1% | lost | $-2.34 | -4.4% |
