@@ -11,7 +11,7 @@ Updated automatically every day. Most days the honest answer is "no bet".
 
 ### Today's picks: 2026-12-13
 
-**4 game(s) · 0 recommended bet(s)** · morning run · model health **WARN** · updated 2026-12-13 13:06 UTC
+**4 game(s) · 1 recommended bet(s)** · late run · model health **WARN** · updated 2026-12-13 15:04 UTC
 
 | | |
 |---|---|
@@ -23,12 +23,10 @@ Updated automatically every day. Most days the honest answer is "no bet".
 
 | Game | Model: home win | Market (no-vig) | Decision |
 |---|---|---|---|
-| BOS @ CAR | 71.6% | 78.4% | no bet |
+| BOS @ CAR | 71.6% | 79.2% | no bet |
 | CBJ @ NYR | 58.8% | 56.2% | no bet |
 | ANA @ TOR | 52.4% | 54.2% | no bet |
-| TBL @ STL | 41.7% | 46.3% | no bet |
-
-*No bets today is normal: the model only bets when it sees a sizeable edge over the market.*
+| TBL @ STL | 41.7% | 47.3% | **BET TBL** $3.75 |
 
 *Research and educational project; no guarantee of profit. The numbers above are not betting advice.*
 
