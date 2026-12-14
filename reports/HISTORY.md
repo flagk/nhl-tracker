@@ -6,16 +6,17 @@ Every recommendation is logged **before** its game and settled afterwards; passe
 
 ## Overall
 
-- Games with a logged recommendation and a result: **521** (bet on 20; passed on 96%)
-- Bets: staked $54.66 · profit $-49.78 · **ROI -91.1%** · win rate 5.0%
-- **Closing-line value**: -1.98% per $1 (95% CI -2.94% to -0.93%), beat the close on 20% of 20 bets
+- Games with a logged recommendation and a result: **525** (bet on 21; passed on 96%)
+- Bets: staked $58.41 · profit $-46.52 · **ROI -79.6%** · win rate 9.5%
+- **Closing-line value**: -2.04% per $1 (95% CI -2.98% to -1.02%), beat the close on 19% of 21 bets
 - ⚠️ Far too few bets to separate skill from luck (about 6,900 would be needed to detect a true 3% ROI). Closing-line value converges much faster.
 
 ## By day
 
 | Date | Games | Bets | Staked | Profit | ROI | Pending | Links |
 |---|---|---|---|---|---|---|---|
-| 2026-12-13 | 4 | 1 | - | - | - | 1 | [report](daily/2026-12-13-late.md) · [page](../site/archive/2026-12-13.html) |
+| 2026-12-14 | 5 | 1 | - | - | - | 1 | [report](daily/2026-12-14-morning.md) · [page](../site/archive/2026-12-14.html) |
+| 2026-12-13 | 4 | 1 | $3.75 | $+3.26 | +87.0% | - | [report](daily/2026-12-13-late.md) · [page](../site/archive/2026-12-13.html) |
 | 2026-12-12 | 13 | 0 | - | - | - | - | [report](daily/2026-12-12-late.md) · [page](../site/archive/2026-12-12.html) |
 | 2026-12-11 | 4 | 0 | - | - | - | - | [report](daily/2026-12-11-late.md) · [page](../site/archive/2026-12-11.html) |
 | 2026-12-10 | 11 | 1 | $2.97 | $-2.97 | -100.0% | - | [report](daily/2026-12-10-late.md) · [page](../site/archive/2026-12-10.html) |
@@ -93,7 +94,8 @@ Every recommendation is logged **before** its game and settled afterwards; passe
 
 | Date | Game | Pick | Price | Stake | Edge | Result | Profit | CLV |
 |---|---|---|---|---|---|---|---|---|
-| 2026-12-13 | TBL @ STL | TBL | 1.87 | $3.75 | +5.6% | pending | - | - |
+| 2026-12-14 | BUF @ OTT | BUF | 2.63 | $3.72 | +4.6% | pending | - | - |
+| 2026-12-13 | TBL @ STL | TBL | 1.87 | $3.75 | +5.6% | won | $+3.26 | -3.2% |
 | 2026-12-10 | EDM @ BUF | BUF | 2.15 | $2.97 | +5.4% | lost | $-2.97 | -2.6% |
 | 2026-12-07 | NJD @ NYR | NYR | 2.36 | $2.05 | +5.7% | lost | $-2.05 | +0.2% |
 | 2026-12-05 | WSH @ CGY | CGY | 2.50 | $5.64 | +5.5% | lost | $-5.64 | +0.3% |
