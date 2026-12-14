@@ -15,7 +15,7 @@ Every recommendation is logged **before** its game and settled afterwards; passe
 
 | Date | Games | Bets | Staked | Profit | ROI | Pending | Links |
 |---|---|---|---|---|---|---|---|
-| 2026-12-14 | 5 | 1 | - | - | - | 1 | [report](daily/2026-12-14-morning.md) · [page](../site/archive/2026-12-14.html) |
+| 2026-12-14 | 5 | 2 | - | - | - | 2 | [report](daily/2026-12-14-late.md) · [page](../site/archive/2026-12-14.html) |
 | 2026-12-13 | 4 | 1 | $3.75 | $+3.26 | +87.0% | - | [report](daily/2026-12-13-late.md) · [page](../site/archive/2026-12-13.html) |
 | 2026-12-12 | 13 | 0 | - | - | - | - | [report](daily/2026-12-12-late.md) · [page](../site/archive/2026-12-12.html) |
 | 2026-12-11 | 4 | 0 | - | - | - | - | [report](daily/2026-12-11-late.md) · [page](../site/archive/2026-12-11.html) |
@@ -94,7 +94,8 @@ Every recommendation is logged **before** its game and settled afterwards; passe
 
 | Date | Game | Pick | Price | Stake | Edge | Result | Profit | CLV |
 |---|---|---|---|---|---|---|---|---|
-| 2026-12-14 | BUF @ OTT | BUF | 2.63 | $3.72 | +4.6% | pending | - | - |
+| 2026-12-14 | BUF @ OTT | BUF | 2.63 | $3.00 | +4.8% | pending | - | - |
+| 2026-12-14 | FLA @ PHI | PHI | 2.20 | $3.50 | +5.1% | pending | - | - |
 | 2026-12-13 | TBL @ STL | TBL | 1.87 | $3.75 | +5.6% | won | $+3.26 | -3.2% |
 | 2026-12-10 | EDM @ BUF | BUF | 2.15 | $2.97 | +5.4% | lost | $-2.97 | -2.6% |
 | 2026-12-07 | NJD @ NYR | NYR | 2.36 | $2.05 | +5.7% | lost | $-2.05 | +0.2% |
