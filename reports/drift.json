@@ -1,35 +1,37 @@
 {
- "version": "20261213-0f4513",
+ "version": "20261214-8fb33a",
  "performance": {
-  "status": "OK",
-  "n": 3154,
-  "recent_logloss": 0.6567787623052811,
-  "reference_logloss": 0.6737754781449021,
-  "z": -0.8372805417590213,
-  "calibration_slope": 1.4620099574200425,
-  "reasons": []
+  "status": "ALERT",
+  "n": 3159,
+  "recent_logloss": 0.653164440182426,
+  "reference_logloss": 0.6737589035040883,
+  "z": -1.0146013609452462,
+  "calibration_slope": 1.5911846443970545,
+  "reasons": [
+   "recent log loss worse than elo baseline by 0.0151 (>2 SE)"
+  ]
  },
  "features": {
   "psi": {
-   "d_elo": 0.04,
-   "d_xg_share": 0.031,
-   "d_cf_pct": 0.019,
+   "d_elo": 0.044,
+   "d_xg_share": 0.029,
+   "d_cf_pct": 0.02,
    "h_b2b": null,
-   "d_xga_pg": 0.032,
-   "h_early_w": 4.193,
-   "d_g_sv_l5": 0.007,
+   "d_xga_pg": 0.029,
+   "h_early_w": 4.211,
+   "d_g_sv_l5": 0.008,
    "h_stakes": null,
-   "d_pen_drawn_pg": 0.052,
+   "d_pen_drawn_pg": 0.05,
    "d_games_last_7d": 0.039,
-   "d_ga_season_shrunk": 0.018,
+   "d_ga_season_shrunk": 0.021,
    "a_b2b": null,
-   "h_homestand_n": 0.006,
-   "d_g_sv_season": 0.033
+   "h_homestand_n": 0.007,
+   "d_g_sv_season": 0.032
   },
   "flagged": {
-   "h_early_w": 4.193
+   "h_early_w": 4.211
   },
   "status": "WARN"
  },
- "status": "WARN"
+ "status": "ALERT"
 }
