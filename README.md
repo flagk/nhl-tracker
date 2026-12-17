@@ -11,7 +11,7 @@ Updated automatically every day. Most days the honest answer is "no bet".
 
 ### Today's picks: 2026-12-17
 
-**8 game(s) · 0 recommended bet(s)** · morning run · model health **ALERT** · updated 2026-12-17 13:05 UTC
+**8 game(s) · 0 recommended bet(s)** · late run · model health **ALERT** · updated 2026-12-17 21:08 UTC
 
 | | |
 |---|---|
@@ -23,14 +23,14 @@ Updated automatically every day. Most days the honest answer is "no bet".
 
 | Game | Model: home win | Market (no-vig) | Decision |
 |---|---|---|---|
-| STL @ BOS | 57.9% | 54.4% | no bet |
-| CGY @ TBL | 67.0% | 68.4% | no bet |
-| LAK @ PIT | 51.0% | 52.1% | no bet |
-| DET @ WSH | 58.8% | 64.0% | no bet |
-| SEA @ CBJ | 58.6% | 61.6% | no bet |
-| TOR @ NJD | 65.2% | 67.1% | no bet |
-| DAL @ EDM | 48.9% | 49.8% | no bet |
-| CAR @ UTA | 35.9% | 35.7% | no bet |
+| STL @ BOS | 57.9% | 58.5% | no bet |
+| CGY @ TBL | 67.0% | 68.3% | no bet |
+| LAK @ PIT | 51.0% | 52.2% | no bet |
+| DET @ WSH | 58.8% | 61.6% | no bet |
+| SEA @ CBJ | 58.6% | 63.5% | no bet |
+| TOR @ NJD | 65.2% | 65.5% | no bet |
+| DAL @ EDM | 48.9% | 51.4% | no bet |
+| CAR @ UTA | 35.9% | 36.5% | no bet |
 
 *No bets today is normal: the model only bets when it sees a sizeable edge over the market.*
 
