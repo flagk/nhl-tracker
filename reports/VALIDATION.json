@@ -1,83 +1,83 @@
 {
- "data_through": "2026-12-16",
- "games_with_results": 541,
+ "data_through": "2026-12-17",
+ "games_with_results": 545,
  "game_level": {
-  "n": 541,
-  "home_win_rate": 0.5175600739371534,
+  "n": 545,
+  "home_win_rate": 0.5192660550458715,
   "models": {
    "model": {
-    "log_loss": 0.6623721118613015,
-    "brier": 0.23505716926697964,
-    "n": 541,
-    "linear_slope_on_logit": 0.3652652480676723
+    "log_loss": 0.661700863941457,
+    "brier": 0.23473797906733576,
+    "n": 545,
+    "linear_slope_on_logit": 0.36758952627772423
    },
    "market_at_pick": {
-    "log_loss": 0.6510947615966403,
-    "brier": 0.2297274160856913,
-    "n": 541,
-    "linear_slope_on_logit": 0.33463026827637715
+    "log_loss": 0.6506821785716945,
+    "brier": 0.22952849678922752,
+    "n": 545,
+    "linear_slope_on_logit": 0.3343946712103476
    },
    "market_close": {
-    "log_loss": 0.6498955546278585,
-    "brier": 0.2291314305623882,
-    "n": 541,
-    "linear_slope_on_logit": 0.33565453525352557
+    "log_loss": 0.6494989597353804,
+    "brier": 0.22893910043490825,
+    "n": 545,
+    "linear_slope_on_logit": 0.33534429876879646
    },
    "elo": {
-    "log_loss": 0.6649104017236867,
-    "brier": 0.23630658153533085,
-    "n": 541,
-    "linear_slope_on_logit": 0.29411672225638436
+    "log_loss": 0.6647886130674243,
+    "brier": 0.2362443906267596,
+    "n": 545,
+    "linear_slope_on_logit": 0.2924586358993644
    },
    "home_rate": {
-    "log_loss": 0.6925303413259402,
-    "brier": 0.2496916438033217,
-    "n": 541
+    "log_loss": 0.6924046349963751,
+    "brier": 0.24962881912296941,
+    "n": 545
    }
   },
   "model_minus_close_log_loss": {
-   "diff": 0.012476557233443021,
+   "diff": 0.012201904206076539,
    "ci": [
-    0.004989976622569019,
-    0.0198033308221767
+    0.004761052745895926,
+    0.019395504821324693
    ],
-   "p_value_model_better": 0.9994156073873475
+   "p_value_model_better": 0.9992643292599133
   },
   "reliability": [
    {
-    "bin": "(0.287, 0.47]",
+    "bin": "(0.287, 0.471]",
     "n": 109,
     "model": 0.4169047247706422,
     "market_close": 0.39053468807339453,
     "actual": 0.3486238532110092
    },
    {
-    "bin": "(0.47, 0.52]",
-    "n": 108,
-    "model": 0.4960141481481482,
-    "market_close": 0.4925498148148148,
-    "actual": 0.42592592592592593
+    "bin": "(0.471, 0.521]",
+    "n": 109,
+    "model": 0.49623988990825685,
+    "market_close": 0.49343872477064227,
+    "actual": 0.43119266055045874
    },
    {
-    "bin": "(0.52, 0.563]",
-    "n": 108,
-    "model": 0.5399161666666666,
-    "market_close": 0.5294936018518518,
-    "actual": 0.5092592592592593
+    "bin": "(0.521, 0.564]",
+    "n": 109,
+    "model": 0.5405277614678898,
+    "market_close": 0.5300744220183486,
+    "actual": 0.5045871559633027
    },
    {
-    "bin": "(0.563, 0.61]",
-    "n": 108,
-    "model": 0.5853675833333333,
-    "market_close": 0.5842463055555557,
-    "actual": 0.5648148148148148
+    "bin": "(0.564, 0.613]",
+    "n": 109,
+    "model": 0.5863109816513761,
+    "market_close": 0.584508889908257,
+    "actual": 0.5779816513761468
    },
    {
-    "bin": "(0.61, 0.768]",
-    "n": 108,
-    "model": 0.6599412037037037,
-    "market_close": 0.6702391944444444,
-    "actual": 0.7407407407407407
+    "bin": "(0.613, 0.768]",
+    "n": 109,
+    "model": 0.6607377981651377,
+    "market_close": 0.6723079449541284,
+    "actual": 0.7339449541284404
    }
   ]
  },
@@ -505,8 +505,8 @@
    "win_rate": 0.4794816414686825,
    "roi": -0.11760259179265656,
    "roi_ci": [
-    -0.22354290994623655,
-    -0.0033251011436756447
+    -0.22354290994623657,
+    -0.003325101143675652
    ],
    "units": -54.45,
    "p_roi_not_above_0": 0.9903279549310285,
@@ -520,7 +520,7 @@
    "roi": -0.12171052631578948,
    "roi_ci": [
     -0.4324642362463749,
-    0.21965907612231622
+    0.21965907612231625
    ],
    "units": -18.5,
    "p_roi_not_above_0": 0.7347144781397263,
@@ -531,10 +531,10 @@
   "player_points": {
    "picks": 745,
    "win_rate": 0.4429530201342282,
-   "roi": -0.1343221476510067,
+   "roi": -0.13432214765100675,
    "roi_ci": [
-    -0.209089558005761,
-    -0.05817819542173588
+    -0.20908955800576096,
+    -0.05817819542173587
    ],
    "units": -100.07,
    "p_roi_not_above_0": 0.9998270173434788,
@@ -545,12 +545,12 @@
   "player_sog": {
    "picks": 810,
    "win_rate": 0.49506172839506174,
-   "roi": -0.05275308641975309,
+   "roi": -0.05275308641975308,
    "roi_ci": [
     -0.11382570061517429,
-    0.00873610678034729
+    0.008736106780347289
    ],
-   "units": -42.73,
+   "units": -42.730000000000004,
    "p_roi_not_above_0": 0.9380314469589998,
    "picks_needed_for_5pct_roi": 2351,
    "picks_needed_for_2pct_roi": 14690,
@@ -601,29 +601,29 @@
    "verdict": "credibly LOSING"
   },
   "parlay": {
-   "picks": 66,
-   "win_rate": 0.21212121212121213,
-   "roi": -0.0987959090909091,
+   "picks": 67,
+   "win_rate": 0.22388059701492538,
+   "roi": -0.06466522388059702,
    "roi_ci": [
-    -0.521536321969697,
-    0.3259590984848486
+    -0.46692542910447754,
+    0.36627556716417914
    ],
-   "units": -6.520529999999998,
-   "p_roi_not_above_0": 0.6716507952744185,
-   "picks_needed_for_5pct_roi": 7991,
-   "picks_needed_for_2pct_roi": 49938,
+   "units": -4.332569999999999,
+   "p_roi_not_above_0": 0.6148393160963208,
+   "picks_needed_for_5pct_roi": 8062,
+   "picks_needed_for_2pct_roi": 50388,
    "verdict": "insufficient evidence (interval spans 0)"
   },
   "player_assists": {
    "picks": 270,
    "win_rate": 0.5296296296296297,
-   "roi": 0.041925925925925915,
+   "roi": 0.04192592592592593,
    "roi_ci": [
-    -0.0801147179992232,
-    0.16211744639376222
+    -0.08011471799922322,
+    0.16211744639376224
    ],
-   "units": 11.32,
-   "p_roi_not_above_0": 0.24527110908869326,
+   "units": 11.319999999999999,
+   "p_roi_not_above_0": 0.24527110908869318,
    "picks_needed_for_5pct_roi": 2463,
    "picks_needed_for_2pct_roi": 15391,
    "verdict": "insufficient evidence (interval spans 0)"
@@ -631,13 +631,13 @@
   "player_goals": {
    "picks": 270,
    "win_rate": 0.35555555555555557,
-   "roi": 0.017703703703703725,
+   "roi": 0.0177037037037037,
    "roi_ci": [
     -0.12323055555555554,
-    0.1553758169934641
+    0.15537581699346403
    ],
-   "units": 4.7799999999999985,
-   "p_roi_not_above_0": 0.4173080857951734,
+   "units": 4.779999999999999,
+   "p_roi_not_above_0": 0.41730808579517353,
    "picks_needed_for_5pct_roi": 4792,
    "picks_needed_for_2pct_roi": 29948,
    "verdict": "insufficient evidence (interval spans 0)"
@@ -645,13 +645,13 @@
   "player_points": {
    "picks": 410,
    "win_rate": 0.5780487804878048,
-   "roi": -0.001999999999999995,
+   "roi": -0.001999999999999988,
    "roi_ci": [
-    -0.09248408707002455,
+    -0.09248408707002456,
     0.09121639433551201
    ],
-   "units": -0.8200000000000014,
-   "p_roi_not_above_0": 0.5179023716544287,
+   "units": -0.8199999999999983,
+   "p_roi_not_above_0": 0.5179023716544285,
    "picks_needed_for_5pct_roi": 2011,
    "picks_needed_for_2pct_roi": 12564,
    "verdict": "insufficient evidence (interval spans 0)"
@@ -662,9 +662,9 @@
    "roi": -0.03309523809523809,
    "roi_ci": [
     -0.13328995250205697,
-    0.06855024720398906
+    0.06855024720398907
    ],
-   "units": -15.289999999999996,
+   "units": -15.290000000000003,
    "p_roi_not_above_0": 0.7584428710550439,
    "picks_needed_for_5pct_roi": 2541,
    "picks_needed_for_2pct_roi": 15877,
@@ -700,23 +700,23 @@
   }
  },
  "log_integrity": {
-  "games_with_known_start": 531,
+  "games_with_known_start": 539,
   "recommendations": {
-   "rows": 1196,
+   "rows": 1204,
    "duplicate_keys": 0,
-   "rows_with_known_start": 1168,
+   "rows_with_known_start": 1176,
    "logged_at_or_after_puck_drop": 0,
    "odds_age_minutes_median": 0.4166666666666667,
    "odds_age_minutes_max": 8.166666666666666,
    "odds_captured_after_run": 0,
    "rows_without_odds": 0,
    "rows_without_model_version": 0,
-   "model_versions": 78
+   "model_versions": 79
   },
   "shadow_bets": {
-   "rows": 22357,
+   "rows": 22517,
    "duplicate_keys": 0,
-   "rows_with_known_start": 22031,
+   "rows_with_known_start": 22191,
    "logged_at_or_after_puck_drop": 0
   },
   "prop_bets": {
@@ -732,7 +732,7 @@
    "logged_at_or_after_puck_drop": 0
   },
   "parlay_bets": {
-   "rows": 441,
+   "rows": 442,
    "duplicate_keys": 0
   }
  },
