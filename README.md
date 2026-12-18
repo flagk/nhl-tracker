@@ -11,7 +11,7 @@ Updated automatically every day. Most days the honest answer is "no bet".
 
 ### Today's picks: 2026-12-18
 
-**8 game(s) · 0 recommended bet(s)** · morning run · model health **ALERT** · updated 2026-12-18 13:04 UTC
+**8 game(s) · 0 recommended bet(s)** · late run · model health **ALERT** · updated 2026-12-18 15:07 UTC
 
 | | |
 |---|---|
@@ -23,14 +23,14 @@ Updated automatically every day. Most days the honest answer is "no bet".
 
 | Game | Model: home win | Market (no-vig) | Decision |
 |---|---|---|---|
-| CHI @ OTT | 68.5% | 76.2% | no bet |
-| NSH @ NYR | 49.5% | 49.5% | no bet |
-| DET @ PHI | 60.0% | 60.1% | no bet |
-| SEA @ PIT | 60.0% | 63.0% | no bet |
-| MTL @ BUF | 50.5% | 47.4% | no bet |
-| ANA @ MIN | 62.1% | 63.1% | no bet |
-| CAR @ COL | 52.5% | 47.6% | no bet |
-| NYI @ VGK | 62.3% | 62.4% | no bet |
+| CHI @ OTT | 68.5% | 76.5% | no bet |
+| NSH @ NYR | 49.5% | 49.3% | no bet |
+| DET @ PHI | 60.0% | 60.2% | no bet |
+| SEA @ PIT | 60.0% | 63.6% | no bet |
+| MTL @ BUF | 50.5% | 47.3% | no bet |
+| ANA @ MIN | 62.1% | 62.8% | no bet |
+| CAR @ COL | 52.5% | 48.0% | no bet |
+| NYI @ VGK | 62.3% | 62.0% | no bet |
 
 *No bets today is normal: the model only bets when it sees a sizeable edge over the market.*
 
