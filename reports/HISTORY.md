@@ -8,14 +8,14 @@ Every recommendation is logged **before** its game and settled afterwards; passe
 
 - Games with a logged recommendation and a result: **561** (bet on 23; passed on 96%)
 - Bets: staked $64.91 · profit $-37.43 · **ROI -57.7%** · win rate 17.4%
-- **Closing-line value**: -1.36% per $1 (95% CI -2.54% to -0.05%), beat the close on 26% of 23 bets
+- **Closing-line value**: -1.36% per $1 (95% CI -2.54% to -0.01%), beat the close on 26% of 23 bets
 - ⚠️ Far too few bets to separate skill from luck (about 6,900 would be needed to detect a true 3% ROI). Closing-line value converges much faster.
 
 ## By day
 
 | Date | Games | Bets | Staked | Profit | ROI | Pending | Links |
 |---|---|---|---|---|---|---|---|
-| 2026-12-19 | 9 | 0 | - | - | - | - | [report](daily/2026-12-19-morning.md) · [page](../site/archive/2026-12-19.html) |
+| 2026-12-19 | 9 | 0 | - | - | - | - | [report](daily/2026-12-19-late.md) · [page](../site/archive/2026-12-19.html) |
 | 2026-12-18 | 8 | 0 | - | - | - | - | [report](daily/2026-12-18-late.md) · [page](../site/archive/2026-12-18.html) |
 | 2026-12-17 | 8 | 0 | - | - | - | - | [report](daily/2026-12-17-late.md) · [page](../site/archive/2026-12-17.html) |
 | 2026-12-16 | 4 | 0 | - | - | - | - | [report](daily/2026-12-16-late.md) · [page](../site/archive/2026-12-16.html) |
@@ -108,8 +108,8 @@ Every recommendation is logged **before** its game and settled afterwards; passe
 | 2026-12-04 | BUF @ VAN | VAN | 2.68 | $2.35 | +7.4% | lost | $-2.35 | -1.9% |
 | 2026-12-03 | UTA @ VGK | UTA | 2.60 | $1.95 | +4.7% | lost | $-1.95 | -4.0% |
 | 2026-12-01 | DAL @ SEA | SEA | 2.66 | $1.64 | +4.9% | lost | $-1.64 | -5.6% |
-| 2026-11-30 | CBJ @ PIT | PIT | 1.92 | $2.89 | +4.5% | lost | $-2.89 | +0.8% |
 | 2026-11-30 | PHI @ TOR | PHI | 2.20 | $2.13 | +7.2% | lost | $-2.13 | -2.1% |
+| 2026-11-30 | CBJ @ PIT | PIT | 1.92 | $2.89 | +4.5% | lost | $-2.89 | +0.8% |
 | 2026-11-28 | UTA @ DAL | UTA | 2.35 | $2.81 | +4.9% | lost | $-2.81 | -1.0% |
 | 2026-11-14 | WPG @ CHI | CHI | 2.45 | $3.66 | +4.8% | lost | $-3.66 | -0.4% |
 | 2026-11-11 | NYR @ CGY | CGY | 2.29 | $2.90 | +4.3% | lost | $-2.90 | -1.8% |
