@@ -2,7 +2,7 @@
 
 > Research/education only. Descriptive analytics, **not** betting advice, and nothing here changes the model or the staking rules automatically.
 
-*Generated 2026-12-14 05:48 UTC.* For each segment we test whether home teams win more or less often than the probabilities say (`bias` = actual minus predicted home-win frequency, in percentage points). With many segments, some look significant by luck, so every p-value is corrected across all tests (Benjamini-Hochberg false-discovery rate) and a segment is only a **tendency** if the same-direction bias also shows up in both halves of the data (first/second half by date).
+*Generated 2026-12-20 19:26 UTC.* For each segment we test whether home teams win more or less often than the probabilities say (`bias` = actual minus predicted home-win frequency, in percentage points). With many segments, some look significant by luck, so every p-value is corrected across all tests (Benjamini-Hochberg false-discovery rate) and a segment is only a **tendency** if the same-direction bias also shows up in both halves of the data (first/second half by date).
 
 ## Model vs outcomes (walk-forward, out of sample)
 
@@ -25,7 +25,7 @@
 
 ## Betting market vs outcomes (live odds)
 
-**521 games, 23 segments tested.** Overall bias -1.52 pts. At a 10% false-discovery rate about 1 of the flagged segments could still be flukes.
+**570 games, 24 segments tested.** Overall bias -1.54 pts. At a 10% false-discovery rate about 1 of the flagged segments could still be flukes.
 
 **No replicated tendency.** Every apparent pattern is either consistent with chance after correcting for the number of tests, or did not hold in both halves. That is the normal, expected result and is good news for the model's calibration.
 
@@ -33,11 +33,11 @@
 
 | Segment | Games | Bias | p | q | Verdict |
 |---|---|---|---|---|---|
-| season stage: games 15 to 60 | 275 | -6.4 pts | 0.028 | 0.208 | no reliable tendency |
-| home win probability: 0.45 to 0.50 | 86 | -11.8 pts | 0.028 | 0.208 | no reliable tendency |
-| month: November | 209 | -7.1 pts | 0.036 | 0.208 | no reliable tendency |
-| favourite: away team favoured | 197 | -7.2 pts | 0.038 | 0.208 | no reliable tendency |
-| weekday: Fri | 44 | -14.7 pts | 0.045 | 0.208 | no reliable tendency |
-| home win probability: 0.60 to 1.00 | 133 | +6.3 pts | 0.118 | 0.454 | no reliable tendency |
-| season stage: first 15 games (ratings lean on last year) | 246 | +4.0 pts | 0.201 | 0.615 | no reliable tendency |
-| month: October | 218 | +4.1 pts | 0.214 | 0.615 | no reliable tendency |
+| season stage: games 15 to 60 | 324 | -5.7 pts | 0.034 | 0.246 | no reliable tendency |
+| home win probability: 0.45 to 0.50 | 92 | -10.9 pts | 0.036 | 0.246 | no reliable tendency |
+| month: November | 209 | -7.1 pts | 0.036 | 0.246 | no reliable tendency |
+| weekday: Fri | 52 | -13.8 pts | 0.041 | 0.246 | no reliable tendency |
+| favourite: away team favoured | 210 | -6.2 pts | 0.069 | 0.329 | no reliable tendency |
+| home win probability: 0.60 to 1.00 | 154 | +4.9 pts | 0.199 | 0.642 | no reliable tendency |
+| season stage: first 15 games (ratings lean on last year) | 246 | +4.0 pts | 0.201 | 0.642 | no reliable tendency |
+| month: October | 218 | +4.1 pts | 0.214 | 0.642 | no reliable tendency |
