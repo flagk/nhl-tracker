@@ -11,7 +11,7 @@ Updated automatically every day. Most days the honest answer is "no bet".
 
 ### Today's picks: 2026-12-21
 
-**5 game(s) · 0 recommended bet(s)** · morning run · model health **ALERT** · updated 2026-12-21 13:03 UTC
+**5 game(s) · 0 recommended bet(s)** · late run · model health **ALERT** · updated 2026-12-21 16:07 UTC
 
 | | |
 |---|---|
@@ -24,10 +24,10 @@ Updated automatically every day. Most days the honest answer is "no bet".
 | Game | Model: home win | Market (no-vig) | Decision |
 |---|---|---|---|
 | WSH @ TOR | 43.1% | 42.0% | no bet |
-| STL @ FLA | 56.8% | 64.4% | no bet |
-| CBJ @ PHI | 49.0% | 49.3% | no bet |
-| UTA @ VAN | 39.0% | 27.8% | no bet |
-| CAR @ VGK | 40.7% | 40.2% | no bet |
+| STL @ FLA | 56.8% | 64.3% | no bet |
+| CBJ @ PHI | 49.0% | 49.5% | no bet |
+| UTA @ VAN | 39.0% | 27.7% | no bet |
+| CAR @ VGK | 40.7% | 39.9% | no bet |
 
 *No bets today is normal: the model only bets when it sees a sizeable edge over the market.*
 

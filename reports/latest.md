@@ -1,12 +1,14 @@
-# NHL model report: 2026-12-21 (morning run)
+# NHL model report: 2026-12-21 (late run)
 
 > **Disclaimer.** This is a research and educational project. No model guarantees profit, and past or back-tested results do not predict future results. Sports betting carries a real risk of loss; only stake money you can afford to lose, and check that betting is legal where you live. Nothing here is financial advice.
 
-*Generated 2026-12-21 13:02 UTC · model `20261220-6afe6e` · probability source `online_platt` · bankroll $962.57 · quarter-Kelly x1, per-bet cap 2%, daily cap 5%*
+*Generated 2026-12-21 16:05 UTC · model `20261220-6afe6e` · probability source `online_platt` · bankroll $962.57 · quarter-Kelly x1, per-bet cap 2%, daily cap 5%*
 
 > **Model health: ALERT.** recent log loss worse than elo baseline by 0.0177 (>2 SE); feature drift: h_early_w. Recommendations are suspended.
 
-*Odds snapshot: 2026-12-21T13:01:42+00:00 · API credits left: 182*
+*Odds snapshot: 2026-12-21T16:03:31+00:00 · API credits left: 179*
+
+*Player props: 1 game(s) priced*
 
 ## Summary
 
@@ -17,11 +19,11 @@
 
 | Game | Goalies (away / home) | Model home win | Market no-vig home | Best price | Edge | EV per $1 | Stake | Decision |
 |---|---|---|---|---|---|---|---|---|
-| WSH @ TOR (14:00 ET) | L. Thompson / A. Stolarz (probable) | 43.1% | 42.0% | TOR 2.37 | +1.2% | - | - | no bet |
-| STL @ FLA (19:00 ET) | J. Hofer / J. Markstrom (probable) | 56.8% | 64.4% | STL 2.80 | +7.6% | - | - | no bet |
-| CBJ @ PHI (19:00 ET) | J. Greaves / J. Woll (probable) | 49.0% | 49.3% | CBJ 1.92 | +0.4% | - | - | no bet |
-| UTA @ VAN (21:00 ET) | K. Vejmelka / L. Meriläinen (probable) | 39.0% | 27.8% | VAN 3.60 | +11.2% | - | - | no bet |
-| CAR @ VGK (22:00 ET) | P. Kochetkov / C. Hart (probable) | 40.7% | 40.2% | VGK 2.42 | +0.5% | - | - | no bet |
+| WSH @ TOR (14:00 ET) | L. Thompson / A. Stolarz (probable) | 43.1% | 42.0% | TOR 2.33 | +1.1% | - | - | no bet |
+| STL @ FLA (19:00 ET) | J. Hofer / J. Markstrom (probable) | 56.8% | 64.3% | STL 2.80 | +7.5% | - | - | no bet |
+| CBJ @ PHI (19:00 ET) | J. Greaves / J. Woll (probable) | 49.0% | 49.5% | CBJ 1.93 | +0.5% | - | - | no bet |
+| UTA @ VAN (21:00 ET) | K. Vejmelka / L. Meriläinen (probable) | 39.0% | 27.7% | VAN 3.42 | +11.3% | - | - | no bet |
+| CAR @ VGK (22:00 ET) | P. Kochetkov / C. Hart (probable) | 40.7% | 39.9% | VGK 2.45 | +0.8% | - | - | no bet |
 
 ## Why
 
@@ -60,6 +62,54 @@
 | 61.6% | 68.1% | 72 |
 | 68.2% | 76.7% | 73 |
 
+## Other markets: totals and puck line (experimental, paper-trading only)
+
+The goals model prices the over/under and the puck line. **No real stakes are suggested here**: this model has no track record against the market yet, so it is only paper-traded (see below) until results, not backtests, say otherwise.
+
+| Game | Market | Side | Model | Market (no-vig) | Edge | EV per $1 | Best price |
+|---|---|---|---|---|---|---|---|
+| CAR @ VGK (22:00 ET) | Puck line | CAR -1.5 | 45.6% | 37.5% | +8.1 pts | +16.8% | 2.56 |
+| STL @ FLA (19:00 ET) | Puck line | STL +1.5 | 64.9% | 57.9% | +7.0 pts | +10.4% | 1.70 |
+| WSH @ TOR (14:00 ET) | Puck line | WSH -1.5 | 41.5% | 35.4% | +6.1 pts | +14.9% | 2.77 |
+| CBJ @ PHI (19:00 ET) | Total | Over 5.5 | 58.2% | 54.6% | +3.6 pts | +3.1% | 1.77 |
+| UTA @ VAN (21:00 ET) | Puck line | VAN +1.5 | 52.2% | 48.9% | +3.3 pts | +4.4% | 2.00 |
+| UTA @ VAN (21:00 ET) | Total | Under 6.5 | 53.8% | 51.5% | +2.4 pts | +1.2% | 1.88 |
+| STL @ FLA (19:00 ET) | Total | Under 6.5 | 54.9% | 52.6% | +2.3 pts | +0.5% | 1.83 |
+| WSH @ TOR (14:00 ET) | Total | Under 6.5 | 54.2% | 52.3% | +2.0 pts | +0.3% | 1.85 |
+| CAR @ VGK (22:00 ET) | Total | Under 6.5 | 54.3% | 52.8% | +1.5 pts | +0.5% | 1.85 |
+| CBJ @ PHI (19:00 ET) | Puck line | PHI +1.5 | 71.9% | 70.9% | +1.0 pts | -0.8% | 1.38 |
+| CBJ @ PHI (19:00 ET) | Puck line | CBJ -1.5 | 28.1% | 29.1% | -1.0 pts | -8.9% | 3.24 |
+| CAR @ VGK (22:00 ET) | Total | Over 6.5 | 45.7% | 47.2% | -1.5 pts | -4.6% | 2.09 |
+| WSH @ TOR (14:00 ET) | Total | Over 6.5 | 45.8% | 47.7% | -2.0 pts | -7.1% | 2.03 |
+| STL @ FLA (19:00 ET) | Total | Over 6.5 | 45.1% | 47.4% | -2.3 pts | -8.1% | 2.04 |
+| UTA @ VAN (21:00 ET) | Total | Over 6.5 | 46.2% | 48.5% | -2.4 pts | -7.7% | 2.00 |
+| UTA @ VAN (21:00 ET) | Puck line | UTA -1.5 | 47.8% | 51.1% | -3.3 pts | -8.7% | 1.91 |
+| CBJ @ PHI (19:00 ET) | Total | Under 5.5 | 41.8% | 45.4% | -3.6 pts | -11.0% | 2.13 |
+| WSH @ TOR (14:00 ET) | Puck line | TOR +1.5 | 58.5% | 64.6% | -6.1 pts | -10.5% | 1.53 |
+| STL @ FLA (19:00 ET) | Puck line | FLA -1.5 | 35.1% | 42.1% | -7.0 pts | -18.3% | 2.33 |
+| CAR @ VGK (22:00 ET) | Puck line | VGK +1.5 | 54.4% | 62.5% | -8.1 pts | -15.2% | 1.56 |
+
+
+## Player props: shots, points, assists, anytime goals (experimental, paper-trading only)
+
+A player-level model (own recent shot rate, opponent, home ice, ice time, rest) against the market's over/under. **Experimental, no real stakes suggested.** "Take" is a lean to check against your own app's price.
+
+| Player | Game | Stat / line | Take | Model expects | Model P(over) | Market P(over) | Edge on take | EV per $1 | Last 10 | Season avg |
+|---|---|---|---|---|---|---|---|---|---|---|
+| A. Matthews | WSH @ TOR (14:00 ET) | pts 0.5 | Under | 0.74 | 52.1% | 66.9% | +14.8 pts | +34.1% | 0 2 1 0 0 0 1 0 0 0 | 1.1 |
+| A. Ovechkin | WSH @ TOR (14:00 ET) | sog 1.5 | Under | 1.58 | 45.7% | 61.0% | +15.3 pts | +28.7% | 0 0 0 1 2 2 1 3 2 4 | 1.6 |
+| W. Nylander | WSH @ TOR (14:00 ET) | pts 0.5 | Under | 0.53 | 41.2% | 54.0% | +12.8 pts | +21.1% | 0 0 0 0 0 1 0 1 1 0 | 0.7 |
+| K. Marchenko | WSH @ TOR (14:00 ET) | pts 0.5 | Under | 0.58 | 43.8% | 54.9% | +11.1 pts | +20.9% | 1 0 0 0 0 2 0 0 1 0 | 0.7 |
+| A. Ovechkin | WSH @ TOR (14:00 ET) | pts 0.5 | Under | 0.33 | 28.2% | 39.6% | +11.4 pts | +18.5% | 0 0 0 2 0 1 0 1 0 0 | 0.3 |
+| P. Dubois | WSH @ TOR (14:00 ET) | sog 1.5 | Under | 1.40 | 39.9% | 50.8% | +10.8 pts | +17.1% | 1 1 1 1 0 0 1 0 0 1 | 1.5 |
+| C. Hutson | WSH @ TOR (14:00 ET) | pts 0.5 | Under | 0.72 | 51.3% | 60.3% | +9.0 pts | +16.8% | 1 1 2 4 2 2 1 1 0 1 | 1.0 |
+| C. Hutson | WSH @ TOR (14:00 ET) | sog 2.5 | Under | 2.16 | 36.2% | 46.4% | +10.1 pts | +16.7% | 2 2 3 1 4 3 2 4 1 3 | 2.4 |
+| R. Leonard | WSH @ TOR (14:00 ET) | sog 2.5 | Under | 2.38 | 41.7% | 51.3% | +9.6 pts | +16.6% | 3 2 5 2 2 1 5 1 2 4 | 2.8 |
+| J. Kyrou | WSH @ TOR (14:00 ET) | sog 1.5 | Under | 1.63 | 47.3% | 57.1% | +9.8 pts | +16.0% | 1 1 0 1 1 1 5 0 3 1 | 1.6 |
+| G. McKenna | WSH @ TOR (14:00 ET) | sog 1.5 | Under | 1.31 | 37.1% | 45.7% | +8.6 pts | +15.0% | 3 0 0 1 3 1 1 0 1 1 | 1.5 |
+| W. Nylander | WSH @ TOR (14:00 ET) | sog 2.5 | Under | 1.93 | 30.6% | 39.6% | +9.0 pts | +12.4% | 3 2 4 1 2 2 3 1 4 0 | 2.3 |
+
+
 ## Paper trading (fake money, for measurement)
 
 Every slate is also run through several alternative strategies with pretend stakes. They never affect real recommendations; they exist to learn what works faster than the selective live policy can. **`market_favorite` is a no-skill control**: a strategy only means something if it beats it by more than the noise.
@@ -89,20 +139,20 @@ Every slate is also run through several alternative strategies with pretend stak
 | `parlay_top2` | 65 | -56.6% | -87% to -21% | 9% | - |  |
 | `parlay_top3` | 65 | -81.6% | -100% to -50% | 3% | - |  |
 | `pts_edge` | 403 | -13.1% | -22% to -4% | 46% | - |  |
-| `pts_over_control` | 410 | -0.2% | -9% to +8% | 58% | - |  |
-| `pts_over_edge` | 349 | -22.1% | -33% to -10% | 36% | - |  |
+| `pts_over_control` | 410 | -0.2% | -9% to +9% | 58% | - |  |
+| `pts_over_edge` | 349 | -22.1% | -33% to -11% | 36% | - |  |
 | `pts_under_edge` | 396 | -5.8% | -15% to +3% | 52% | - |  |
-| `puckline_dog_control` | 482 | -6.5% | -14% to +0% | 60% | - | CONTROL: flat $10 on the +1.5 underdog of every game (no skill; what the puck-line vig costs) |
+| `puckline_dog_control` | 482 | -6.5% | -13% to +0% | 60% | - | CONTROL: flat $10 on the +1.5 underdog of every game (no skill; what the puck-line vig costs) |
 | `puckline_dog_edge` | 171 | -8.5% | -20% to +3% | 58% | - | Goals model: $10 on the +1.5 underdog side of the puck line, when it has a 2%+ edge |
-| `puckline_edge` | 237 | -9.5% | -22% to +4% | 48% | - | Goals model: $10 on the puck-line side with a 3%+ raw edge vs the market (experimental market) |
-| `puckline_fav_edge` | 116 | -13.4% | -36% to +11% | 32% | - | Goals model: $10 on the -1.5 favourite side of the puck line, when it has a 2%+ edge |
+| `puckline_edge` | 237 | -9.5% | -22% to +3% | 48% | - | Goals model: $10 on the puck-line side with a 3%+ raw edge vs the market (experimental market) |
+| `puckline_fav_edge` | 116 | -13.4% | -36% to +10% | 32% | - | Goals model: $10 on the -1.5 favourite side of the puck line, when it has a 2%+ edge |
 | `sog_edge` | 458 | -2.2% | -11% to +6% | 52% | - |  |
-| `sog_over_control` | 462 | -3.3% | -12% to +6% | 48% | - |  |
+| `sog_over_control` | 462 | -3.3% | -13% to +6% | 48% | - |  |
 | `sog_over_edge` | 353 | -8.3% | -18% to +2% | 46% | - |  |
 | `sog_under_edge` | 419 | -3.1% | -12% to +6% | 52% | - |  |
-| `totals_edge` | 296 | -5.2% | -16% to +7% | 49% | - | Goals model: $10 on the over/under side with a 3%+ raw edge vs the market (experimental market) |
-| `under_edge` | 207 | -4.6% | -17% to +9% | 49% | - | Goals model: $10 on the Under only, when it has a 2%+ edge (are we better at low-scoring games?) |
-| `underdog_ml` | 254 | -23.3% | -38% to -8% | 31% | -2.75% | $10 on the moneyline UNDERDOG, only when the model rates it 2%+ better than the market does |
+| `totals_edge` | 296 | -5.2% | -16% to +6% | 49% | - | Goals model: $10 on the over/under side with a 3%+ raw edge vs the market (experimental market) |
+| `under_edge` | 207 | -4.6% | -18% to +9% | 49% | - | Goals model: $10 on the Under only, when it has a 2%+ edge (are we better at low-scoring games?) |
+| `underdog_ml` | 254 | -23.3% | -37% to -9% | 31% | -2.75% | $10 on the moneyline UNDERDOG, only when the model rates it 2%+ better than the market does |
 | `underdog_ml_control` | 483 | -13.5% | -24% to -3% | 37% | -2.75% | CONTROL: flat $10 on the moneyline underdog of every game (no skill) |
 
 ---
