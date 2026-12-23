@@ -9,9 +9,9 @@ Updated automatically every day. Most days the honest answer is "no bet".
 
 <!-- PICKS:START -->
 
-### Today's picks: 2026-12-22
+### Today's picks: 2026-12-23
 
-**11 game(s) · 0 recommended bet(s)** · late run · model health **ALERT** · updated 2026-12-22 21:08 UTC
+**0 game(s) · 0 recommended bet(s)** · morning run · model health **ALERT** · updated 2026-12-23 13:04 UTC
 
 | | |
 |---|---|
@@ -21,21 +21,7 @@ Updated automatically every day. Most days the honest answer is "no bet".
 | 🧾 **[My bets & fake bets](https://flagk.github.io/nhl-tracker/bets.html)** | log your own bets (kept only in your browser) and see the pretend-money bets on every game |
 | 📈 [Bet log (CSV)](data/logs/bet_log.csv) | all settled recommended bets |
 
-| Game | Model: home win | Market (no-vig) | Decision |
-|---|---|---|---|
-| STL @ TBL | 67.0% | 67.4% | no bet |
-| BOS @ NYI | 49.4% | 48.9% | no bet |
-| NJD @ NYR | 45.9% | 40.0% | no bet |
-| BUF @ PIT | 47.3% | 48.0% | no bet |
-| MTL @ CBJ | 41.6% | 39.9% | no bet |
-| TOR @ DET | 64.0% | 58.3% | no bet |
-| WPG @ NSH | 60.1% | 59.5% | no bet |
-| CGY @ DAL | 66.0% | 67.8% | no bet |
-| LAK @ MIN | 61.7% | 64.7% | no bet |
-| VGK @ ANA | 53.5% | 48.2% | no bet |
-| SJS @ SEA | 45.8% | 46.6% | no bet |
-
-*No bets today is normal: the model only bets when it sees a sizeable edge over the market.*
+*No NHL games to show for this date.*
 
 *Research and educational project; no guarantee of profit. The numbers above are not betting advice.*
 
