@@ -9,9 +9,9 @@ Updated automatically every day. Most days the honest answer is "no bet".
 
 <!-- PICKS:START -->
 
-### Today's picks: 2026-12-23
+### Today's picks: 2026-12-24
 
-**0 game(s) · 0 recommended bet(s)** · morning run · model health **ALERT** · updated 2026-12-23 13:04 UTC
+**0 game(s) · 0 recommended bet(s)** · morning run · model health **ALERT** · updated 2026-12-24 13:04 UTC
 
 | | |
 |---|---|

@@ -1,12 +1,12 @@
-# NHL model report: 2026-12-23 (morning run)
+# NHL model report: 2026-12-24 (morning run)
 
 > **Disclaimer.** This is a research and educational project. No model guarantees profit, and past or back-tested results do not predict future results. Sports betting carries a real risk of loss; only stake money you can afford to lose, and check that betting is legal where you live. Nothing here is financial advice.
 
-*Generated 2026-12-23 13:03 UTC · model `20261222-3337ab` · probability source `online_platt` · bankroll $962.57 · quarter-Kelly x1, per-bet cap 2%, daily cap 5%*
+*Generated 2026-12-24 13:03 UTC · model `20261222-3337ab` · probability source `online_platt` · bankroll $962.57 · quarter-Kelly x1, per-bet cap 2%, daily cap 5%*
 
 > **Model health: ALERT.** recent log loss worse than elo baseline by 0.0160 (>2 SE); feature drift: h_early_w. Recommendations are suspended.
 
-*Odds snapshot: 2026-12-23T13:02:49+00:00 · API credits left: 158*
+*Odds snapshot: 2026-12-24T13:02:57+00:00 · API credits left: 157*
 
 ## Summary
 
