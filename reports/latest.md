@@ -1,16 +1,68 @@
-# NHL model report: 2026-12-25 (morning run)
+# NHL model report: 2026-12-26 (morning run)
 
 > **Disclaimer.** This is a research and educational project. No model guarantees profit, and past or back-tested results do not predict future results. Sports betting carries a real risk of loss; only stake money you can afford to lose, and check that betting is legal where you live. Nothing here is financial advice.
 
-*Generated 2026-12-25 13:04 UTC · model `20261222-3337ab` · probability source `online_platt` · bankroll $962.57 · quarter-Kelly x1, per-bet cap 2%, daily cap 5%*
+*Generated 2026-12-26 13:03 UTC · model `20261222-3337ab` · probability source `online_platt` · bankroll $962.57 · quarter-Kelly x1, per-bet cap 2%, daily cap 5%*
 
 > **Model health: ALERT.** recent log loss worse than elo baseline by 0.0160 (>2 SE); feature drift: h_early_w. Recommendations are suspended.
 
-*Odds snapshot: 2026-12-25T13:03:45+00:00 · API credits left: 156*
+*Odds snapshot: 2026-12-26T13:01:50+00:00 · API credits left: 155*
 
 ## Summary
 
-No NHL games are scheduled (or none are unplayed) for this date.
+- 11 games · **0 recommended bet(s)** · total stake $0.00 (0.00% of bankroll)
+- **No bets today.** Passing is the normal, expected outcome: the model only bets when it sees a sizeable, not-too-good-to-be-true edge over the market's no-vig price.
+
+## Games
+
+| Game | Goalies (away / home) | Model home win | Market no-vig home | Best price | Edge | EV per $1 | Stake | Decision |
+|---|---|---|---|---|---|---|---|---|
+| TBL @ FLA (18:00 ET) | A. Vasilevskiy / J. Markstrom (probable) | 49.0% | 52.5% | TBL 2.06 | +3.6% | - | - | no bet |
+| NYI @ BOS (19:00 ET) | I. Sorokin / J. Swayman (probable) | 54.3% | 54.6% | NYI 2.16 | +0.3% | - | - | no bet |
+| NJD @ BUF (19:00 ET) | C. Hellebuyck / U. Luukkonen (probable) | 49.4% | 43.5% | BUF 2.22 | +6.0% | - | - | no bet |
+| TOR @ MTL (19:00 ET) | A. Stolarz / J. Fowler (probable) | 61.6% | 62.5% | TOR 2.65 | +0.9% | - | - | no bet |
+| PIT @ CAR (19:00 ET) | S. Murashov / P. Kochetkov (probable) | 69.7% | 75.6% | PIT 3.87 | +5.9% | - | - | no bet |
+| DET @ NSH (19:00 ET) | D. Tarasov / J. Saros (probable) | 52.3% | 56.4% | DET 2.28 | +4.1% | - | - | no bet |
+| WPG @ MIN (19:00 ET) | S. Skinner / J. Wallstedt (probable) | 66.9% | 65.4% | MIN 1.50 | +1.5% | - | - | no bet |
+| CBJ @ WSH (20:00 ET) | J. Greaves / L. Thompson (probable) | 58.6% | 64.0% | CBJ 2.68 | +5.4% | - | - | no bet |
+| VAN @ CGY (22:00 ET) | L. Meriläinen / D. Wolf (probable) | 57.3% | 61.7% | VAN 2.55 | +4.3% | - | - | no bet |
+| UTA @ LAK (22:00 ET) | K. Vejmelka / D. Kuemper (probable) | 50.2% | 46.9% | LAK 2.08 | +3.4% | - | - | no bet |
+| VGK @ SJS (22:00 ET) | C. Hart / Y. Askarov (probable) | 44.6% | 39.5% | SJS 2.46 | +5.1% | - | - | no bet |
+
+## Why
+
+**TBL @ FLA (18:00 ET)**: No bet: model health check is ALERT (performance drift) - recommendations suspended
+  - Context: TBL are creating the better share of expected goals recently. Division/rival game.
+
+**NYI @ BOS (19:00 ET)**: No bet: model health check is ALERT (performance drift) - recommendations suspended
+  - Context: Goaltending edge to NYI (goals saved above expected).
+
+**NJD @ BUF (19:00 ET)**: No bet: model health check is ALERT (performance drift) - recommendations suspended
+  - Context: NJD have the clearly better goal differential this season (gap 0.75 goals/game). Goaltending edge to NJD (goals saved above expected).
+
+**TOR @ MTL (19:00 ET)**: No bet: model health check is ALERT (performance drift) - recommendations suspended
+  - Context: MTL have the clearly better goal differential this season (gap 0.50 goals/game). Division/rival game.
+
+**PIT @ CAR (19:00 ET)**: No bet: model health check is ALERT (performance drift) - recommendations suspended
+  - Context: CAR have the clearly better goal differential this season (gap 1.61 goals/game). CAR are creating the better share of expected goals recently. Goaltending edge to CAR (goals saved above expected). Division/rival game.
+
+**DET @ NSH (19:00 ET)**: No bet: model health check is ALERT (performance drift) - recommendations suspended
+  - Context: NSH have the clearly better goal differential this season (gap 0.43 goals/game). Goaltending edge to NSH (goals saved above expected).
+
+**WPG @ MIN (19:00 ET)**: No bet: model health check is ALERT (performance drift) - recommendations suspended
+  - Context: MIN have the clearly better goal differential this season (gap 0.66 goals/game). MIN are creating the better share of expected goals recently. Division/rival game.
+
+**CBJ @ WSH (20:00 ET)**: No bet: model health check is ALERT (performance drift) - recommendations suspended
+  - Context: WSH have the clearly better goal differential this season (gap 0.53 goals/game). WSH are creating the better share of expected goals recently. Division/rival game.
+
+**VAN @ CGY (22:00 ET)**: No bet: model health check is ALERT (performance drift) - recommendations suspended
+  - Context: CGY have the clearly better goal differential this season (gap 0.42 goals/game). Goaltending edge to CGY (goals saved above expected). Division/rival game.
+
+**UTA @ LAK (22:00 ET)**: No bet: model health check is ALERT (performance drift) - recommendations suspended
+  - Context: Goaltending edge to LAK (goals saved above expected).
+
+**VGK @ SJS (22:00 ET)**: No bet: model health check is ALERT (performance drift) - recommendations suspended
+  - Context: VGK have the clearly better goal differential this season (gap 0.95 goals/game). VGK are creating the better share of expected goals recently. Goaltending edge to VGK (goals saved above expected). Division/rival game.
 
 ## Track record (all logged recommendations that have resolved)
 

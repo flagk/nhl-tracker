@@ -8,13 +8,14 @@ Every recommendation is logged **before** its game and settled afterwards; passe
 
 - Games with a logged recommendation and a result: **594** (bet on 23; passed on 96%)
 - Bets: staked $64.91 · profit $-37.43 · **ROI -57.7%** · win rate 17.4%
-- **Closing-line value**: -1.36% per $1 (95% CI -2.54% to -0.05%), beat the close on 26% of 23 bets
+- **Closing-line value**: -1.36% per $1 (95% CI -2.56% to -0.04%), beat the close on 26% of 23 bets
 - ⚠️ Far too few bets to separate skill from luck (about 6,900 would be needed to detect a true 3% ROI). Closing-line value converges much faster.
 
 ## By day
 
 | Date | Games | Bets | Staked | Profit | ROI | Pending | Links |
 |---|---|---|---|---|---|---|---|
+| 2026-12-26 | 11 | 0 | - | - | - | - | [report](daily/2026-12-26-morning.md) · [page](../site/archive/2026-12-26.html) |
 | 2026-12-22 | 11 | 0 | - | - | - | - | [report](daily/2026-12-22-late.md) · [page](../site/archive/2026-12-22.html) |
 | 2026-12-21 | 5 | 0 | - | - | - | - | [report](daily/2026-12-21-late.md) · [page](../site/archive/2026-12-21.html) |
 | 2026-12-20 | 8 | 0 | - | - | - | - | [report](daily/2026-12-20-late.md) · [page](../site/archive/2026-12-20.html) |
@@ -120,8 +121,8 @@ Every recommendation is logged **before** its game and settled afterwards; passe
 | 2026-11-09 | NYR @ EDM | NYR | 2.47 | $2.94 | +5.0% | lost | $-2.94 | -1.3% |
 | 2026-11-07 | DET @ COL | DET | 2.95 | $2.58 | +7.4% | lost | $-2.58 | -2.5% |
 | 2026-11-05 | CAR @ NYI | NYI | 2.71 | $1.62 | +6.8% | lost | $-1.62 | -4.5% |
-| 2026-10-31 | TOR @ VAN | VAN | 2.60 | $1.76 | +7.6% | lost | $-1.76 | -4.8% |
 | 2026-10-31 | STL @ DET | DET | 2.04 | $3.25 | +7.2% | lost | $-3.25 | +4.5% |
+| 2026-10-31 | TOR @ VAN | VAN | 2.60 | $1.76 | +7.6% | lost | $-1.76 | -4.8% |
 | 2026-10-29 | NYI @ MIN | NYI | 2.68 | $1.82 | +4.3% | won | $+3.06 | -3.2% |
 | 2026-10-27 | MTL @ STL | STL | 2.03 | $4.75 | +5.4% | lost | $-4.75 | -1.8% |
 | 2026-10-25 | MIN @ VAN | VAN | 2.71 | $2.34 | +5.1% | lost | $-2.34 | -4.4% |

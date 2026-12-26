@@ -1,7 +1,7 @@
 {
- "generated_at": "2026-12-25T13:04:40+00:00",
+ "generated_at": "2026-12-26T13:03:55+00:00",
  "public_safe": true,
- "date": "2026-12-25",
+ "date": "2026-12-26",
  "run_type": "morning",
  "notes": [],
  "model": {
@@ -129,9 +129,9 @@
  },
  "odds": {
   "enabled": true,
-  "captured_at": "2026-12-25T13:03:45+00:00",
+  "captured_at": "2026-12-26T13:01:50+00:00",
   "stale": false,
-  "remaining": 156,
+  "remaining": 155,
   "source": "live"
  },
  "policy": {
@@ -144,7 +144,4402 @@
   "parlay_max_legs": 4,
   "parlay_max_pct": 0.005
  },
- "games": [],
+ "games": [
+  {
+   "game_id": 2026020601,
+   "start_utc": "2026-12-26T23:00:00+00:00",
+   "home": "FLA",
+   "away": "TBL",
+   "home_goalie": "J. Markstrom",
+   "away_goalie": "A. Vasilevskiy",
+   "goalie_status": "probable",
+   "p_home": 0.48970192431527054,
+   "blocked": "model health check is ALERT (performance drift) - recommendations suspended",
+   "notes": [
+    "TBL are creating the better share of expected goals recently.",
+    "Division/rival game."
+   ],
+   "model_side": "away",
+   "odds_stale": false,
+   "odds_captured_at": "2026-12-26T13:01:50+00:00",
+   "sides": {
+    "home": {
+     "team": "FLA",
+     "p_model": 0.48970192431527054,
+     "p_market": 0.525303113749605,
+     "p_adj": 0.5121376552648302,
+     "edge": -0.03560118943433449,
+     "ev": -0.04230258465476738,
+     "kelly_full": 0.0,
+     "best_book": null,
+     "best_decimal": 1.87,
+     "books": {},
+     "fails": [
+      "model health check is ALERT (performance drift) - recommendations suspended"
+     ],
+     "qualifies": false
+    },
+    "away": {
+     "team": "TBL",
+     "p_model": 0.5102980756847295,
+     "p_market": 0.47469688625039497,
+     "p_adj": 0.4878623447351698,
+     "edge": 0.035601189434334546,
+     "ev": 0.004996430154449838,
+     "kelly_full": 0.004713613353254564,
+     "best_book": null,
+     "best_decimal": 2.06,
+     "books": {},
+     "fails": [
+      "model health check is ALERT (performance drift) - recommendations suspended"
+     ],
+     "qualifies": false
+    }
+   },
+   "alt": [],
+   "goals": {
+    "lam_home": 3.03619441167635,
+    "lam_away": 3.094168043337324,
+    "exp_total": 6.243396648518752
+   },
+   "props": [],
+   "stats": [
+    {
+     "key": "elo",
+     "label": "Elo rating",
+     "group": "Strength",
+     "tip": "Overall team strength from results, goal margin and home ice.",
+     "home": 1524.469888120245,
+     "away": 1535.5829572669015,
+     "home_s": "1524",
+     "away_s": "1536",
+     "better": "away"
+    },
+    {
+     "key": "gd_season_shrunk",
+     "label": "Goal differential per game (season)",
+     "group": "Strength",
+     "tip": "Goals for minus against, blended with last season early in the year.",
+     "home": 0.24448874296435275,
+     "away": 0.17091616248919594,
+     "home_s": "+0.24",
+     "away_s": "+0.17",
+     "better": "home"
+    },
+    {
+     "key": "gd_l10",
+     "label": "Goal differential, last 10 games",
+     "group": "Strength",
+     "tip": "Recent form.",
+     "home": 0.8,
+     "away": -0.8,
+     "home_s": "+0.80",
+     "away_s": "-0.80",
+     "better": "home"
+    },
+    {
+     "key": "win_pct_l10",
+     "label": "Win % last 10",
+     "group": "Strength",
+     "tip": "Recent results.",
+     "home": 0.6,
+     "away": 0.3,
+     "home_s": "60%",
+     "away_s": "30%",
+     "better": "home"
+    },
+    {
+     "key": "cf_pct",
+     "label": "Corsi % (shot attempts)",
+     "group": "Puck possession and chances",
+     "tip": "Share of all shot attempts, last 20 games. Above 50% means they control play.",
+     "home": 0.5040394973070018,
+     "away": 0.5359417652411284,
+     "home_s": "50.4%",
+     "away_s": "53.6%",
+     "better": "away"
+    },
+    {
+     "key": "ev_cf_pct",
+     "label": "Corsi %, 5-on-5",
+     "group": "Puck possession and chances",
+     "tip": "Same, at even strength only.",
+     "home": 0.5005813953488372,
+     "away": 0.5336700336700336,
+     "home_s": "50.1%",
+     "away_s": "53.4%",
+     "better": "away"
+    },
+    {
+     "key": "xg_share",
+     "label": "Expected-goals share",
+     "group": "Puck possession and chances",
+     "tip": "Share of shot quality (distance, angle, type), last 20 games.",
+     "home": 0.4948888652499154,
+     "away": 0.5346126569709457,
+     "home_s": "49.5%",
+     "away_s": "53.5%",
+     "better": "away"
+    },
+    {
+     "key": "hd_share",
+     "label": "High-danger chances share",
+     "group": "Puck possession and chances",
+     "tip": "Share of the best scoring chances.",
+     "home": 0.4906015037593985,
+     "away": 0.5532786885245902,
+     "home_s": "49.1%",
+     "away_s": "55.3%",
+     "better": "away"
+    },
+    {
+     "key": "xgf_pg",
+     "label": "Expected goals for per game",
+     "group": "Puck possession and chances",
+     "tip": "How much quality offence they create.",
+     "home": 2.4791683583482276,
+     "away": 2.4656986397689105,
+     "home_s": "2.48",
+     "away_s": "2.47",
+     "better": "home"
+    },
+    {
+     "key": "xga_pg",
+     "label": "Expected goals against per game",
+     "group": "Puck possession and chances",
+     "tip": "How much quality offence they allow.",
+     "home": 2.5303772839774785,
+     "away": 2.1464230667003625,
+     "home_s": "2.53",
+     "away_s": "2.15",
+     "better": "away"
+    },
+    {
+     "key": "sh_pct",
+     "label": "Shooting %",
+     "group": "Luck check",
+     "tip": "Very high or low values tend to move back toward the league average.",
+     "home": 0.11561119293078057,
+     "away": 0.09389312977099237,
+     "home_s": "11.6%",
+     "away_s": "9.4%",
+     "better": null
+    },
+    {
+     "key": "sv_pct_team",
+     "label": "Team save %",
+     "group": "Luck check",
+     "tip": "Same idea for goaltending results.",
+     "home": 0.8955108359133127,
+     "away": 0.8884297520661157,
+     "home_s": "89.6%",
+     "away_s": "88.8%",
+     "better": null
+    },
+    {
+     "key": "pdo_dev",
+     "label": "PDO vs league (shooting % + save %)",
+     "group": "Luck check",
+     "tip": "Positive = running hot, which usually fades; negative = running cold.",
+     "home": 0.01112202884409319,
+     "away": -0.01767711816289186,
+     "home_s": "+0.011",
+     "away_s": "-0.018",
+     "better": null
+    },
+    {
+     "key": "g_sv_season",
+     "label": "Starting goalie save % (season)",
+     "group": "Goaltending",
+     "tip": "Shrunk toward the league average so small samples don't mislead.",
+     "home": 0.899640105096541,
+     "away": 0.8998297855717643,
+     "home_s": "0.900",
+     "away_s": "0.900",
+     "better": "away"
+    },
+    {
+     "key": "g_sv_l5",
+     "label": "Starting goalie save %, last 5",
+     "group": "Goaltending",
+     "tip": "Recent form.",
+     "home": 0.901316568518244,
+     "away": 0.9021743600349919,
+     "home_s": "0.901",
+     "away_s": "0.902",
+     "better": "away"
+    },
+    {
+     "key": "g_gsax100_season",
+     "label": "Goalie goals saved above expected / 100 shots",
+     "group": "Goaltending",
+     "tip": "Saves vs the quality of shots faced; positive is better than average.",
+     "home": -2.1693031280797435,
+     "away": -2.2139160637407582,
+     "home_s": "-2.17",
+     "away_s": "-2.21",
+     "better": "home"
+    },
+    {
+     "key": "g_rest",
+     "label": "Goalie days of rest",
+     "group": "Goaltending",
+     "tip": "Backups usually start on the second night of a back-to-back.",
+     "home": 7.587916728772296,
+     "away": 5.109107169473841,
+     "home_s": "8",
+     "away_s": "5",
+     "better": null
+    },
+    {
+     "key": "pp_pct",
+     "label": "Power play %",
+     "group": "Special teams",
+     "tip": "Shrunk toward the league average.",
+     "home": 0.25225225225225223,
+     "away": 0.22,
+     "home_s": "25.2%",
+     "away_s": "22.0%",
+     "better": "home"
+    },
+    {
+     "key": "pk_pct",
+     "label": "Penalty kill %",
+     "group": "Special teams",
+     "tip": "Shrunk toward the league average.",
+     "home": 0.8292682926829268,
+     "away": 0.7741935483870968,
+     "home_s": "82.9%",
+     "away_s": "77.4%",
+     "better": "home"
+    },
+    {
+     "key": "pen_taken_pg",
+     "label": "Penalties taken per game",
+     "group": "Special teams",
+     "tip": "More penalties means more time shorthanded.",
+     "home": 4.566666666666666,
+     "away": 3.8666666666666667,
+     "home_s": "4.6",
+     "away_s": "3.9",
+     "better": "away"
+    },
+    {
+     "key": "pen_drawn_pg",
+     "label": "Penalties drawn per game",
+     "group": "Special teams",
+     "tip": "More penalties drawn means more power plays.",
+     "home": 4.1,
+     "away": 4.133333333333334,
+     "home_s": "4.1",
+     "away_s": "4.1",
+     "better": "away"
+    },
+    {
+     "key": "rest_days",
+     "label": "Days of rest",
+     "group": "Schedule and travel",
+     "tip": "Days since the last game.",
+     "home": 5.0,
+     "away": 4.0,
+     "home_s": "5",
+     "away_s": "4",
+     "better": "home"
+    },
+    {
+     "key": "b2b",
+     "label": "Second game in two nights",
+     "group": "Schedule and travel",
+     "tip": "Back-to-backs lower win chances a little.",
+     "home": 0.0,
+     "away": 0.0,
+     "home_s": "no",
+     "away_s": "no",
+     "better": null
+    },
+    {
+     "key": "games_last_7d",
+     "label": "Games in the last 7 days",
+     "group": "Schedule and travel",
+     "tip": "Schedule congestion.",
+     "home": 2.0,
+     "away": 3.0,
+     "home_s": "2",
+     "away_s": "3",
+     "better": "home"
+    },
+    {
+     "key": "travel_km",
+     "label": "Travel since last game (km)",
+     "group": "Schedule and travel",
+     "tip": "Distance from the previous game's arena.",
+     "home": 0.0,
+     "away": 289.33540217240017,
+     "home_s": "0",
+     "away_s": "289",
+     "better": "home"
+    },
+    {
+     "key": "tz_shift",
+     "label": "Time-zone change",
+     "group": "Schedule and travel",
+     "tip": "Hours of time-zone shift for the trip.",
+     "home": 0.0,
+     "away": 0.0,
+     "home_s": "+0 h",
+     "away_s": "+0 h",
+     "better": null
+    },
+    {
+     "key": "gp_season",
+     "label": "Games played this season",
+     "group": "Context",
+     "tip": "Early in the season the model leans on last year's ratings.",
+     "home": 37.0,
+     "away": 37.0,
+     "home_s": "37",
+     "away_s": "37",
+     "better": null
+    }
+   ],
+   "drivers": [
+    {
+     "feature": "d_xg_share",
+     "label": "Expected-goals share (home minus away)",
+     "value": -0.07582001417476747,
+     "raw": -0.039723791721030355
+    },
+    {
+     "feature": "d_cf_pct",
+     "label": "Corsi % (shot attempts) (home minus away)",
+     "value": -0.05665909257887443,
+     "raw": -0.03190226793412654
+    },
+    {
+     "feature": "a_b2b",
+     "label": "Second game in two nights (away team)",
+     "value": -0.05605086104247847,
+     "raw": 0.0
+    },
+    {
+     "feature": "d_games_last_7d",
+     "label": "Games in the last 7 days (home minus away)",
+     "value": 0.03684603819685124,
+     "raw": -1.0
+    },
+    {
+     "feature": "d_xga_pg",
+     "label": "Expected goals against per game (home minus away)",
+     "value": -0.034389310255867896,
+     "raw": 0.383954217277116
+    },
+    {
+     "feature": "d_elo",
+     "label": "Elo rating (home minus away)",
+     "value": -0.033225712651939535,
+     "raw": -11.113069146656471
+    }
+   ],
+   "server_action": "NO_BET",
+   "server_side": null,
+   "server_stake": 0.0
+  },
+  {
+   "game_id": 2026020602,
+   "start_utc": "2026-12-27T00:00:00+00:00",
+   "home": "BOS",
+   "away": "NYI",
+   "home_goalie": "J. Swayman",
+   "away_goalie": "I. Sorokin",
+   "goalie_status": "probable",
+   "p_home": 0.5433067707379007,
+   "blocked": "model health check is ALERT (performance drift) - recommendations suspended",
+   "notes": [
+    "Goaltending edge to NYI (goals saved above expected)."
+   ],
+   "model_side": "home",
+   "odds_stale": false,
+   "odds_captured_at": "2026-12-26T13:01:50+00:00",
+   "sides": {
+    "home": {
+     "team": "BOS",
+     "p_model": 0.5433067707379007,
+     "p_market": 0.5464704798345845,
+     "p_adj": 0.5448930111116871,
+     "edge": -0.003163709096683842,
+     "ev": -0.019192579998963233,
+     "kelly_full": 0.0,
+     "best_book": null,
+     "best_decimal": 1.8,
+     "books": {},
+     "fails": [
+      "model health check is ALERT (performance drift) - recommendations suspended"
+     ],
+     "qualifies": false
+    },
+    "away": {
+     "team": "NYI",
+     "p_model": 0.4566932292620993,
+     "p_market": 0.4535295201654155,
+     "p_adj": 0.4551069888883129,
+     "edge": 0.003163709096683842,
+     "ev": -0.016968904001244067,
+     "kelly_full": 0.0,
+     "best_book": null,
+     "best_decimal": 2.16,
+     "books": {},
+     "fails": [
+      "model health check is ALERT (performance drift) - recommendations suspended"
+     ],
+     "qualifies": false
+    }
+   },
+   "alt": [],
+   "goals": {
+    "lam_home": 3.0855061469534566,
+    "lam_away": 3.052717577279804,
+    "exp_total": 6.251225353565561
+   },
+   "props": [],
+   "stats": [
+    {
+     "key": "elo",
+     "label": "Elo rating",
+     "group": "Strength",
+     "tip": "Overall team strength from results, goal margin and home ice.",
+     "home": 1498.4828298040402,
+     "away": 1487.3295079815503,
+     "home_s": "1498",
+     "away_s": "1487",
+     "better": "home"
+    },
+    {
+     "key": "gd_season_shrunk",
+     "label": "Goal differential per game (season)",
+     "group": "Strength",
+     "tip": "Goals for minus against, blended with last season early in the year.",
+     "home": 0.09986888111888081,
+     "away": 0.06285178236397693,
+     "home_s": "+0.10",
+     "away_s": "+0.06",
+     "better": "home"
+    },
+    {
+     "key": "gd_l10",
+     "label": "Goal differential, last 10 games",
+     "group": "Strength",
+     "tip": "Recent form.",
+     "home": -1.2,
+     "away": 0.1,
+     "home_s": "-1.20",
+     "away_s": "+0.10",
+     "better": "away"
+    },
+    {
+     "key": "win_pct_l10",
+     "label": "Win % last 10",
+     "group": "Strength",
+     "tip": "Recent results.",
+     "home": 0.3,
+     "away": 0.5,
+     "home_s": "30%",
+     "away_s": "50%",
+     "better": "away"
+    },
+    {
+     "key": "cf_pct",
+     "label": "Corsi % (shot attempts)",
+     "group": "Puck possession and chances",
+     "tip": "Share of all shot attempts, last 20 games. Above 50% means they control play.",
+     "home": 0.483942908117752,
+     "away": 0.5010697475395807,
+     "home_s": "48.4%",
+     "away_s": "50.1%",
+     "better": "away"
+    },
+    {
+     "key": "ev_cf_pct",
+     "label": "Corsi %, 5-on-5",
+     "group": "Puck possession and chances",
+     "tip": "Same, at even strength only.",
+     "home": 0.4976608187134503,
+     "away": 0.5093457943925234,
+     "home_s": "49.8%",
+     "away_s": "50.9%",
+     "better": "away"
+    },
+    {
+     "key": "xg_share",
+     "label": "Expected-goals share",
+     "group": "Puck possession and chances",
+     "tip": "Share of shot quality (distance, angle, type), last 20 games.",
+     "home": 0.4744200781395979,
+     "away": 0.45173593258214084,
+     "home_s": "47.4%",
+     "away_s": "45.2%",
+     "better": "home"
+    },
+    {
+     "key": "hd_share",
+     "label": "High-danger chances share",
+     "group": "Puck possession and chances",
+     "tip": "Share of the best scoring chances.",
+     "home": 0.474609375,
+     "away": 0.4397705544933078,
+     "home_s": "47.5%",
+     "away_s": "44.0%",
+     "better": "home"
+    },
+    {
+     "key": "xgf_pg",
+     "label": "Expected goals for per game",
+     "group": "Puck possession and chances",
+     "tip": "How much quality offence they create.",
+     "home": 2.3259717283348054,
+     "away": 2.2198442631952777,
+     "home_s": "2.33",
+     "away_s": "2.22",
+     "better": "home"
+    },
+    {
+     "key": "xga_pg",
+     "label": "Expected goals against per game",
+     "group": "Puck possession and chances",
+     "tip": "How much quality offence they allow.",
+     "home": 2.576796589262387,
+     "away": 2.694186485934104,
+     "home_s": "2.58",
+     "away_s": "2.69",
+     "better": "home"
+    },
+    {
+     "key": "sh_pct",
+     "label": "Shooting %",
+     "group": "Luck check",
+     "tip": "Very high or low values tend to move back toward the league average.",
+     "home": 0.10554699537750385,
+     "away": 0.10714285714285714,
+     "home_s": "10.6%",
+     "away_s": "10.7%",
+     "better": null
+    },
+    {
+     "key": "sv_pct_team",
+     "label": "Team save %",
+     "group": "Luck check",
+     "tip": "Same idea for goaltending results.",
+     "home": 0.87117903930131,
+     "away": 0.9070278184480234,
+     "home_s": "87.1%",
+     "away_s": "90.7%",
+     "better": null
+    },
+    {
+     "key": "pdo_dev",
+     "label": "PDO vs league (shooting % + save %)",
+     "group": "Luck check",
+     "tip": "Positive = running hot, which usually fades; negative = running cold.",
+     "home": -0.023273965321186085,
+     "away": 0.014170675590880588,
+     "home_s": "-0.023",
+     "away_s": "+0.014",
+     "better": null
+    },
+    {
+     "key": "g_sv_season",
+     "label": "Starting goalie save % (season)",
+     "group": "Goaltending",
+     "tip": "Shrunk toward the league average so small samples don't mislead.",
+     "home": 0.8980863474777435,
+     "away": 0.9082711655365009,
+     "home_s": "0.898",
+     "away_s": "0.908",
+     "better": "away"
+    },
+    {
+     "key": "g_sv_l5",
+     "label": "Starting goalie save %, last 5",
+     "group": "Goaltending",
+     "tip": "Recent form.",
+     "home": 0.8851944093098565,
+     "away": 0.9076648804027422,
+     "home_s": "0.885",
+     "away_s": "0.908",
+     "better": "away"
+    },
+    {
+     "key": "g_gsax100_season",
+     "label": "Goalie goals saved above expected / 100 shots",
+     "group": "Goaltending",
+     "tip": "Saves vs the quality of shots faced; positive is better than average.",
+     "home": -2.26608097767961,
+     "away": -1.3889512654446334,
+     "home_s": "-2.27",
+     "away_s": "-1.39",
+     "better": "away"
+    },
+    {
+     "key": "g_rest",
+     "label": "Goalie days of rest",
+     "group": "Goaltending",
+     "tip": "Backups usually start on the second night of a back-to-back.",
+     "home": 5.109107169473841,
+     "away": 5.260595220350773,
+     "home_s": "5",
+     "away_s": "5",
+     "better": null
+    },
+    {
+     "key": "pp_pct",
+     "label": "Power play %",
+     "group": "Special teams",
+     "tip": "Shrunk toward the league average.",
+     "home": 0.24545454545454545,
+     "away": 0.17708333333333334,
+     "home_s": "24.5%",
+     "away_s": "17.7%",
+     "better": "home"
+    },
+    {
+     "key": "pk_pct",
+     "label": "Penalty kill %",
+     "group": "Special teams",
+     "tip": "Shrunk toward the league average.",
+     "home": 0.7948717948717949,
+     "away": 0.782608695652174,
+     "home_s": "79.5%",
+     "away_s": "78.3%",
+     "better": "home"
+    },
+    {
+     "key": "pen_taken_pg",
+     "label": "Penalties taken per game",
+     "group": "Special teams",
+     "tip": "More penalties means more time shorthanded.",
+     "home": 4.533333333333333,
+     "away": 3.2333333333333334,
+     "home_s": "4.5",
+     "away_s": "3.2",
+     "better": "away"
+    },
+    {
+     "key": "pen_drawn_pg",
+     "label": "Penalties drawn per game",
+     "group": "Special teams",
+     "tip": "More penalties drawn means more power plays.",
+     "home": 4.233333333333333,
+     "away": 3.2,
+     "home_s": "4.2",
+     "away_s": "3.2",
+     "better": "home"
+    },
+    {
+     "key": "rest_days",
+     "label": "Days of rest",
+     "group": "Schedule and travel",
+     "tip": "Days since the last game.",
+     "home": 4.0,
+     "away": 4.0,
+     "home_s": "4",
+     "away_s": "4",
+     "better": null
+    },
+    {
+     "key": "b2b",
+     "label": "Second game in two nights",
+     "group": "Schedule and travel",
+     "tip": "Back-to-backs lower win chances a little.",
+     "home": 0.0,
+     "away": 0.0,
+     "home_s": "no",
+     "away_s": "no",
+     "better": null
+    },
+    {
+     "key": "games_last_7d",
+     "label": "Games in the last 7 days",
+     "group": "Schedule and travel",
+     "tip": "Schedule congestion.",
+     "home": 3.0,
+     "away": 2.0,
+     "home_s": "3",
+     "away_s": "2",
+     "better": "away"
+    },
+    {
+     "key": "travel_km",
+     "label": "Travel since last game (km)",
+     "group": "Schedule and travel",
+     "tip": "Distance from the previous game's arena.",
+     "home": 278.61498504068663,
+     "away": 278.61498504068663,
+     "home_s": "279",
+     "away_s": "279",
+     "better": null
+    },
+    {
+     "key": "tz_shift",
+     "label": "Time-zone change",
+     "group": "Schedule and travel",
+     "tip": "Hours of time-zone shift for the trip.",
+     "home": 0.0,
+     "away": 0.0,
+     "home_s": "+0 h",
+     "away_s": "+0 h",
+     "better": null
+    },
+    {
+     "key": "gp_season",
+     "label": "Games played this season",
+     "group": "Context",
+     "tip": "Early in the season the model leans on last year's ratings.",
+     "home": 37.0,
+     "away": 37.0,
+     "home_s": "37",
+     "away_s": "37",
+     "better": null
+    }
+   ],
+   "drivers": [
+    {
+     "feature": "d_g_sv_l5",
+     "label": "Starting goalie save %, last 5 (home minus away)",
+     "value": 0.071824265847824,
+     "raw": -0.02247047109288569
+    },
+    {
+     "feature": "a_b2b",
+     "label": "Second game in two nights (away team)",
+     "value": -0.05605086104247847,
+     "raw": 0.0
+    },
+    {
+     "feature": "d_xg_share",
+     "label": "Expected-goals share (home minus away)",
+     "value": 0.046517861800182414,
+     "raw": 0.02268414555745707
+    },
+    {
+     "feature": "d_pen_drawn_pg",
+     "label": "Penalties drawn per game (home minus away)",
+     "value": 0.04328999982683814,
+     "raw": 1.0333333333333332
+    },
+    {
+     "feature": "d_games_last_7d",
+     "label": "Games in the last 7 days (home minus away)",
+     "value": -0.03975328542816383,
+     "raw": 1.0
+    },
+    {
+     "feature": "d_elo",
+     "label": "Elo rating (home minus away)",
+     "value": 0.035197591213184484,
+     "raw": 11.153321822489943
+    }
+   ],
+   "server_action": "NO_BET",
+   "server_side": null,
+   "server_stake": 0.0
+  },
+  {
+   "game_id": 2026020603,
+   "start_utc": "2026-12-27T00:00:00+00:00",
+   "home": "BUF",
+   "away": "NJD",
+   "home_goalie": "U. Luukkonen",
+   "away_goalie": "C. Hellebuyck",
+   "goalie_status": "probable",
+   "p_home": 0.4943509883917492,
+   "blocked": "model health check is ALERT (performance drift) - recommendations suspended",
+   "notes": [
+    "NJD have the clearly better goal differential this season (gap 0.75 goals/game).",
+    "Goaltending edge to NJD (goals saved above expected)."
+   ],
+   "model_side": "away",
+   "odds_stale": false,
+   "odds_captured_at": "2026-12-26T13:01:50+00:00",
+   "sides": {
+    "home": {
+     "team": "BUF",
+     "p_model": 0.4943509883917492,
+     "p_market": 0.4347794842207157,
+     "p_adj": 0.44977909896109747,
+     "edge": 0.05957150417103346,
+     "ev": -0.001490400306363493,
+     "kelly_full": 0.0,
+     "best_book": null,
+     "best_decimal": 2.22,
+     "books": {},
+     "fails": [
+      "model health check is ALERT (performance drift) - recommendations suspended"
+     ],
+     "qualifies": false
+    },
+    "away": {
+     "team": "NJD",
+     "p_model": 0.5056490116082508,
+     "p_market": 0.5652205157792842,
+     "p_adj": 0.5502209010389024,
+     "edge": -0.05957150417103341,
+     "ev": -0.053620050213087855,
+     "kelly_full": 0.0,
+     "best_book": null,
+     "best_decimal": 1.72,
+     "books": {},
+     "fails": [
+      "model health check is ALERT (performance drift) - recommendations suspended"
+     ],
+     "qualifies": false
+    }
+   },
+   "alt": [],
+   "goals": {
+    "lam_home": 2.9076057594272067,
+    "lam_away": 3.2802412542541983,
+    "exp_total": 6.298682315983382
+   },
+   "props": [],
+   "stats": [
+    {
+     "key": "elo",
+     "label": "Elo rating",
+     "group": "Strength",
+     "tip": "Overall team strength from results, goal margin and home ice.",
+     "home": 1536.3017500479662,
+     "away": 1557.3106230624476,
+     "home_s": "1536",
+     "away_s": "1557",
+     "better": "away"
+    },
+    {
+     "key": "gd_season_shrunk",
+     "label": "Goal differential per game (season)",
+     "group": "Strength",
+     "tip": "Goals for minus against, blended with last season early in the year.",
+     "home": 0.0774291497975712,
+     "away": 0.8265071329958582,
+     "home_s": "+0.08",
+     "away_s": "+0.83",
+     "better": "away"
+    },
+    {
+     "key": "gd_l10",
+     "label": "Goal differential, last 10 games",
+     "group": "Strength",
+     "tip": "Recent form.",
+     "home": 1.0,
+     "away": 2.3,
+     "home_s": "+1.00",
+     "away_s": "+2.30",
+     "better": "away"
+    },
+    {
+     "key": "win_pct_l10",
+     "label": "Win % last 10",
+     "group": "Strength",
+     "tip": "Recent results.",
+     "home": 0.8,
+     "away": 0.7,
+     "home_s": "80%",
+     "away_s": "70%",
+     "better": "home"
+    },
+    {
+     "key": "cf_pct",
+     "label": "Corsi % (shot attempts)",
+     "group": "Puck possession and chances",
+     "tip": "Share of all shot attempts, last 20 games. Above 50% means they control play.",
+     "home": 0.48614958448753465,
+     "away": 0.5201238390092879,
+     "home_s": "48.6%",
+     "away_s": "52.0%",
+     "better": "away"
+    },
+    {
+     "key": "ev_cf_pct",
+     "label": "Corsi %, 5-on-5",
+     "group": "Puck possession and chances",
+     "tip": "Same, at even strength only.",
+     "home": 0.481786133960047,
+     "away": 0.5122646891043925,
+     "home_s": "48.2%",
+     "away_s": "51.2%",
+     "better": "away"
+    },
+    {
+     "key": "xg_share",
+     "label": "Expected-goals share",
+     "group": "Puck possession and chances",
+     "tip": "Share of shot quality (distance, angle, type), last 20 games.",
+     "home": 0.5058125235391023,
+     "away": 0.5112434427543766,
+     "home_s": "50.6%",
+     "away_s": "51.1%",
+     "better": "away"
+    },
+    {
+     "key": "hd_share",
+     "label": "High-danger chances share",
+     "group": "Puck possession and chances",
+     "tip": "Share of the best scoring chances.",
+     "home": 0.5039370078740157,
+     "away": 0.5009487666034156,
+     "home_s": "50.4%",
+     "away_s": "50.1%",
+     "better": "home"
+    },
+    {
+     "key": "xgf_pg",
+     "label": "Expected goals for per game",
+     "group": "Puck possession and chances",
+     "tip": "How much quality offence they create.",
+     "home": 2.4282367322498706,
+     "away": 2.4723264252677155,
+     "home_s": "2.43",
+     "away_s": "2.47",
+     "better": "away"
+    },
+    {
+     "key": "xga_pg",
+     "label": "Expected goals against per game",
+     "group": "Puck possession and chances",
+     "tip": "How much quality offence they allow.",
+     "home": 2.3724287697820365,
+     "away": 2.363581908241273,
+     "home_s": "2.37",
+     "away_s": "2.36",
+     "better": "away"
+    },
+    {
+     "key": "sh_pct",
+     "label": "Shooting %",
+     "group": "Luck check",
+     "tip": "Very high or low values tend to move back toward the league average.",
+     "home": 0.13047001620745544,
+     "away": 0.13941605839416057,
+     "home_s": "13.0%",
+     "away_s": "13.9%",
+     "better": null
+    },
+    {
+     "key": "sv_pct_team",
+     "label": "Team save %",
+     "group": "Luck check",
+     "tip": "Same idea for goaltending results.",
+     "home": 0.8888048411497731,
+     "away": 0.8984251968503937,
+     "home_s": "88.9%",
+     "away_s": "89.8%",
+     "better": null
+    },
+    {
+     "key": "pdo_dev",
+     "label": "PDO vs league (shooting % + save %)",
+     "group": "Luck check",
+     "tip": "Positive = running hot, which usually fades; negative = running cold.",
+     "home": 0.01927485735722856,
+     "away": 0.03784125524455417,
+     "home_s": "+0.019",
+     "away_s": "+0.038",
+     "better": null
+    },
+    {
+     "key": "g_sv_season",
+     "label": "Starting goalie save % (season)",
+     "group": "Goaltending",
+     "tip": "Shrunk toward the league average so small samples don't mislead.",
+     "home": 0.8943399360433285,
+     "away": 0.9019427345474154,
+     "home_s": "0.894",
+     "away_s": "0.902",
+     "better": "away"
+    },
+    {
+     "key": "g_sv_l5",
+     "label": "Starting goalie save %, last 5",
+     "group": "Goaltending",
+     "tip": "Recent form.",
+     "home": 0.9051684756658545,
+     "away": 0.8966803040086595,
+     "home_s": "0.905",
+     "away_s": "0.897",
+     "better": "home"
+    },
+    {
+     "key": "g_gsax100_season",
+     "label": "Goalie goals saved above expected / 100 shots",
+     "group": "Goaltending",
+     "tip": "Saves vs the quality of shots faced; positive is better than average.",
+     "home": -2.653931966675324,
+     "away": -2.001422022023389,
+     "home_s": "-2.65",
+     "away_s": "-2.00",
+     "better": "away"
+    },
+    {
+     "key": "g_rest",
+     "label": "Goalie days of rest",
+     "group": "Goaltending",
+     "tip": "Backups usually start on the second night of a back-to-back.",
+     "home": 5.260595220350773,
+     "away": 5.109107169473841,
+     "home_s": "5",
+     "away_s": "5",
+     "better": null
+    },
+    {
+     "key": "pp_pct",
+     "label": "Power play %",
+     "group": "Special teams",
+     "tip": "Shrunk toward the league average.",
+     "home": 0.1588785046728972,
+     "away": 0.21495327102803738,
+     "home_s": "15.9%",
+     "away_s": "21.5%",
+     "better": "away"
+    },
+    {
+     "key": "pk_pct",
+     "label": "Penalty kill %",
+     "group": "Special teams",
+     "tip": "Shrunk toward the league average.",
+     "home": 0.7889908256880733,
+     "away": 0.7752808988764045,
+     "home_s": "78.9%",
+     "away_s": "77.5%",
+     "better": "home"
+    },
+    {
+     "key": "pen_taken_pg",
+     "label": "Penalties taken per game",
+     "group": "Special teams",
+     "tip": "More penalties means more time shorthanded.",
+     "home": 3.6666666666666665,
+     "away": 2.7666666666666666,
+     "home_s": "3.7",
+     "away_s": "2.8",
+     "better": "away"
+    },
+    {
+     "key": "pen_drawn_pg",
+     "label": "Penalties drawn per game",
+     "group": "Special teams",
+     "tip": "More penalties drawn means more power plays.",
+     "home": 3.5,
+     "away": 3.3666666666666667,
+     "home_s": "3.5",
+     "away_s": "3.4",
+     "better": "home"
+    },
+    {
+     "key": "rest_days",
+     "label": "Days of rest",
+     "group": "Schedule and travel",
+     "tip": "Days since the last game.",
+     "home": 4.0,
+     "away": 4.0,
+     "home_s": "4",
+     "away_s": "4",
+     "better": null
+    },
+    {
+     "key": "b2b",
+     "label": "Second game in two nights",
+     "group": "Schedule and travel",
+     "tip": "Back-to-backs lower win chances a little.",
+     "home": 0.0,
+     "away": 0.0,
+     "home_s": "no",
+     "away_s": "no",
+     "better": null
+    },
+    {
+     "key": "games_last_7d",
+     "label": "Games in the last 7 days",
+     "group": "Schedule and travel",
+     "tip": "Schedule congestion.",
+     "home": 2.0,
+     "away": 3.0,
+     "home_s": "2",
+     "away_s": "3",
+     "better": "home"
+    },
+    {
+     "key": "travel_km",
+     "label": "Travel since last game (km)",
+     "group": "Schedule and travel",
+     "tip": "Distance from the previous game's arena.",
+     "home": 286.2104947241053,
+     "away": 468.3751127630243,
+     "home_s": "286",
+     "away_s": "468",
+     "better": "home"
+    },
+    {
+     "key": "tz_shift",
+     "label": "Time-zone change",
+     "group": "Schedule and travel",
+     "tip": "Hours of time-zone shift for the trip.",
+     "home": 0.0,
+     "away": 0.0,
+     "home_s": "+0 h",
+     "away_s": "+0 h",
+     "better": null
+    },
+    {
+     "key": "gp_season",
+     "label": "Games played this season",
+     "group": "Context",
+     "tip": "Early in the season the model leans on last year's ratings.",
+     "home": 37.0,
+     "away": 38.0,
+     "home_s": "37",
+     "away_s": "38",
+     "better": null
+    }
+   ],
+   "drivers": [
+    {
+     "feature": "d_elo",
+     "label": "Elo rating (home minus away)",
+     "value": -0.06363493325603697,
+     "raw": -21.008873014481424
+    },
+    {
+     "feature": "d_cf_pct",
+     "label": "Corsi % (shot attempts) (home minus away)",
+     "value": -0.060393153861937575,
+     "raw": -0.03397425452175329
+    },
+    {
+     "feature": "a_b2b",
+     "label": "Second game in two nights (away team)",
+     "value": -0.05605086104247847,
+     "raw": 0.0
+    },
+    {
+     "feature": "d_games_last_7d",
+     "label": "Games in the last 7 days (home minus away)",
+     "value": 0.03684603819685124,
+     "raw": -1.0
+    },
+    {
+     "feature": "d_ga_season_shrunk",
+     "label": "Goals against per game (season) (home minus away)",
+     "value": -0.031110579539553006,
+     "raw": 0.32217337798307755
+    },
+    {
+     "feature": "h_b2b",
+     "label": "Second game in two nights (home team)",
+     "value": 0.028917846819546816,
+     "raw": 0.0
+    }
+   ],
+   "server_action": "NO_BET",
+   "server_side": null,
+   "server_stake": 0.0
+  },
+  {
+   "game_id": 2026020604,
+   "start_utc": "2026-12-27T00:00:00+00:00",
+   "home": "MTL",
+   "away": "TOR",
+   "home_goalie": "J. Fowler",
+   "away_goalie": "A. Stolarz",
+   "goalie_status": "probable",
+   "p_home": 0.6157565989153,
+   "blocked": "model health check is ALERT (performance drift) - recommendations suspended",
+   "notes": [
+    "MTL have the clearly better goal differential this season (gap 0.50 goals/game).",
+    "Division/rival game."
+   ],
+   "model_side": "home",
+   "odds_stale": false,
+   "odds_captured_at": "2026-12-26T13:01:50+00:00",
+   "sides": {
+    "home": {
+     "team": "MTL",
+     "p_model": 0.6157565989153,
+     "p_market": 0.6249733047906717,
+     "p_adj": 0.6204711864231927,
+     "edge": -0.009216705875371711,
+     "ev": -0.001041389858659758,
+     "kelly_full": 0.0,
+     "best_book": null,
+     "best_decimal": 1.61,
+     "books": {},
+     "fails": [
+      "model health check is ALERT (performance drift) - recommendations suspended"
+     ],
+     "qualifies": false
+    },
+    "away": {
+     "team": "TOR",
+     "p_model": 0.3842434010847,
+     "p_market": 0.3750266952093283,
+     "p_adj": 0.37952881357680734,
+     "edge": 0.009216705875371711,
+     "ev": 0.005751355978539374,
+     "kelly_full": 0.003485670290023863,
+     "best_book": null,
+     "best_decimal": 2.65,
+     "books": {},
+     "fails": [
+      "model health check is ALERT (performance drift) - recommendations suspended"
+     ],
+     "qualifies": false
+    }
+   },
+   "alt": [],
+   "goals": {
+    "lam_home": 3.273600108787879,
+    "lam_away": 2.891129874196683,
+    "exp_total": 6.27564311337395
+   },
+   "props": [],
+   "stats": [
+    {
+     "key": "elo",
+     "label": "Elo rating",
+     "group": "Strength",
+     "tip": "Overall team strength from results, goal margin and home ice.",
+     "home": 1524.8904178797222,
+     "away": 1429.8016457033416,
+     "home_s": "1525",
+     "away_s": "1430",
+     "better": "home"
+    },
+    {
+     "key": "gd_season_shrunk",
+     "label": "Goal differential per game (season)",
+     "group": "Strength",
+     "tip": "Goals for minus against, blended with last season early in the year.",
+     "home": -0.04044461049878523,
+     "away": -0.540876242095754,
+     "home_s": "-0.04",
+     "away_s": "-0.54",
+     "better": "home"
+    },
+    {
+     "key": "gd_l10",
+     "label": "Goal differential, last 10 games",
+     "group": "Strength",
+     "tip": "Recent form.",
+     "home": 0.2,
+     "away": -1.7,
+     "home_s": "+0.20",
+     "away_s": "-1.70",
+     "better": "home"
+    },
+    {
+     "key": "win_pct_l10",
+     "label": "Win % last 10",
+     "group": "Strength",
+     "tip": "Recent results.",
+     "home": 0.4,
+     "away": 0.1,
+     "home_s": "40%",
+     "away_s": "10%",
+     "better": "home"
+    },
+    {
+     "key": "cf_pct",
+     "label": "Corsi % (shot attempts)",
+     "group": "Puck possession and chances",
+     "tip": "Share of all shot attempts, last 20 games. Above 50% means they control play.",
+     "home": 0.49364214350590374,
+     "away": 0.48134991119005327,
+     "home_s": "49.4%",
+     "away_s": "48.1%",
+     "better": "home"
+    },
+    {
+     "key": "ev_cf_pct",
+     "label": "Corsi %, 5-on-5",
+     "group": "Puck possession and chances",
+     "tip": "Same, at even strength only.",
+     "home": 0.5014526438117374,
+     "away": 0.4886677722498618,
+     "home_s": "50.1%",
+     "away_s": "48.9%",
+     "better": "home"
+    },
+    {
+     "key": "xg_share",
+     "label": "Expected-goals share",
+     "group": "Puck possession and chances",
+     "tip": "Share of shot quality (distance, angle, type), last 20 games.",
+     "home": 0.49688368918543235,
+     "away": 0.49381531986305316,
+     "home_s": "49.7%",
+     "away_s": "49.4%",
+     "better": "home"
+    },
+    {
+     "key": "hd_share",
+     "label": "High-danger chances share",
+     "group": "Puck possession and chances",
+     "tip": "Share of the best scoring chances.",
+     "home": 0.4876543209876543,
+     "away": 0.5040816326530613,
+     "home_s": "48.8%",
+     "away_s": "50.4%",
+     "better": "away"
+    },
+    {
+     "key": "xgf_pg",
+     "label": "Expected goals for per game",
+     "group": "Puck possession and chances",
+     "tip": "How much quality offence they create.",
+     "home": 2.2733926546375525,
+     "away": 2.339412166431028,
+     "home_s": "2.27",
+     "away_s": "2.34",
+     "better": "away"
+    },
+    {
+     "key": "xga_pg",
+     "label": "Expected goals against per game",
+     "group": "Puck possession and chances",
+     "tip": "How much quality offence they allow.",
+     "home": 2.3019087773020734,
+     "away": 2.3980110611023,
+     "home_s": "2.30",
+     "away_s": "2.40",
+     "better": "home"
+    },
+    {
+     "key": "sh_pct",
+     "label": "Shooting %",
+     "group": "Luck check",
+     "tip": "Very high or low values tend to move back toward the league average.",
+     "home": 0.09330143540669857,
+     "away": 0.08770491803278689,
+     "home_s": "9.3%",
+     "away_s": "8.8%",
+     "better": null
+    },
+    {
+     "key": "sv_pct_team",
+     "label": "Team save %",
+     "group": "Luck check",
+     "tip": "Same idea for goaltending results.",
+     "home": 0.8900316455696202,
+     "away": 0.8867243867243867,
+     "home_s": "89.0%",
+     "away_s": "88.7%",
+     "better": null
+    },
+    {
+     "key": "pdo_dev",
+     "label": "PDO vs league (shooting % + save %)",
+     "group": "Luck check",
+     "tip": "Positive = running hot, which usually fades; negative = running cold.",
+     "home": -0.016666919023681226,
+     "away": -0.025570695242826402,
+     "home_s": "-0.017",
+     "away_s": "-0.026",
+     "better": null
+    },
+    {
+     "key": "g_sv_season",
+     "label": "Starting goalie save % (season)",
+     "group": "Goaltending",
+     "tip": "Shrunk toward the league average so small samples don't mislead.",
+     "home": 0.8999341483573247,
+     "away": 0.9006045293008975,
+     "home_s": "0.900",
+     "away_s": "0.901",
+     "better": "away"
+    },
+    {
+     "key": "g_sv_l5",
+     "label": "Starting goalie save %, last 5",
+     "group": "Goaltending",
+     "tip": "Recent form.",
+     "home": 0.8952987909290212,
+     "away": 0.9033836348519095,
+     "home_s": "0.895",
+     "away_s": "0.903",
+     "better": "away"
+    },
+    {
+     "key": "g_gsax100_season",
+     "label": "Goalie goals saved above expected / 100 shots",
+     "group": "Goaltending",
+     "tip": "Saves vs the quality of shots faced; positive is better than average.",
+     "home": -2.255534370153499,
+     "away": -2.460856272862878,
+     "home_s": "-2.26",
+     "away_s": "-2.46",
+     "better": "home"
+    },
+    {
+     "key": "g_rest",
+     "label": "Goalie days of rest",
+     "group": "Goaltending",
+     "tip": "Backups usually start on the second night of a back-to-back.",
+     "home": 5.478809559298455,
+     "away": 5.890892830526159,
+     "home_s": "5",
+     "away_s": "6",
+     "better": null
+    },
+    {
+     "key": "pp_pct",
+     "label": "Power play %",
+     "group": "Special teams",
+     "tip": "Shrunk toward the league average.",
+     "home": 0.18,
+     "away": 0.2261904761904762,
+     "home_s": "18.0%",
+     "away_s": "22.6%",
+     "better": "away"
+    },
+    {
+     "key": "pk_pct",
+     "label": "Penalty kill %",
+     "group": "Special teams",
+     "tip": "Shrunk toward the league average.",
+     "home": 0.7699115044247787,
+     "away": 0.7547169811320755,
+     "home_s": "77.0%",
+     "away_s": "75.5%",
+     "better": "home"
+    },
+    {
+     "key": "pen_taken_pg",
+     "label": "Penalties taken per game",
+     "group": "Special teams",
+     "tip": "More penalties means more time shorthanded.",
+     "home": 4.166666666666667,
+     "away": 3.7,
+     "home_s": "4.2",
+     "away_s": "3.7",
+     "better": "away"
+    },
+    {
+     "key": "pen_drawn_pg",
+     "label": "Penalties drawn per game",
+     "group": "Special teams",
+     "tip": "More penalties drawn means more power plays.",
+     "home": 3.6,
+     "away": 2.9,
+     "home_s": "3.6",
+     "away_s": "2.9",
+     "better": "home"
+    },
+    {
+     "key": "rest_days",
+     "label": "Days of rest",
+     "group": "Schedule and travel",
+     "tip": "Days since the last game.",
+     "home": 4.0,
+     "away": 4.0,
+     "home_s": "4",
+     "away_s": "4",
+     "better": null
+    },
+    {
+     "key": "b2b",
+     "label": "Second game in two nights",
+     "group": "Schedule and travel",
+     "tip": "Back-to-backs lower win chances a little.",
+     "home": 0.0,
+     "away": 0.0,
+     "home_s": "no",
+     "away_s": "no",
+     "better": null
+    },
+    {
+     "key": "games_last_7d",
+     "label": "Games in the last 7 days",
+     "group": "Schedule and travel",
+     "tip": "Schedule congestion.",
+     "home": 2.0,
+     "away": 3.0,
+     "home_s": "2",
+     "away_s": "3",
+     "better": "home"
+    },
+    {
+     "key": "travel_km",
+     "label": "Travel since last game (km)",
+     "group": "Schedule and travel",
+     "tip": "Distance from the previous game's arena.",
+     "home": 984.6510091229264,
+     "away": 836.1699992359602,
+     "home_s": "985",
+     "away_s": "836",
+     "better": "away"
+    },
+    {
+     "key": "tz_shift",
+     "label": "Time-zone change",
+     "group": "Schedule and travel",
+     "tip": "Hours of time-zone shift for the trip.",
+     "home": 0.0,
+     "away": 0.0,
+     "home_s": "+0 h",
+     "away_s": "+0 h",
+     "better": null
+    },
+    {
+     "key": "gp_season",
+     "label": "Games played this season",
+     "group": "Context",
+     "tip": "Early in the season the model leans on last year's ratings.",
+     "home": 38.0,
+     "away": 39.0,
+     "home_s": "38",
+     "away_s": "39",
+     "better": null
+    }
+   ],
+   "drivers": [
+    {
+     "feature": "d_elo",
+     "label": "Elo rating (home minus away)",
+     "value": 0.293126270925057,
+     "raw": 95.08877217638064
+    },
+    {
+     "feature": "a_b2b",
+     "label": "Second game in two nights (away team)",
+     "value": -0.05605086104247847,
+     "raw": 0.0
+    },
+    {
+     "feature": "d_games_last_7d",
+     "label": "Games in the last 7 days (home minus away)",
+     "value": 0.03684603819685124,
+     "raw": -1.0
+    },
+    {
+     "feature": "d_ga_season_shrunk",
+     "label": "Goals against per game (season) (home minus away)",
+     "value": 0.034818180250262405,
+     "raw": -0.3542809084401397
+    },
+    {
+     "feature": "d_pen_drawn_pg",
+     "label": "Penalties drawn per game (home minus away)",
+     "value": 0.029484818416757354,
+     "raw": 0.7000000000000002
+    },
+    {
+     "feature": "h_b2b",
+     "label": "Second game in two nights (home team)",
+     "value": 0.028917846819546816,
+     "raw": 0.0
+    }
+   ],
+   "server_action": "NO_BET",
+   "server_side": null,
+   "server_stake": 0.0
+  },
+  {
+   "game_id": 2026020606,
+   "start_utc": "2026-12-27T00:00:00+00:00",
+   "home": "CAR",
+   "away": "PIT",
+   "home_goalie": "P. Kochetkov",
+   "away_goalie": "S. Murashov",
+   "goalie_status": "probable",
+   "p_home": 0.6970338193726043,
+   "blocked": "model health check is ALERT (performance drift) - recommendations suspended",
+   "notes": [
+    "CAR have the clearly better goal differential this season (gap 1.61 goals/game).",
+    "CAR are creating the better share of expected goals recently.",
+    "Goaltending edge to CAR (goals saved above expected).",
+    "Division/rival game."
+   ],
+   "model_side": "home",
+   "odds_stale": false,
+   "odds_captured_at": "2026-12-26T13:01:50+00:00",
+   "sides": {
+    "home": {
+     "team": "CAR",
+     "p_model": 0.6970338193726043,
+     "p_market": 0.756029102289423,
+     "p_adj": 0.7410312408343402,
+     "edge": -0.05899528291681866,
+     "ev": -0.044069699323701056,
+     "kelly_full": 0.0,
+     "best_book": null,
+     "best_decimal": 1.29,
+     "books": {},
+     "fails": [
+      "model health check is ALERT (performance drift) - recommendations suspended"
+     ],
+     "qualifies": false
+    },
+    "away": {
+     "team": "PIT",
+     "p_model": 0.30296618062739566,
+     "p_market": 0.243970897710577,
+     "p_adj": 0.25896875916565976,
+     "edge": 0.05899528291681866,
+     "ev": 0.0022090979711032466,
+     "kelly_full": 0.000769720547422734,
+     "best_book": null,
+     "best_decimal": 3.87,
+     "books": {},
+     "fails": [
+      "model health check is ALERT (performance drift) - recommendations suspended"
+     ],
+     "qualifies": false
+    }
+   },
+   "alt": [],
+   "goals": {
+    "lam_home": 3.749778952090819,
+    "lam_away": 2.54107209308613,
+    "exp_total": 6.382662079872672
+   },
+   "props": [],
+   "stats": [
+    {
+     "key": "elo",
+     "label": "Elo rating",
+     "group": "Strength",
+     "tip": "Overall team strength from results, goal margin and home ice.",
+     "home": 1636.3708329054853,
+     "away": 1480.7397877128778,
+     "home_s": "1636",
+     "away_s": "1481",
+     "better": "home"
+    },
+    {
+     "key": "gd_season_shrunk",
+     "label": "Goal differential per game (season)",
+     "group": "Strength",
+     "tip": "Goals for minus against, blended with last season early in the year.",
+     "home": 1.4149679673849738,
+     "away": -0.1979895104895104,
+     "home_s": "+1.41",
+     "away_s": "-0.20",
+     "better": "home"
+    },
+    {
+     "key": "gd_l10",
+     "label": "Goal differential, last 10 games",
+     "group": "Strength",
+     "tip": "Recent form.",
+     "home": 1.8,
+     "away": 0.3,
+     "home_s": "+1.80",
+     "away_s": "+0.30",
+     "better": "home"
+    },
+    {
+     "key": "win_pct_l10",
+     "label": "Win % last 10",
+     "group": "Strength",
+     "tip": "Recent results.",
+     "home": 0.7,
+     "away": 0.6,
+     "home_s": "70%",
+     "away_s": "60%",
+     "better": "home"
+    },
+    {
+     "key": "cf_pct",
+     "label": "Corsi % (shot attempts)",
+     "group": "Puck possession and chances",
+     "tip": "Share of all shot attempts, last 20 games. Above 50% means they control play.",
+     "home": 0.587620242576328,
+     "away": 0.49935205183585313,
+     "home_s": "58.8%",
+     "away_s": "49.9%",
+     "better": "home"
+    },
+    {
+     "key": "ev_cf_pct",
+     "label": "Corsi %, 5-on-5",
+     "group": "Puck possession and chances",
+     "tip": "Same, at even strength only.",
+     "home": 0.5890625,
+     "away": 0.496199782844734,
+     "home_s": "58.9%",
+     "away_s": "49.6%",
+     "better": "home"
+    },
+    {
+     "key": "xg_share",
+     "label": "Expected-goals share",
+     "group": "Puck possession and chances",
+     "tip": "Share of shot quality (distance, angle, type), last 20 games.",
+     "home": 0.5763984404120112,
+     "away": 0.5119970298531771,
+     "home_s": "57.6%",
+     "away_s": "51.2%",
+     "better": "home"
+    },
+    {
+     "key": "hd_share",
+     "label": "High-danger chances share",
+     "group": "Puck possession and chances",
+     "tip": "Share of the best scoring chances.",
+     "home": 0.5684210526315789,
+     "away": 0.5216572504708098,
+     "home_s": "56.8%",
+     "away_s": "52.2%",
+     "better": "home"
+    },
+    {
+     "key": "xgf_pg",
+     "label": "Expected goals for per game",
+     "group": "Puck possession and chances",
+     "tip": "How much quality offence they create.",
+     "home": 2.9673613400426353,
+     "away": 2.5487676748505814,
+     "home_s": "2.97",
+     "away_s": "2.55",
+     "better": "home"
+    },
+    {
+     "key": "xga_pg",
+     "label": "Expected goals against per game",
+     "group": "Puck possession and chances",
+     "tip": "How much quality offence they allow.",
+     "home": 2.1807465172956975,
+     "away": 2.4293230683349387,
+     "home_s": "2.18",
+     "away_s": "2.43",
+     "better": "home"
+    },
+    {
+     "key": "sh_pct",
+     "label": "Shooting %",
+     "group": "Luck check",
+     "tip": "Very high or low values tend to move back toward the league average.",
+     "home": 0.11300505050505051,
+     "away": 0.10239162929745889,
+     "home_s": "11.3%",
+     "away_s": "10.2%",
+     "better": null
+    },
+    {
+     "key": "sv_pct_team",
+     "label": "Team save %",
+     "group": "Luck check",
+     "tip": "Same idea for goaltending results.",
+     "home": 0.9112478031634447,
+     "away": 0.8842662632375189,
+     "home_s": "91.1%",
+     "away_s": "88.4%",
+     "better": null
+    },
+    {
+     "key": "pdo_dev",
+     "label": "PDO vs league (shooting % + save %)",
+     "group": "Luck check",
+     "tip": "Positive = running hot, which usually fades; negative = running cold.",
+     "home": 0.024252853668495167,
+     "away": -0.01334210746502218,
+     "home_s": "+0.024",
+     "away_s": "-0.013",
+     "better": null
+    },
+    {
+     "key": "g_sv_season",
+     "label": "Starting goalie save % (season)",
+     "group": "Goaltending",
+     "tip": "Shrunk toward the league average so small samples don't mislead.",
+     "home": 0.9080259753720917,
+     "away": 0.8953728965362505,
+     "home_s": "0.908",
+     "away_s": "0.895",
+     "better": "home"
+    },
+    {
+     "key": "g_sv_l5",
+     "label": "Starting goalie save %, last 5",
+     "group": "Goaltending",
+     "tip": "Recent form.",
+     "home": 0.9140987707833212,
+     "away": 0.9050406898113836,
+     "home_s": "0.914",
+     "away_s": "0.905",
+     "better": "home"
+    },
+    {
+     "key": "g_gsax100_season",
+     "label": "Goalie goals saved above expected / 100 shots",
+     "group": "Goaltending",
+     "tip": "Saves vs the quality of shots faced; positive is better than average.",
+     "home": -1.0923359908884709,
+     "away": -2.4775504599581106,
+     "home_s": "-1.09",
+     "away_s": "-2.48",
+     "better": "home"
+    },
+    {
+     "key": "g_rest",
+     "label": "Goalie days of rest",
+     "group": "Goaltending",
+     "tip": "Backups usually start on the second night of a back-to-back.",
+     "home": 6.890892830526159,
+     "away": 5.478809559298455,
+     "home_s": "7",
+     "away_s": "5",
+     "better": null
+    },
+    {
+     "key": "pp_pct",
+     "label": "Power play %",
+     "group": "Special teams",
+     "tip": "Shrunk toward the league average.",
+     "home": 0.23893805309734514,
+     "away": 0.1595744680851064,
+     "home_s": "23.9%",
+     "away_s": "16.0%",
+     "better": "home"
+    },
+    {
+     "key": "pk_pct",
+     "label": "Penalty kill %",
+     "group": "Special teams",
+     "tip": "Shrunk toward the league average.",
+     "home": 0.8349514563106796,
+     "away": 0.7666666666666666,
+     "home_s": "83.5%",
+     "away_s": "76.7%",
+     "better": "home"
+    },
+    {
+     "key": "pen_taken_pg",
+     "label": "Penalties taken per game",
+     "group": "Special teams",
+     "tip": "More penalties means more time shorthanded.",
+     "home": 3.2333333333333334,
+     "away": 3.066666666666667,
+     "home_s": "3.2",
+     "away_s": "3.1",
+     "better": "away"
+    },
+    {
+     "key": "pen_drawn_pg",
+     "label": "Penalties drawn per game",
+     "group": "Special teams",
+     "tip": "More penalties drawn means more power plays.",
+     "home": 3.566666666666667,
+     "away": 3.2333333333333334,
+     "home_s": "3.6",
+     "away_s": "3.2",
+     "better": "home"
+    },
+    {
+     "key": "rest_days",
+     "label": "Days of rest",
+     "group": "Schedule and travel",
+     "tip": "Days since the last game.",
+     "home": 5.0,
+     "away": 4.0,
+     "home_s": "5",
+     "away_s": "4",
+     "better": "home"
+    },
+    {
+     "key": "b2b",
+     "label": "Second game in two nights",
+     "group": "Schedule and travel",
+     "tip": "Back-to-backs lower win chances a little.",
+     "home": 0.0,
+     "away": 0.0,
+     "home_s": "no",
+     "away_s": "no",
+     "better": null
+    },
+    {
+     "key": "games_last_7d",
+     "label": "Games in the last 7 days",
+     "group": "Schedule and travel",
+     "tip": "Schedule congestion.",
+     "home": 1.0,
+     "away": 1.0,
+     "home_s": "1",
+     "away_s": "1",
+     "better": null
+    },
+    {
+     "key": "travel_km",
+     "label": "Travel since last game (km)",
+     "group": "Schedule and travel",
+     "tip": "Distance from the previous game's arena.",
+     "home": 3262.081168780595,
+     "away": 527.2617582261244,
+     "home_s": "3,262",
+     "away_s": "527",
+     "better": "away"
+    },
+    {
+     "key": "tz_shift",
+     "label": "Time-zone change",
+     "group": "Schedule and travel",
+     "tip": "Hours of time-zone shift for the trip.",
+     "home": 3.0,
+     "away": 0.0,
+     "home_s": "+3 h",
+     "away_s": "+0 h",
+     "better": null
+    },
+    {
+     "key": "gp_season",
+     "label": "Games played this season",
+     "group": "Context",
+     "tip": "Early in the season the model leans on last year's ratings.",
+     "home": 36.0,
+     "away": 37.0,
+     "home_s": "36",
+     "away_s": "37",
+     "better": null
+    }
+   ],
+   "drivers": [
+    {
+     "feature": "d_elo",
+     "label": "Elo rating (home minus away)",
+     "value": 0.47916909883617514,
+     "raw": 155.63104519260742
+    },
+    {
+     "feature": "d_cf_pct",
+     "label": "Corsi % (shot attempts) (home minus away)",
+     "value": 0.15990787739303866,
+     "raw": 0.08826819074047482
+    },
+    {
+     "feature": "d_xg_share",
+     "label": "Expected-goals share (home minus away)",
+     "value": 0.12829594667708533,
+     "raw": 0.06440141055883408
+    },
+    {
+     "feature": "d_ga_season_shrunk",
+     "label": "Goals against per game (season) (home minus away)",
+     "value": 0.09608755652479306,
+     "raw": -0.9829281382608612
+    },
+    {
+     "feature": "a_b2b",
+     "label": "Second game in two nights (away team)",
+     "value": -0.05605086104247847,
+     "raw": 0.0
+    },
+    {
+     "feature": "d_g_sv_season",
+     "label": "Starting goalie save % (season) (home minus away)",
+     "value": 0.036147966797065986,
+     "raw": 0.012653078835841214
+    }
+   ],
+   "server_action": "NO_BET",
+   "server_side": null,
+   "server_stake": 0.0
+  },
+  {
+   "game_id": 2026020607,
+   "start_utc": "2026-12-27T00:00:00+00:00",
+   "home": "NSH",
+   "away": "DET",
+   "home_goalie": "J. Saros",
+   "away_goalie": "D. Tarasov",
+   "goalie_status": "probable",
+   "p_home": 0.5233763866065012,
+   "blocked": "model health check is ALERT (performance drift) - recommendations suspended",
+   "notes": [
+    "NSH have the clearly better goal differential this season (gap 0.43 goals/game).",
+    "Goaltending edge to NSH (goals saved above expected)."
+   ],
+   "model_side": "home",
+   "odds_stale": false,
+   "odds_captured_at": "2026-12-26T13:01:50+00:00",
+   "sides": {
+    "home": {
+     "team": "NSH",
+     "p_model": 0.5233763866065012,
+     "p_market": 0.5644103191540817,
+     "p_adj": 0.5504314956644891,
+     "edge": -0.041033932547580476,
+     "ev": -0.04224919754378892,
+     "kelly_full": 0.0,
+     "best_book": null,
+     "best_decimal": 1.74,
+     "books": {},
+     "fails": [
+      "model health check is ALERT (performance drift) - recommendations suspended"
+     ],
+     "qualifies": false
+    },
+    "away": {
+     "team": "DET",
+     "p_model": 0.4766236133934988,
+     "p_market": 0.4355896808459183,
+     "p_adj": 0.4495685043355108,
+     "edge": 0.041033932547580476,
+     "ev": 0.02501618988496468,
+     "kelly_full": 0.01954389834762866,
+     "best_book": null,
+     "best_decimal": 2.28,
+     "books": {},
+     "fails": [
+      "model health check is ALERT (performance drift) - recommendations suspended"
+     ],
+     "qualifies": false
+    }
+   },
+   "alt": [],
+   "goals": {
+    "lam_home": 3.1533686654571342,
+    "lam_away": 3.0196114463361017,
+    "exp_total": 6.2854934907293565
+   },
+   "props": [],
+   "stats": [
+    {
+     "key": "elo",
+     "label": "Elo rating",
+     "group": "Strength",
+     "tip": "Overall team strength from results, goal margin and home ice.",
+     "home": 1500.5271760559467,
+     "away": 1468.1488813565159,
+     "home_s": "1501",
+     "away_s": "1468",
+     "better": "home"
+    },
+    {
+     "key": "gd_season_shrunk",
+     "label": "Goal differential per game (season)",
+     "group": "Strength",
+     "tip": "Goals for minus against, blended with last season early in the year.",
+     "home": 0.13438086303939922,
+     "away": -0.299132270168855,
+     "home_s": "+0.13",
+     "away_s": "-0.30",
+     "better": "home"
+    },
+    {
+     "key": "gd_l10",
+     "label": "Goal differential, last 10 games",
+     "group": "Strength",
+     "tip": "Recent form.",
+     "home": 0.6,
+     "away": -0.6,
+     "home_s": "+0.60",
+     "away_s": "-0.60",
+     "better": "home"
+    },
+    {
+     "key": "win_pct_l10",
+     "label": "Win % last 10",
+     "group": "Strength",
+     "tip": "Recent results.",
+     "home": 0.5,
+     "away": 0.4,
+     "home_s": "50%",
+     "away_s": "40%",
+     "better": "home"
+    },
+    {
+     "key": "cf_pct",
+     "label": "Corsi % (shot attempts)",
+     "group": "Puck possession and chances",
+     "tip": "Share of all shot attempts, last 20 games. Above 50% means they control play.",
+     "home": 0.5080539834566826,
+     "away": 0.5065344749887337,
+     "home_s": "50.8%",
+     "away_s": "50.7%",
+     "better": "home"
+    },
+    {
+     "key": "ev_cf_pct",
+     "label": "Corsi %, 5-on-5",
+     "group": "Puck possession and chances",
+     "tip": "Same, at even strength only.",
+     "home": 0.49287598944591027,
+     "away": 0.5098143236074271,
+     "home_s": "49.3%",
+     "away_s": "51.0%",
+     "better": "away"
+    },
+    {
+     "key": "xg_share",
+     "label": "Expected-goals share",
+     "group": "Puck possession and chances",
+     "tip": "Share of shot quality (distance, angle, type), last 20 games.",
+     "home": 0.5123625628729603,
+     "away": 0.5225854711395334,
+     "home_s": "51.2%",
+     "away_s": "52.3%",
+     "better": "away"
+    },
+    {
+     "key": "hd_share",
+     "label": "High-danger chances share",
+     "group": "Puck possession and chances",
+     "tip": "Share of the best scoring chances.",
+     "home": 0.5091240875912408,
+     "away": 0.4904862579281184,
+     "home_s": "50.9%",
+     "away_s": "49.0%",
+     "better": "home"
+    },
+    {
+     "key": "xgf_pg",
+     "label": "Expected goals for per game",
+     "group": "Puck possession and chances",
+     "tip": "How much quality offence they create.",
+     "home": 2.535582083736033,
+     "away": 2.332188967603064,
+     "home_s": "2.54",
+     "away_s": "2.33",
+     "better": "home"
+    },
+    {
+     "key": "xga_pg",
+     "label": "Expected goals against per game",
+     "group": "Puck possession and chances",
+     "tip": "How much quality offence they allow.",
+     "home": 2.413222273706311,
+     "away": 2.1306005594719357,
+     "home_s": "2.41",
+     "away_s": "2.13",
+     "better": "away"
+    },
+    {
+     "key": "sh_pct",
+     "label": "Shooting %",
+     "group": "Luck check",
+     "tip": "Very high or low values tend to move back toward the league average.",
+     "home": 0.11584454409566518,
+     "away": 0.09304084720121028,
+     "home_s": "11.6%",
+     "away_s": "9.3%",
+     "better": null
+    },
+    {
+     "key": "sv_pct_team",
+     "label": "Team save %",
+     "group": "Luck check",
+     "tip": "Same idea for goaltending results.",
+     "home": 0.8962686567164179,
+     "away": 0.8775337837837838,
+     "home_s": "89.6%",
+     "away_s": "87.8%",
+     "better": null
+    },
+    {
+     "key": "pdo_dev",
+     "label": "PDO vs league (shooting % + save %)",
+     "group": "Luck check",
+     "tip": "Positive = running hot, which usually fades; negative = running cold.",
+     "home": 0.012113200812083003,
+     "away": -0.02942536901500592,
+     "home_s": "+0.012",
+     "away_s": "-0.029",
+     "better": null
+    },
+    {
+     "key": "g_sv_season",
+     "label": "Starting goalie save % (season)",
+     "group": "Goaltending",
+     "tip": "Shrunk toward the league average so small samples don't mislead.",
+     "home": 0.9020924974588415,
+     "away": 0.8923959801464025,
+     "home_s": "0.902",
+     "away_s": "0.892",
+     "better": "home"
+    },
+    {
+     "key": "g_sv_l5",
+     "label": "Starting goalie save %, last 5",
+     "group": "Goaltending",
+     "tip": "Recent form.",
+     "home": 0.9030571797982063,
+     "away": 0.8666553294849253,
+     "home_s": "0.903",
+     "away_s": "0.867",
+     "better": "home"
+    },
+    {
+     "key": "g_gsax100_season",
+     "label": "Goalie goals saved above expected / 100 shots",
+     "group": "Goaltending",
+     "tip": "Saves vs the quality of shots faced; positive is better than average.",
+     "home": -2.160735218366202,
+     "away": -2.869142148726257,
+     "home_s": "-2.16",
+     "away_s": "-2.87",
+     "better": "home"
+    },
+    {
+     "key": "g_rest",
+     "label": "Goalie days of rest",
+     "group": "Goaltending",
+     "tip": "Backups usually start on the second night of a back-to-back.",
+     "home": 4.739404779649227,
+     "away": 11.781785661052318,
+     "home_s": "5",
+     "away_s": "12",
+     "better": null
+    },
+    {
+     "key": "pp_pct",
+     "label": "Power play %",
+     "group": "Special teams",
+     "tip": "Shrunk toward the league average.",
+     "home": 0.2169811320754717,
+     "away": 0.24096385542168675,
+     "home_s": "21.7%",
+     "away_s": "24.1%",
+     "better": "away"
+    },
+    {
+     "key": "pk_pct",
+     "label": "Penalty kill %",
+     "group": "Special teams",
+     "tip": "Shrunk toward the league average.",
+     "home": 0.8777777777777778,
+     "away": 0.7640449438202247,
+     "home_s": "87.8%",
+     "away_s": "76.4%",
+     "better": "home"
+    },
+    {
+     "key": "pen_taken_pg",
+     "label": "Penalties taken per game",
+     "group": "Special teams",
+     "tip": "More penalties means more time shorthanded.",
+     "home": 2.7333333333333334,
+     "away": 3.0,
+     "home_s": "2.7",
+     "away_s": "3.0",
+     "better": "home"
+    },
+    {
+     "key": "pen_drawn_pg",
+     "label": "Penalties drawn per game",
+     "group": "Special teams",
+     "tip": "More penalties drawn means more power plays.",
+     "home": 3.2666666666666666,
+     "away": 2.933333333333333,
+     "home_s": "3.3",
+     "away_s": "2.9",
+     "better": "home"
+    },
+    {
+     "key": "rest_days",
+     "label": "Days of rest",
+     "group": "Schedule and travel",
+     "tip": "Days since the last game.",
+     "home": 4.0,
+     "away": 4.0,
+     "home_s": "4",
+     "away_s": "4",
+     "better": null
+    },
+    {
+     "key": "b2b",
+     "label": "Second game in two nights",
+     "group": "Schedule and travel",
+     "tip": "Back-to-backs lower win chances a little.",
+     "home": 0.0,
+     "away": 0.0,
+     "home_s": "no",
+     "away_s": "no",
+     "better": null
+    },
+    {
+     "key": "games_last_7d",
+     "label": "Games in the last 7 days",
+     "group": "Schedule and travel",
+     "tip": "Schedule congestion.",
+     "home": 2.0,
+     "away": 2.0,
+     "home_s": "2",
+     "away_s": "2",
+     "better": null
+    },
+    {
+     "key": "travel_km",
+     "label": "Travel since last game (km)",
+     "group": "Schedule and travel",
+     "tip": "Distance from the previous game's arena.",
+     "home": 0.0,
+     "away": 758.3154150796039,
+     "home_s": "0",
+     "away_s": "758",
+     "better": "home"
+    },
+    {
+     "key": "tz_shift",
+     "label": "Time-zone change",
+     "group": "Schedule and travel",
+     "tip": "Hours of time-zone shift for the trip.",
+     "home": 0.0,
+     "away": -1.0,
+     "home_s": "+0 h",
+     "away_s": "-1 h",
+     "better": null
+    },
+    {
+     "key": "gp_season",
+     "label": "Games played this season",
+     "group": "Context",
+     "tip": "Early in the season the model leans on last year's ratings.",
+     "home": 37.0,
+     "away": 37.0,
+     "home_s": "37",
+     "away_s": "37",
+     "better": null
+    }
+   ],
+   "drivers": [
+    {
+     "feature": "d_g_sv_l5",
+     "label": "Starting goalie save %, last 5 (home minus away)",
+     "value": -0.11534453379640677,
+     "raw": 0.036401850313281026
+    },
+    {
+     "feature": "d_elo",
+     "label": "Elo rating (home minus away)",
+     "value": 0.10042067881190266,
+     "raw": 32.37829469943085
+    },
+    {
+     "feature": "a_b2b",
+     "label": "Second game in two nights (away team)",
+     "value": -0.05605086104247847,
+     "raw": 0.0
+    },
+    {
+     "feature": "h_b2b",
+     "label": "Second game in two nights (home team)",
+     "value": 0.028917846819546816,
+     "raw": 0.0
+    },
+    {
+     "feature": "d_g_sv_season",
+     "label": "Starting goalie save % (season) (home minus away)",
+     "value": 0.02763343980632811,
+     "raw": 0.009696517312438924
+    },
+    {
+     "feature": "d_xga_pg",
+     "label": "Expected goals against per game (home minus away)",
+     "value": -0.025177213989951264,
+     "raw": 0.28262171423437543
+    }
+   ],
+   "server_action": "NO_BET",
+   "server_side": null,
+   "server_stake": 0.0
+  },
+  {
+   "game_id": 2026020608,
+   "start_utc": "2026-12-27T00:00:00+00:00",
+   "home": "MIN",
+   "away": "WPG",
+   "home_goalie": "J. Wallstedt",
+   "away_goalie": "S. Skinner",
+   "goalie_status": "probable",
+   "p_home": 0.6693287182897057,
+   "blocked": "model health check is ALERT (performance drift) - recommendations suspended",
+   "notes": [
+    "MIN have the clearly better goal differential this season (gap 0.66 goals/game).",
+    "MIN are creating the better share of expected goals recently.",
+    "Division/rival game."
+   ],
+   "model_side": "home",
+   "odds_stale": false,
+   "odds_captured_at": "2026-12-26T13:01:50+00:00",
+   "sides": {
+    "home": {
+     "team": "MIN",
+     "p_model": 0.6693287182897057,
+     "p_market": 0.6540660198739678,
+     "p_adj": 0.6612335689977579,
+     "edge": 0.015262698415737908,
+     "ev": -0.008149646503363195,
+     "kelly_full": 0.0,
+     "best_book": null,
+     "best_decimal": 1.5,
+     "books": {},
+     "fails": [
+      "model health check is ALERT (performance drift) - recommendations suspended"
+     ],
+     "qualifies": false
+    },
+    "away": {
+     "team": "WPG",
+     "p_model": 0.33067128171029425,
+     "p_market": 0.34593398012603216,
+     "p_adj": 0.33876643100224213,
+     "edge": -0.015262698415737908,
+     "ev": -0.051453993193722125,
+     "kelly_full": 0.0,
+     "best_book": null,
+     "best_decimal": 2.8,
+     "books": {},
+     "fails": [
+      "model health check is ALERT (performance drift) - recommendations suspended"
+     ],
+     "qualifies": false
+    }
+   },
+   "alt": [],
+   "goals": {
+    "lam_home": 3.442055140762623,
+    "lam_away": 2.7340432332104716,
+    "exp_total": 6.282193542492456
+   },
+   "props": [],
+   "stats": [
+    {
+     "key": "elo",
+     "label": "Elo rating",
+     "group": "Strength",
+     "tip": "Overall team strength from results, goal margin and home ice.",
+     "home": 1553.9897619596425,
+     "away": 1496.6530559549676,
+     "home_s": "1554",
+     "away_s": "1497",
+     "better": "home"
+    },
+    {
+     "key": "gd_season_shrunk",
+     "label": "Goal differential per game (season)",
+     "group": "Strength",
+     "tip": "Goals for minus against, blended with last season early in the year.",
+     "home": 0.5692951015531662,
+     "away": -0.08615627822944916,
+     "home_s": "+0.57",
+     "away_s": "-0.09",
+     "better": "home"
+    },
+    {
+     "key": "gd_l10",
+     "label": "Goal differential, last 10 games",
+     "group": "Strength",
+     "tip": "Recent form.",
+     "home": -0.6,
+     "away": 0.1,
+     "home_s": "-0.60",
+     "away_s": "+0.10",
+     "better": "away"
+    },
+    {
+     "key": "win_pct_l10",
+     "label": "Win % last 10",
+     "group": "Strength",
+     "tip": "Recent results.",
+     "home": 0.6,
+     "away": 0.5,
+     "home_s": "60%",
+     "away_s": "50%",
+     "better": "home"
+    },
+    {
+     "key": "cf_pct",
+     "label": "Corsi % (shot attempts)",
+     "group": "Puck possession and chances",
+     "tip": "Share of all shot attempts, last 20 games. Above 50% means they control play.",
+     "home": 0.529567519858782,
+     "away": 0.45398502862175255,
+     "home_s": "53.0%",
+     "away_s": "45.4%",
+     "better": "home"
+    },
+    {
+     "key": "ev_cf_pct",
+     "label": "Corsi %, 5-on-5",
+     "group": "Puck possession and chances",
+     "tip": "Same, at even strength only.",
+     "home": 0.5281995661605207,
+     "away": 0.44915715062533984,
+     "home_s": "52.8%",
+     "away_s": "44.9%",
+     "better": "home"
+    },
+    {
+     "key": "xg_share",
+     "label": "Expected-goals share",
+     "group": "Puck possession and chances",
+     "tip": "Share of shot quality (distance, angle, type), last 20 games.",
+     "home": 0.5704131131740146,
+     "away": 0.45837885601152456,
+     "home_s": "57.0%",
+     "away_s": "45.8%",
+     "better": "home"
+    },
+    {
+     "key": "hd_share",
+     "label": "High-danger chances share",
+     "group": "Puck possession and chances",
+     "tip": "Share of the best scoring chances.",
+     "home": 0.5767716535433071,
+     "away": 0.4826989619377163,
+     "home_s": "57.7%",
+     "away_s": "48.3%",
+     "better": "home"
+    },
+    {
+     "key": "xgf_pg",
+     "label": "Expected goals for per game",
+     "group": "Puck possession and chances",
+     "tip": "How much quality offence they create.",
+     "home": 2.608490768576894,
+     "away": 2.3379712841487987,
+     "home_s": "2.61",
+     "away_s": "2.34",
+     "better": "home"
+    },
+    {
+     "key": "xga_pg",
+     "label": "Expected goals against per game",
+     "group": "Puck possession and chances",
+     "tip": "How much quality offence they allow.",
+     "home": 1.9644945088164896,
+     "away": 2.7625503771077957,
+     "home_s": "1.96",
+     "away_s": "2.76",
+     "better": "home"
+    },
+    {
+     "key": "sh_pct",
+     "label": "Shooting %",
+     "group": "Luck check",
+     "tip": "Very high or low values tend to move back toward the league average.",
+     "home": 0.12074074074074075,
+     "away": 0.1222397476340694,
+     "home_s": "12.1%",
+     "away_s": "12.2%",
+     "better": null
+    },
+    {
+     "key": "sv_pct_team",
+     "label": "Team save %",
+     "group": "Luck check",
+     "tip": "Same idea for goaltending results.",
+     "home": 0.8737113402061856,
+     "away": 0.9049295774647887,
+     "home_s": "87.4%",
+     "away_s": "90.5%",
+     "better": null
+    },
+    {
+     "key": "pdo_dev",
+     "label": "PDO vs league (shooting % + save %)",
+     "group": "Luck check",
+     "tip": "Positive = running hot, which usually fades; negative = running cold.",
+     "home": -0.005547919053073724,
+     "away": 0.027169325098858055,
+     "home_s": "-0.006",
+     "away_s": "+0.027",
+     "better": null
+    },
+    {
+     "key": "g_sv_season",
+     "label": "Starting goalie save % (season)",
+     "group": "Goaltending",
+     "tip": "Shrunk toward the league average so small samples don't mislead.",
+     "home": 0.8990703940508035,
+     "away": 0.9009569836670578,
+     "home_s": "0.899",
+     "away_s": "0.901",
+     "better": "away"
+    },
+    {
+     "key": "g_sv_l5",
+     "label": "Starting goalie save %, last 5",
+     "group": "Goaltending",
+     "tip": "Recent form.",
+     "home": 0.8789506992293092,
+     "away": 0.9123918095013055,
+     "home_s": "0.879",
+     "away_s": "0.912",
+     "better": "away"
+    },
+    {
+     "key": "g_gsax100_season",
+     "label": "Goalie goals saved above expected / 100 shots",
+     "group": "Goaltending",
+     "tip": "Saves vs the quality of shots faced; positive is better than average.",
+     "home": -2.2255273115411036,
+     "away": -2.1344007998454244,
+     "home_s": "-2.23",
+     "away_s": "-2.13",
+     "better": "away"
+    },
+    {
+     "key": "g_rest",
+     "label": "Goalie days of rest",
+     "group": "Goaltending",
+     "tip": "Backups usually start on the second night of a back-to-back.",
+     "home": 4.0,
+     "away": 5.109107169473841,
+     "home_s": "4",
+     "away_s": "5",
+     "better": null
+    },
+    {
+     "key": "pp_pct",
+     "label": "Power play %",
+     "group": "Special teams",
+     "tip": "Shrunk toward the league average.",
+     "home": 0.21739130434782608,
+     "away": 0.19801980198019803,
+     "home_s": "21.7%",
+     "away_s": "19.8%",
+     "better": "home"
+    },
+    {
+     "key": "pk_pct",
+     "label": "Penalty kill %",
+     "group": "Special teams",
+     "tip": "Shrunk toward the league average.",
+     "home": 0.7234042553191489,
+     "away": 0.7596153846153846,
+     "home_s": "72.3%",
+     "away_s": "76.0%",
+     "better": "away"
+    },
+    {
+     "key": "pen_taken_pg",
+     "label": "Penalties taken per game",
+     "group": "Special teams",
+     "tip": "More penalties means more time shorthanded.",
+     "home": 3.2,
+     "away": 3.2,
+     "home_s": "3.2",
+     "away_s": "3.2",
+     "better": null
+    },
+    {
+     "key": "pen_drawn_pg",
+     "label": "Penalties drawn per game",
+     "group": "Special teams",
+     "tip": "More penalties drawn means more power plays.",
+     "home": 3.8666666666666667,
+     "away": 3.1333333333333333,
+     "home_s": "3.9",
+     "away_s": "3.1",
+     "better": "home"
+    },
+    {
+     "key": "rest_days",
+     "label": "Days of rest",
+     "group": "Schedule and travel",
+     "tip": "Days since the last game.",
+     "home": 4.0,
+     "away": 4.0,
+     "home_s": "4",
+     "away_s": "4",
+     "better": null
+    },
+    {
+     "key": "b2b",
+     "label": "Second game in two nights",
+     "group": "Schedule and travel",
+     "tip": "Back-to-backs lower win chances a little.",
+     "home": 0.0,
+     "away": 0.0,
+     "home_s": "no",
+     "away_s": "no",
+     "better": null
+    },
+    {
+     "key": "games_last_7d",
+     "label": "Games in the last 7 days",
+     "group": "Schedule and travel",
+     "tip": "Schedule congestion.",
+     "home": 2.0,
+     "away": 3.0,
+     "home_s": "2",
+     "away_s": "3",
+     "better": "home"
+    },
+    {
+     "key": "travel_km",
+     "label": "Travel since last game (km)",
+     "group": "Schedule and travel",
+     "tip": "Distance from the previous game's arena.",
+     "home": 0.0,
+     "away": 1112.5791595457767,
+     "home_s": "0",
+     "away_s": "1,113",
+     "better": "home"
+    },
+    {
+     "key": "tz_shift",
+     "label": "Time-zone change",
+     "group": "Schedule and travel",
+     "tip": "Hours of time-zone shift for the trip.",
+     "home": 0.0,
+     "away": 0.0,
+     "home_s": "+0 h",
+     "away_s": "+0 h",
+     "better": null
+    },
+    {
+     "key": "gp_season",
+     "label": "Games played this season",
+     "group": "Context",
+     "tip": "Early in the season the model leans on last year's ratings.",
+     "home": 39.0,
+     "away": 39.0,
+     "home_s": "39",
+     "away_s": "39",
+     "better": null
+    }
+   ],
+   "drivers": [
+    {
+     "feature": "d_xg_share",
+     "label": "Expected-goals share (home minus away)",
+     "value": 0.22167030792424983,
+     "raw": 0.11203425716248999
+    },
+    {
+     "feature": "d_elo",
+     "label": "Elo rating (home minus away)",
+     "value": 0.1771164021150547,
+     "raw": 57.33670600467485
+    },
+    {
+     "feature": "d_cf_pct",
+     "label": "Corsi % (shot attempts) (home minus away)",
+     "value": 0.13704615635330683,
+     "raw": 0.07558249123702948
+    },
+    {
+     "feature": "d_g_sv_l5",
+     "label": "Starting goalie save %, last 5 (home minus away)",
+     "value": 0.10670247885929544,
+     "raw": -0.033441110271996255
+    },
+    {
+     "feature": "d_xga_pg",
+     "label": "Expected goals against per game (home minus away)",
+     "value": 0.0730667415397532,
+     "raw": -0.7980558682913061
+    },
+    {
+     "feature": "a_b2b",
+     "label": "Second game in two nights (away team)",
+     "value": -0.05605086104247847,
+     "raw": 0.0
+    }
+   ],
+   "server_action": "NO_BET",
+   "server_side": null,
+   "server_stake": 0.0
+  },
+  {
+   "game_id": 2026020605,
+   "start_utc": "2026-12-27T01:00:00+00:00",
+   "home": "WSH",
+   "away": "CBJ",
+   "home_goalie": "L. Thompson",
+   "away_goalie": "J. Greaves",
+   "goalie_status": "probable",
+   "p_home": 0.5863482394754549,
+   "blocked": "model health check is ALERT (performance drift) - recommendations suspended",
+   "notes": [
+    "WSH have the clearly better goal differential this season (gap 0.53 goals/game).",
+    "WSH are creating the better share of expected goals recently.",
+    "Division/rival game."
+   ],
+   "model_side": "home",
+   "odds_stale": false,
+   "odds_captured_at": "2026-12-26T13:01:50+00:00",
+   "sides": {
+    "home": {
+     "team": "WSH",
+     "p_model": 0.5863482394754549,
+     "p_market": 0.6403562802855046,
+     "p_adj": 0.6254389202261929,
+     "edge": -0.05400804081004973,
+     "ev": -0.04307845205392491,
+     "kelly_full": 0.0,
+     "best_book": null,
+     "best_decimal": 1.53,
+     "books": {},
+     "fails": [
+      "model health check is ALERT (performance drift) - recommendations suspended"
+     ],
+     "qualifies": false
+    },
+    "away": {
+     "team": "CBJ",
+     "p_model": 0.4136517605245451,
+     "p_market": 0.3596437197144954,
+     "p_adj": 0.3745610797738072,
+     "edge": 0.05400804081004973,
+     "ev": 0.0038236937938034288,
+     "kelly_full": 0.0022760082105972787,
+     "best_book": null,
+     "best_decimal": 2.68,
+     "books": {},
+     "fails": [
+      "model health check is ALERT (performance drift) - recommendations suspended"
+     ],
+     "qualifies": false
+    }
+   },
+   "alt": [],
+   "goals": {
+    "lam_home": 3.3541936946115123,
+    "lam_away": 2.852890919205227,
+    "exp_total": 6.316305350173571
+   },
+   "props": [],
+   "stats": [
+    {
+     "key": "elo",
+     "label": "Elo rating",
+     "group": "Strength",
+     "tip": "Overall team strength from results, goal margin and home ice.",
+     "home": 1527.4307480582484,
+     "away": 1495.1083113225736,
+     "home_s": "1527",
+     "away_s": "1495",
+     "better": "home"
+    },
+    {
+     "key": "gd_season_shrunk",
+     "label": "Goal differential per game (season)",
+     "group": "Strength",
+     "tip": "Goals for minus against, blended with last season early in the year.",
+     "home": 0.21913887506222007,
+     "away": -0.3137254901960782,
+     "home_s": "+0.22",
+     "away_s": "-0.31",
+     "better": "home"
+    },
+    {
+     "key": "gd_l10",
+     "label": "Goal differential, last 10 games",
+     "group": "Strength",
+     "tip": "Recent form.",
+     "home": 1.4,
+     "away": -0.1,
+     "home_s": "+1.40",
+     "away_s": "-0.10",
+     "better": "home"
+    },
+    {
+     "key": "win_pct_l10",
+     "label": "Win % last 10",
+     "group": "Strength",
+     "tip": "Recent results.",
+     "home": 0.7,
+     "away": 0.7,
+     "home_s": "70%",
+     "away_s": "70%",
+     "better": null
+    },
+    {
+     "key": "cf_pct",
+     "label": "Corsi % (shot attempts)",
+     "group": "Puck possession and chances",
+     "tip": "Share of all shot attempts, last 20 games. Above 50% means they control play.",
+     "home": 0.5328305235137534,
+     "away": 0.49508928571428573,
+     "home_s": "53.3%",
+     "away_s": "49.5%",
+     "better": "home"
+    },
+    {
+     "key": "ev_cf_pct",
+     "label": "Corsi %, 5-on-5",
+     "group": "Puck possession and chances",
+     "tip": "Same, at even strength only.",
+     "home": 0.5455555555555556,
+     "away": 0.4895330112721417,
+     "home_s": "54.6%",
+     "away_s": "49.0%",
+     "better": "home"
+    },
+    {
+     "key": "xg_share",
+     "label": "Expected-goals share",
+     "group": "Puck possession and chances",
+     "tip": "Share of shot quality (distance, angle, type), last 20 games.",
+     "home": 0.5323441252594994,
+     "away": 0.4832002407543875,
+     "home_s": "53.2%",
+     "away_s": "48.3%",
+     "better": "home"
+    },
+    {
+     "key": "hd_share",
+     "label": "High-danger chances share",
+     "group": "Puck possession and chances",
+     "tip": "Share of the best scoring chances.",
+     "home": 0.5329341317365269,
+     "away": 0.474671669793621,
+     "home_s": "53.3%",
+     "away_s": "47.5%",
+     "better": "home"
+    },
+    {
+     "key": "xgf_pg",
+     "label": "Expected goals for per game",
+     "group": "Puck possession and chances",
+     "tip": "How much quality offence they create.",
+     "home": 2.5080444518654312,
+     "away": 2.3237220555897564,
+     "home_s": "2.51",
+     "away_s": "2.32",
+     "better": "home"
+    },
+    {
+     "key": "xga_pg",
+     "label": "Expected goals against per game",
+     "group": "Puck possession and chances",
+     "tip": "How much quality offence they allow.",
+     "home": 2.2032772907063434,
+     "away": 2.4853029812394642,
+     "home_s": "2.20",
+     "away_s": "2.49",
+     "better": "home"
+    },
+    {
+     "key": "sh_pct",
+     "label": "Shooting %",
+     "group": "Luck check",
+     "tip": "Very high or low values tend to move back toward the league average.",
+     "home": 0.11692969870875179,
+     "away": 0.10910518053375197,
+     "home_s": "11.7%",
+     "away_s": "10.9%",
+     "better": null
+    },
+    {
+     "key": "sv_pct_team",
+     "label": "Team save %",
+     "group": "Luck check",
+     "tip": "Same idea for goaltending results.",
+     "home": 0.8737113402061856,
+     "away": 0.8862951807228916,
+     "home_s": "87.4%",
+     "away_s": "88.6%",
+     "better": null
+    },
+    {
+     "key": "pdo_dev",
+     "label": "PDO vs league (shooting % + save %)",
+     "group": "Luck check",
+     "tip": "Positive = running hot, which usually fades; negative = running cold.",
+     "home": -0.009358961085062623,
+     "away": -0.004599638743356449,
+     "home_s": "-0.009",
+     "away_s": "-0.005",
+     "better": null
+    },
+    {
+     "key": "g_sv_season",
+     "label": "Starting goalie save % (season)",
+     "group": "Goaltending",
+     "tip": "Shrunk toward the league average so small samples don't mislead.",
+     "home": 0.8938887172535954,
+     "away": 0.8961935052761102,
+     "home_s": "0.894",
+     "away_s": "0.896",
+     "better": "away"
+    },
+    {
+     "key": "g_sv_l5",
+     "label": "Starting goalie save %, last 5",
+     "group": "Goaltending",
+     "tip": "Recent form.",
+     "home": 0.9016295723521577,
+     "away": 0.8866775265191855,
+     "home_s": "0.902",
+     "away_s": "0.887",
+     "better": "home"
+    },
+    {
+     "key": "g_gsax100_season",
+     "label": "Goalie goals saved above expected / 100 shots",
+     "group": "Goaltending",
+     "tip": "Saves vs the quality of shots faced; positive is better than average.",
+     "home": -2.6142720825135948,
+     "away": -2.6427908134688964,
+     "home_s": "-2.61",
+     "away_s": "-2.64",
+     "better": "home"
+    },
+    {
+     "key": "g_rest",
+     "label": "Goalie days of rest",
+     "group": "Goaltending",
+     "tip": "Backups usually start on the second night of a back-to-back.",
+     "home": 8.327321508421523,
+     "away": 4.369702389824614,
+     "home_s": "8",
+     "away_s": "4",
+     "better": null
+    },
+    {
+     "key": "pp_pct",
+     "label": "Power play %",
+     "group": "Special teams",
+     "tip": "Shrunk toward the league average.",
+     "home": 0.25252525252525254,
+     "away": 0.2,
+     "home_s": "25.3%",
+     "away_s": "20.0%",
+     "better": "home"
+    },
+    {
+     "key": "pk_pct",
+     "label": "Penalty kill %",
+     "group": "Special teams",
+     "tip": "Shrunk toward the league average.",
+     "home": 0.780952380952381,
+     "away": 0.7840909090909091,
+     "home_s": "78.1%",
+     "away_s": "78.4%",
+     "better": "away"
+    },
+    {
+     "key": "pen_taken_pg",
+     "label": "Penalties taken per game",
+     "group": "Special teams",
+     "tip": "More penalties means more time shorthanded.",
+     "home": 3.4,
+     "away": 2.933333333333333,
+     "home_s": "3.4",
+     "away_s": "2.9",
+     "better": "away"
+    },
+    {
+     "key": "pen_drawn_pg",
+     "label": "Penalties drawn per game",
+     "group": "Special teams",
+     "tip": "More penalties drawn means more power plays.",
+     "home": 3.2666666666666666,
+     "away": 2.8,
+     "home_s": "3.3",
+     "away_s": "2.8",
+     "better": "home"
+    },
+    {
+     "key": "rest_days",
+     "label": "Days of rest",
+     "group": "Schedule and travel",
+     "tip": "Days since the last game.",
+     "home": 5.0,
+     "away": 4.0,
+     "home_s": "5",
+     "away_s": "4",
+     "better": "home"
+    },
+    {
+     "key": "b2b",
+     "label": "Second game in two nights",
+     "group": "Schedule and travel",
+     "tip": "Back-to-backs lower win chances a little.",
+     "home": 0.0,
+     "away": 0.0,
+     "home_s": "no",
+     "away_s": "no",
+     "better": null
+    },
+    {
+     "key": "games_last_7d",
+     "label": "Games in the last 7 days",
+     "group": "Schedule and travel",
+     "tip": "Schedule congestion.",
+     "home": 2.0,
+     "away": 3.0,
+     "home_s": "2",
+     "away_s": "3",
+     "better": "home"
+    },
+    {
+     "key": "travel_km",
+     "label": "Travel since last game (km)",
+     "group": "Schedule and travel",
+     "tip": "Distance from the previous game's arena.",
+     "home": 563.1544911339788,
+     "away": 527.5099240873424,
+     "home_s": "563",
+     "away_s": "528",
+     "better": "away"
+    },
+    {
+     "key": "tz_shift",
+     "label": "Time-zone change",
+     "group": "Schedule and travel",
+     "tip": "Hours of time-zone shift for the trip.",
+     "home": 0.0,
+     "away": 0.0,
+     "home_s": "+0 h",
+     "away_s": "+0 h",
+     "better": null
+    },
+    {
+     "key": "gp_season",
+     "label": "Games played this season",
+     "group": "Context",
+     "tip": "Early in the season the model leans on last year's ratings.",
+     "home": 34.0,
+     "away": 36.0,
+     "home_s": "34",
+     "away_s": "36",
+     "better": null
+    }
+   ],
+   "drivers": [
+    {
+     "feature": "d_elo",
+     "label": "Elo rating (home minus away)",
+     "value": 0.10024903058958103,
+     "raw": 32.32243673567473
+    },
+    {
+     "feature": "d_xg_share",
+     "label": "Expected-goals share (home minus away)",
+     "value": 0.09838671699504199,
+     "raw": 0.04914388450511187
+    },
+    {
+     "feature": "d_cf_pct",
+     "label": "Corsi % (shot attempts) (home minus away)",
+     "value": 0.06884998162534853,
+     "raw": 0.03774123779946764
+    },
+    {
+     "feature": "a_b2b",
+     "label": "Second game in two nights (away team)",
+     "value": -0.05605086104247847,
+     "raw": 0.0
+    },
+    {
+     "feature": "d_g_sv_l5",
+     "label": "Starting goalie save %, last 5 (home minus away)",
+     "value": -0.047150617516381825,
+     "raw": 0.01495204583297216
+    },
+    {
+     "feature": "d_games_last_7d",
+     "label": "Games in the last 7 days (home minus away)",
+     "value": 0.03684603819685124,
+     "raw": -1.0
+    }
+   ],
+   "server_action": "NO_BET",
+   "server_side": null,
+   "server_stake": 0.0
+  },
+  {
+   "game_id": 2026020609,
+   "start_utc": "2026-12-27T03:00:00+00:00",
+   "home": "CGY",
+   "away": "VAN",
+   "home_goalie": "D. Wolf",
+   "away_goalie": "L. Meril\u00e4inen",
+   "goalie_status": "probable",
+   "p_home": 0.5732864793176754,
+   "blocked": "model health check is ALERT (performance drift) - recommendations suspended",
+   "notes": [
+    "CGY have the clearly better goal differential this season (gap 0.42 goals/game).",
+    "Goaltending edge to CGY (goals saved above expected).",
+    "Division/rival game."
+   ],
+   "model_side": "home",
+   "odds_stale": false,
+   "odds_captured_at": "2026-12-26T13:01:50+00:00",
+   "sides": {
+    "home": {
+     "team": "CGY",
+     "p_model": 0.5732864793176754,
+     "p_market": 0.6167723780742015,
+     "p_adj": 0.6025173636273775,
+     "edge": -0.04348589875652609,
+     "ev": -0.0419973918324697,
+     "kelly_full": 0.0,
+     "best_book": null,
+     "best_decimal": 1.59,
+     "books": {},
+     "fails": [
+      "model health check is ALERT (performance drift) - recommendations suspended"
+     ],
+     "qualifies": false
+    },
+    "away": {
+     "team": "VAN",
+     "p_model": 0.4267135206823246,
+     "p_market": 0.3832276219257985,
+     "p_adj": 0.39748263637262243,
+     "edge": 0.04348589875652609,
+     "ev": 0.01358072275018718,
+     "kelly_full": 0.008761756613023988,
+     "best_book": null,
+     "best_decimal": 2.55,
+     "books": {},
+     "fails": [
+      "model health check is ALERT (performance drift) - recommendations suspended"
+     ],
+     "qualifies": false
+    }
+   },
+   "alt": [],
+   "goals": {
+    "lam_home": 3.232268365402116,
+    "lam_away": 2.9561948572313796,
+    "exp_total": 6.300106033263808
+   },
+   "props": [],
+   "stats": [
+    {
+     "key": "elo",
+     "label": "Elo rating",
+     "group": "Strength",
+     "tip": "Overall team strength from results, goal margin and home ice.",
+     "home": 1426.5801159232915,
+     "away": 1356.0865998731497,
+     "home_s": "1427",
+     "away_s": "1356",
+     "better": "home"
+    },
+    {
+     "key": "gd_season_shrunk",
+     "label": "Goal differential per game (season)",
+     "group": "Strength",
+     "tip": "Goals for minus against, blended with last season early in the year.",
+     "home": -0.9112977450529223,
+     "away": -1.3360433604336044,
+     "home_s": "-0.91",
+     "away_s": "-1.34",
+     "better": "home"
+    },
+    {
+     "key": "gd_l10",
+     "label": "Goal differential, last 10 games",
+     "group": "Strength",
+     "tip": "Recent form.",
+     "home": -1.9,
+     "away": -1.5,
+     "home_s": "-1.90",
+     "away_s": "-1.50",
+     "better": "away"
+    },
+    {
+     "key": "win_pct_l10",
+     "label": "Win % last 10",
+     "group": "Strength",
+     "tip": "Recent results.",
+     "home": 0.3,
+     "away": 0.2,
+     "home_s": "30%",
+     "away_s": "20%",
+     "better": "home"
+    },
+    {
+     "key": "cf_pct",
+     "label": "Corsi % (shot attempts)",
+     "group": "Puck possession and chances",
+     "tip": "Share of all shot attempts, last 20 games. Above 50% means they control play.",
+     "home": 0.4684873949579832,
+     "away": 0.4786729857819905,
+     "home_s": "46.8%",
+     "away_s": "47.9%",
+     "better": "away"
+    },
+    {
+     "key": "ev_cf_pct",
+     "label": "Corsi %, 5-on-5",
+     "group": "Puck possession and chances",
+     "tip": "Same, at even strength only.",
+     "home": 0.47528916929547843,
+     "away": 0.4741225461035098,
+     "home_s": "47.5%",
+     "away_s": "47.4%",
+     "better": "home"
+    },
+    {
+     "key": "xg_share",
+     "label": "Expected-goals share",
+     "group": "Puck possession and chances",
+     "tip": "Share of shot quality (distance, angle, type), last 20 games.",
+     "home": 0.45292106454229014,
+     "away": 0.4477938367427703,
+     "home_s": "45.3%",
+     "away_s": "44.8%",
+     "better": "home"
+    },
+    {
+     "key": "hd_share",
+     "label": "High-danger chances share",
+     "group": "Puck possession and chances",
+     "tip": "Share of the best scoring chances.",
+     "home": 0.44501718213058417,
+     "away": 0.4500978473581213,
+     "home_s": "44.5%",
+     "away_s": "45.0%",
+     "better": "away"
+    },
+    {
+     "key": "xgf_pg",
+     "label": "Expected goals for per game",
+     "group": "Puck possession and chances",
+     "tip": "How much quality offence they create.",
+     "home": 2.409479617358182,
+     "away": 2.0342564512430004,
+     "home_s": "2.41",
+     "away_s": "2.03",
+     "better": "home"
+    },
+    {
+     "key": "xga_pg",
+     "label": "Expected goals against per game",
+     "group": "Puck possession and chances",
+     "tip": "How much quality offence they allow.",
+     "home": 2.9103869244930727,
+     "away": 2.5085851073636993,
+     "home_s": "2.91",
+     "away_s": "2.51",
+     "better": "away"
+    },
+    {
+     "key": "sh_pct",
+     "label": "Shooting %",
+     "group": "Luck check",
+     "tip": "Very high or low values tend to move back toward the league average.",
+     "home": 0.08620689655172414,
+     "away": 0.09792027729636049,
+     "home_s": "8.6%",
+     "away_s": "9.8%",
+     "better": null
+    },
+    {
+     "key": "sv_pct_team",
+     "label": "Team save %",
+     "group": "Luck check",
+     "tip": "Same idea for goaltending results.",
+     "home": 0.8816526610644257,
+     "away": 0.8682228915662651,
+     "home_s": "88.2%",
+     "away_s": "86.8%",
+     "better": null
+    },
+    {
+     "key": "pdo_dev",
+     "label": "PDO vs league (shooting % + save %)",
+     "group": "Luck check",
+     "tip": "Positive = running hot, which usually fades; negative = running cold.",
+     "home": -0.032140442383850054,
+     "away": -0.033856831137374366,
+     "home_s": "-0.032",
+     "away_s": "-0.034",
+     "better": null
+    },
+    {
+     "key": "g_sv_season",
+     "label": "Starting goalie save % (season)",
+     "group": "Goaltending",
+     "tip": "Shrunk toward the league average so small samples don't mislead.",
+     "home": 0.8931557568231665,
+     "away": 0.8834411487622964,
+     "home_s": "0.893",
+     "away_s": "0.883",
+     "better": "home"
+    },
+    {
+     "key": "g_sv_l5",
+     "label": "Starting goalie save %, last 5",
+     "group": "Goaltending",
+     "tip": "Recent form.",
+     "home": 0.8967142684118663,
+     "away": 0.8968308421828479,
+     "home_s": "0.897",
+     "away_s": "0.897",
+     "better": "away"
+    },
+    {
+     "key": "g_gsax100_season",
+     "label": "Goalie goals saved above expected / 100 shots",
+     "group": "Goaltending",
+     "tip": "Saves vs the quality of shots faced; positive is better than average.",
+     "home": -2.8900446702786473,
+     "away": -3.838229082997082,
+     "home_s": "-2.89",
+     "away_s": "-3.84",
+     "better": "home"
+    },
+    {
+     "key": "g_rest",
+     "label": "Goalie days of rest",
+     "group": "Goaltending",
+     "tip": "Backups usually start on the second night of a back-to-back.",
+     "home": 5.109107169473841,
+     "away": 7.587916728772296,
+     "home_s": "5",
+     "away_s": "8",
+     "better": null
+    },
+    {
+     "key": "pp_pct",
+     "label": "Power play %",
+     "group": "Special teams",
+     "tip": "Shrunk toward the league average.",
+     "home": 0.1978021978021978,
+     "away": 0.20192307692307693,
+     "home_s": "19.8%",
+     "away_s": "20.2%",
+     "better": "away"
+    },
+    {
+     "key": "pk_pct",
+     "label": "Penalty kill %",
+     "group": "Special teams",
+     "tip": "Shrunk toward the league average.",
+     "home": 0.8269230769230769,
+     "away": 0.6138613861386139,
+     "home_s": "82.7%",
+     "away_s": "61.4%",
+     "better": "home"
+    },
+    {
+     "key": "pen_taken_pg",
+     "label": "Penalties taken per game",
+     "group": "Special teams",
+     "tip": "More penalties means more time shorthanded.",
+     "home": 3.9,
+     "away": 3.8333333333333335,
+     "home_s": "3.9",
+     "away_s": "3.8",
+     "better": "away"
+    },
+    {
+     "key": "pen_drawn_pg",
+     "label": "Penalties drawn per game",
+     "group": "Special teams",
+     "tip": "More penalties drawn means more power plays.",
+     "home": 3.433333333333333,
+     "away": 3.966666666666667,
+     "home_s": "3.4",
+     "away_s": "4.0",
+     "better": "away"
+    },
+    {
+     "key": "rest_days",
+     "label": "Days of rest",
+     "group": "Schedule and travel",
+     "tip": "Days since the last game.",
+     "home": 4.0,
+     "away": 5.0,
+     "home_s": "4",
+     "away_s": "5",
+     "better": "away"
+    },
+    {
+     "key": "b2b",
+     "label": "Second game in two nights",
+     "group": "Schedule and travel",
+     "tip": "Back-to-backs lower win chances a little.",
+     "home": 0.0,
+     "away": 0.0,
+     "home_s": "no",
+     "away_s": "no",
+     "better": null
+    },
+    {
+     "key": "games_last_7d",
+     "label": "Games in the last 7 days",
+     "group": "Schedule and travel",
+     "tip": "Schedule congestion.",
+     "home": 2.0,
+     "away": 2.0,
+     "home_s": "2",
+     "away_s": "2",
+     "better": null
+    },
+    {
+     "key": "travel_km",
+     "label": "Travel since last game (km)",
+     "group": "Schedule and travel",
+     "tip": "Distance from the previous game's arena.",
+     "home": 2467.0208650973786,
+     "away": 673.709562572973,
+     "home_s": "2,467",
+     "away_s": "674",
+     "better": "away"
+    },
+    {
+     "key": "tz_shift",
+     "label": "Time-zone change",
+     "group": "Schedule and travel",
+     "tip": "Hours of time-zone shift for the trip.",
+     "home": -1.0,
+     "away": 1.0,
+     "home_s": "-1 h",
+     "away_s": "+1 h",
+     "better": null
+    },
+    {
+     "key": "gp_season",
+     "label": "Games played this season",
+     "group": "Context",
+     "tip": "Early in the season the model leans on last year's ratings.",
+     "home": 38.0,
+     "away": 39.0,
+     "home_s": "38",
+     "away_s": "39",
+     "better": null
+    }
+   ],
+   "drivers": [
+    {
+     "feature": "d_elo",
+     "label": "Elo rating (home minus away)",
+     "value": 0.21754650203039866,
+     "raw": 70.4935160501418
+    },
+    {
+     "feature": "a_b2b",
+     "label": "Second game in two nights (away team)",
+     "value": -0.05605086104247847,
+     "raw": 0.0
+    },
+    {
+     "feature": "d_ga_season_shrunk",
+     "label": "Goals against per game (season) (home minus away)",
+     "value": 0.05212744696068539,
+     "raw": -0.5318806039059281
+    },
+    {
+     "feature": "d_xga_pg",
+     "label": "Expected goals against per game (home minus away)",
+     "value": -0.036011828233986,
+     "raw": 0.40180181712937335
+    },
+    {
+     "feature": "h_b2b",
+     "label": "Second game in two nights (home team)",
+     "value": 0.028917846819546816,
+     "raw": 0.0
+    },
+    {
+     "feature": "d_g_sv_season",
+     "label": "Starting goalie save % (season) (home minus away)",
+     "value": 0.027685538896633066,
+     "raw": 0.0097146080608701
+    }
+   ],
+   "server_action": "NO_BET",
+   "server_side": null,
+   "server_stake": 0.0
+  },
+  {
+   "game_id": 2026020610,
+   "start_utc": "2026-12-27T03:00:00+00:00",
+   "home": "LAK",
+   "away": "UTA",
+   "home_goalie": "D. Kuemper",
+   "away_goalie": "K. Vejmelka",
+   "goalie_status": "probable",
+   "p_home": 0.5023338447634341,
+   "blocked": "model health check is ALERT (performance drift) - recommendations suspended",
+   "notes": [
+    "Goaltending edge to LAK (goals saved above expected)."
+   ],
+   "model_side": "home",
+   "odds_stale": false,
+   "odds_captured_at": "2026-12-26T13:01:50+00:00",
+   "sides": {
+    "home": {
+     "team": "LAK",
+     "p_model": 0.5023338447634341,
+     "p_market": 0.468707937611103,
+     "p_adj": 0.4815023680328217,
+     "edge": 0.0336259071523311,
+     "ev": 0.0015249255082691038,
+     "kelly_full": 0.001411968063212133,
+     "best_book": null,
+     "best_decimal": 2.08,
+     "books": {},
+     "fails": [
+      "model health check is ALERT (performance drift) - recommendations suspended"
+     ],
+     "qualifies": false
+    },
+    "away": {
+     "team": "UTA",
+     "p_model": 0.4976661552365659,
+     "p_market": 0.531292062388897,
+     "p_adj": 0.5184976319671784,
+     "edge": -0.03362590715233116,
+     "ev": -0.051149333500063565,
+     "kelly_full": 0.0,
+     "best_book": null,
+     "best_decimal": 1.83,
+     "books": {},
+     "fails": [
+      "model health check is ALERT (performance drift) - recommendations suspended"
+     ],
+     "qualifies": false
+    }
+   },
+   "alt": [],
+   "goals": {
+    "lam_home": 3.030306112079204,
+    "lam_away": 3.126408699002826,
+    "exp_total": 6.269466251114095
+   },
+   "props": [],
+   "stats": [
+    {
+     "key": "elo",
+     "label": "Elo rating",
+     "group": "Strength",
+     "tip": "Overall team strength from results, goal margin and home ice.",
+     "home": 1472.3811078402837,
+     "away": 1497.812814525959,
+     "home_s": "1472",
+     "away_s": "1498",
+     "better": "away"
+    },
+    {
+     "key": "gd_season_shrunk",
+     "label": "Goal differential per game (season)",
+     "group": "Strength",
+     "tip": "Goals for minus against, blended with last season early in the year.",
+     "home": -0.1923255813953495,
+     "away": -0.07481060606060597,
+     "home_s": "-0.19",
+     "away_s": "-0.07",
+     "better": "away"
+    },
+    {
+     "key": "gd_l10",
+     "label": "Goal differential, last 10 games",
+     "group": "Strength",
+     "tip": "Recent form.",
+     "home": 0.0,
+     "away": -0.3,
+     "home_s": "+0.00",
+     "away_s": "-0.30",
+     "better": "home"
+    },
+    {
+     "key": "win_pct_l10",
+     "label": "Win % last 10",
+     "group": "Strength",
+     "tip": "Recent results.",
+     "home": 0.4,
+     "away": 0.5,
+     "home_s": "40%",
+     "away_s": "50%",
+     "better": "away"
+    },
+    {
+     "key": "cf_pct",
+     "label": "Corsi % (shot attempts)",
+     "group": "Puck possession and chances",
+     "tip": "Share of all shot attempts, last 20 games. Above 50% means they control play.",
+     "home": 0.5068434559452524,
+     "away": 0.5185185185185185,
+     "home_s": "50.7%",
+     "away_s": "51.9%",
+     "better": "away"
+    },
+    {
+     "key": "ev_cf_pct",
+     "label": "Corsi %, 5-on-5",
+     "group": "Puck possession and chances",
+     "tip": "Same, at even strength only.",
+     "home": 0.49148936170212765,
+     "away": 0.5132641291810842,
+     "home_s": "49.1%",
+     "away_s": "51.3%",
+     "better": "away"
+    },
+    {
+     "key": "xg_share",
+     "label": "Expected-goals share",
+     "group": "Puck possession and chances",
+     "tip": "Share of shot quality (distance, angle, type), last 20 games.",
+     "home": 0.5289283062557361,
+     "away": 0.5310532214152787,
+     "home_s": "52.9%",
+     "away_s": "53.1%",
+     "better": "away"
+    },
+    {
+     "key": "hd_share",
+     "label": "High-danger chances share",
+     "group": "Puck possession and chances",
+     "tip": "Share of the best scoring chances.",
+     "home": 0.5456273764258555,
+     "away": 0.524074074074074,
+     "home_s": "54.6%",
+     "away_s": "52.4%",
+     "better": "home"
+    },
+    {
+     "key": "xgf_pg",
+     "label": "Expected goals for per game",
+     "group": "Puck possession and chances",
+     "tip": "How much quality offence they create.",
+     "home": 2.570878231954513,
+     "away": 2.580616350595898,
+     "home_s": "2.57",
+     "away_s": "2.58",
+     "better": "away"
+    },
+    {
+     "key": "xga_pg",
+     "label": "Expected goals against per game",
+     "group": "Puck possession and chances",
+     "tip": "How much quality offence they allow.",
+     "home": 2.289663738570122,
+     "away": 2.2788143929338167,
+     "home_s": "2.29",
+     "away_s": "2.28",
+     "better": "away"
+    },
+    {
+     "key": "sh_pct",
+     "label": "Shooting %",
+     "group": "Luck check",
+     "tip": "Very high or low values tend to move back toward the league average.",
+     "home": 0.11119402985074626,
+     "away": 0.10289634146341463,
+     "home_s": "11.1%",
+     "away_s": "10.3%",
+     "better": null
+    },
+    {
+     "key": "sv_pct_team",
+     "label": "Team save %",
+     "group": "Luck check",
+     "tip": "Same idea for goaltending results.",
+     "home": 0.8883058470764618,
+     "away": 0.8844911147011308,
+     "home_s": "88.8%",
+     "away_s": "88.4%",
+     "better": null
+    },
+    {
+     "key": "pdo_dev",
+     "label": "PDO vs league (shooting % + save %)",
+     "group": "Luck check",
+     "tip": "Positive = running hot, which usually fades; negative = running cold.",
+     "home": -0.0005001230727920136,
+     "away": -0.012612543835454515,
+     "home_s": "-0.001",
+     "away_s": "-0.013",
+     "better": null
+    },
+    {
+     "key": "g_sv_season",
+     "label": "Starting goalie save % (season)",
+     "group": "Goaltending",
+     "tip": "Shrunk toward the league average so small samples don't mislead.",
+     "home": 0.898253652318989,
+     "away": 0.8910519772373743,
+     "home_s": "0.898",
+     "away_s": "0.891",
+     "better": "home"
+    },
+    {
+     "key": "g_sv_l5",
+     "label": "Starting goalie save %, last 5",
+     "group": "Goaltending",
+     "tip": "Recent form.",
+     "home": 0.8985579093390946,
+     "away": 0.8965765397257424,
+     "home_s": "0.899",
+     "away_s": "0.897",
+     "better": "home"
+    },
+    {
+     "key": "g_gsax100_season",
+     "label": "Goalie goals saved above expected / 100 shots",
+     "group": "Goaltending",
+     "tip": "Saves vs the quality of shots faced; positive is better than average.",
+     "home": -2.607276617660314,
+     "away": -3.228736830825257,
+     "home_s": "-2.61",
+     "away_s": "-3.23",
+     "better": "home"
+    },
+    {
+     "key": "g_rest",
+     "label": "Goalie days of rest",
+     "group": "Goaltending",
+     "tip": "Backups usually start on the second night of a back-to-back.",
+     "home": 7.151488050876932,
+     "away": 5.0,
+     "home_s": "7",
+     "away_s": "5",
+     "better": null
+    },
+    {
+     "key": "pp_pct",
+     "label": "Power play %",
+     "group": "Special teams",
+     "tip": "Shrunk toward the league average.",
+     "home": 0.2692307692307692,
+     "away": 0.2169811320754717,
+     "home_s": "26.9%",
+     "away_s": "21.7%",
+     "better": "home"
+    },
+    {
+     "key": "pk_pct",
+     "label": "Penalty kill %",
+     "group": "Special teams",
+     "tip": "Shrunk toward the league average.",
+     "home": 0.7788461538461539,
+     "away": 0.7589285714285714,
+     "home_s": "77.9%",
+     "away_s": "75.9%",
+     "better": "home"
+    },
+    {
+     "key": "pen_taken_pg",
+     "label": "Penalties taken per game",
+     "group": "Special teams",
+     "tip": "More penalties means more time shorthanded.",
+     "home": 3.8333333333333335,
+     "away": 4.166666666666667,
+     "home_s": "3.8",
+     "away_s": "4.2",
+     "better": "home"
+    },
+    {
+     "key": "pen_drawn_pg",
+     "label": "Penalties drawn per game",
+     "group": "Special teams",
+     "tip": "More penalties drawn means more power plays.",
+     "home": 3.9,
+     "away": 4.0,
+     "home_s": "3.9",
+     "away_s": "4.0",
+     "better": "away"
+    },
+    {
+     "key": "rest_days",
+     "label": "Days of rest",
+     "group": "Schedule and travel",
+     "tip": "Days since the last game.",
+     "home": 4.0,
+     "away": 5.0,
+     "home_s": "4",
+     "away_s": "5",
+     "better": "away"
+    },
+    {
+     "key": "b2b",
+     "label": "Second game in two nights",
+     "group": "Schedule and travel",
+     "tip": "Back-to-backs lower win chances a little.",
+     "home": 0.0,
+     "away": 0.0,
+     "home_s": "no",
+     "away_s": "no",
+     "better": null
+    },
+    {
+     "key": "games_last_7d",
+     "label": "Games in the last 7 days",
+     "group": "Schedule and travel",
+     "tip": "Schedule congestion.",
+     "home": 3.0,
+     "away": 2.0,
+     "home_s": "3",
+     "away_s": "2",
+     "better": "away"
+    },
+    {
+     "key": "travel_km",
+     "label": "Travel since last game (km)",
+     "group": "Schedule and travel",
+     "tip": "Distance from the previous game's arena.",
+     "home": 2461.5665760385436,
+     "away": 1740.214057841295,
+     "home_s": "2,462",
+     "away_s": "1,740",
+     "better": "away"
+    },
+    {
+     "key": "tz_shift",
+     "label": "Time-zone change",
+     "group": "Schedule and travel",
+     "tip": "Hours of time-zone shift for the trip.",
+     "home": -2.0,
+     "away": 0.0,
+     "home_s": "-2 h",
+     "away_s": "+0 h",
+     "better": null
+    },
+    {
+     "key": "gp_season",
+     "label": "Games played this season",
+     "group": "Context",
+     "tip": "Early in the season the model leans on last year's ratings.",
+     "home": 35.0,
+     "away": 39.0,
+     "home_s": "35",
+     "away_s": "39",
+     "better": null
+    }
+   ],
+   "drivers": [
+    {
+     "feature": "d_elo",
+     "label": "Elo rating (home minus away)",
+     "value": -0.0772260398097817,
+     "raw": -25.431706685675408
+    },
+    {
+     "feature": "a_b2b",
+     "label": "Second game in two nights (away team)",
+     "value": -0.05605086104247847,
+     "raw": 0.0
+    },
+    {
+     "feature": "d_games_last_7d",
+     "label": "Games in the last 7 days (home minus away)",
+     "value": -0.03975328542816383,
+     "raw": 1.0
+    },
+    {
+     "feature": "h_b2b",
+     "label": "Second game in two nights (home team)",
+     "value": 0.028917846819546816,
+     "raw": 0.0
+    },
+    {
+     "feature": "d_g_sv_season",
+     "label": "Starting goalie save % (season) (home minus away)",
+     "value": 0.02044860656546919,
+     "raw": 0.0072016750816147335
+    },
+    {
+     "feature": "d_cf_pct",
+     "label": "Corsi % (shot attempts) (home minus away)",
+     "value": -0.020206335184789277,
+     "raw": -0.011675062573266115
+    }
+   ],
+   "server_action": "NO_BET",
+   "server_side": null,
+   "server_stake": 0.0
+  },
+  {
+   "game_id": 2026020611,
+   "start_utc": "2026-12-27T03:00:00+00:00",
+   "home": "SJS",
+   "away": "VGK",
+   "home_goalie": "Y. Askarov",
+   "away_goalie": "C. Hart",
+   "goalie_status": "probable",
+   "p_home": 0.4463674698677937,
+   "blocked": "model health check is ALERT (performance drift) - recommendations suspended",
+   "notes": [
+    "VGK have the clearly better goal differential this season (gap 0.95 goals/game).",
+    "VGK are creating the better share of expected goals recently.",
+    "Goaltending edge to VGK (goals saved above expected).",
+    "Division/rival game."
+   ],
+   "model_side": "away",
+   "odds_stale": false,
+   "odds_captured_at": "2026-12-26T13:01:50+00:00",
+   "sides": {
+    "home": {
+     "team": "SJS",
+     "p_model": 0.4463674698677937,
+     "p_market": 0.3949908122455472,
+     "p_adj": 0.40981204477846456,
+     "edge": 0.05137665762224647,
+     "ev": 0.00813763015502278,
+     "kelly_full": 0.005573719284262178,
+     "best_book": null,
+     "best_decimal": 2.46,
+     "books": {},
+     "fails": [
+      "model health check is ALERT (performance drift) - recommendations suspended"
+     ],
+     "qualifies": false
+    },
+    "away": {
+     "team": "VGK",
+     "p_model": 0.5536325301322063,
+     "p_market": 0.6050091877544528,
+     "p_adj": 0.5901879552215354,
+     "edge": -0.051376657622246524,
+     "ev": -0.0497973920933279,
+     "kelly_full": 0.0,
+     "best_book": null,
+     "best_decimal": 1.61,
+     "books": {},
+     "fails": [
+      "model health check is ALERT (performance drift) - recommendations suspended"
+     ],
+     "qualifies": false
+    }
+   },
+   "alt": [],
+   "goals": {
+    "lam_home": 2.8288851511616118,
+    "lam_away": 3.3506774232087864,
+    "exp_total": 6.288707777612707
+   },
+   "props": [],
+   "stats": [
+    {
+     "key": "elo",
+     "label": "Elo rating",
+     "group": "Strength",
+     "tip": "Overall team strength from results, goal margin and home ice.",
+     "home": 1437.4933135335255,
+     "away": 1534.3765179515935,
+     "home_s": "1437",
+     "away_s": "1534",
+     "better": "away"
+    },
+    {
+     "key": "gd_season_shrunk",
+     "label": "Goal differential per game (season)",
+     "group": "Strength",
+     "tip": "Goals for minus against, blended with last season early in the year.",
+     "home": -0.6318181818181818,
+     "away": 0.3224782293178521,
+     "home_s": "-0.63",
+     "away_s": "+0.32",
+     "better": "away"
+    },
+    {
+     "key": "gd_l10",
+     "label": "Goal differential, last 10 games",
+     "group": "Strength",
+     "tip": "Recent form.",
+     "home": 0.2,
+     "away": 0.2,
+     "home_s": "+0.20",
+     "away_s": "+0.20",
+     "better": null
+    },
+    {
+     "key": "win_pct_l10",
+     "label": "Win % last 10",
+     "group": "Strength",
+     "tip": "Recent results.",
+     "home": 0.7,
+     "away": 0.4,
+     "home_s": "70%",
+     "away_s": "40%",
+     "better": "home"
+    },
+    {
+     "key": "cf_pct",
+     "label": "Corsi % (shot attempts)",
+     "group": "Puck possession and chances",
+     "tip": "Share of all shot attempts, last 20 games. Above 50% means they control play.",
+     "home": 0.4950936663693131,
+     "away": 0.5054656755574989,
+     "home_s": "49.5%",
+     "away_s": "50.5%",
+     "better": "away"
+    },
+    {
+     "key": "ev_cf_pct",
+     "label": "Corsi %, 5-on-5",
+     "group": "Puck possession and chances",
+     "tip": "Same, at even strength only.",
+     "home": 0.5022753128555176,
+     "away": 0.5043327556325823,
+     "home_s": "50.2%",
+     "away_s": "50.4%",
+     "better": "away"
+    },
+    {
+     "key": "xg_share",
+     "label": "Expected-goals share",
+     "group": "Puck possession and chances",
+     "tip": "Share of shot quality (distance, angle, type), last 20 games.",
+     "home": 0.4775384626732388,
+     "away": 0.5141987152610574,
+     "home_s": "47.8%",
+     "away_s": "51.4%",
+     "better": "away"
+    },
+    {
+     "key": "hd_share",
+     "label": "High-danger chances share",
+     "group": "Puck possession and chances",
+     "tip": "Share of the best scoring chances.",
+     "home": 0.4490566037735849,
+     "away": 0.532347504621072,
+     "home_s": "44.9%",
+     "away_s": "53.2%",
+     "better": "away"
+    },
+    {
+     "key": "xgf_pg",
+     "label": "Expected goals for per game",
+     "group": "Puck possession and chances",
+     "tip": "How much quality offence they create.",
+     "home": 2.279526275665226,
+     "away": 2.5194138104773827,
+     "home_s": "2.28",
+     "away_s": "2.52",
+     "better": "away"
+    },
+    {
+     "key": "xga_pg",
+     "label": "Expected goals against per game",
+     "group": "Puck possession and chances",
+     "tip": "How much quality offence they allow.",
+     "home": 2.4939662361306625,
+     "away": 2.3802752313326163,
+     "home_s": "2.49",
+     "away_s": "2.38",
+     "better": "away"
+    },
+    {
+     "key": "sh_pct",
+     "label": "Shooting %",
+     "group": "Luck check",
+     "tip": "Very high or low values tend to move back toward the league average.",
+     "home": 0.11741835147744946,
+     "away": 0.11376811594202899,
+     "home_s": "11.7%",
+     "away_s": "11.4%",
+     "better": null
+    },
+    {
+     "key": "sv_pct_team",
+     "label": "Team save %",
+     "group": "Luck check",
+     "tip": "Same idea for goaltending results.",
+     "home": 0.8760744985673352,
+     "away": 0.8824,
+     "home_s": "87.6%",
+     "away_s": "88.2%",
+     "better": null
+    },
+    {
+     "key": "pdo_dev",
+     "label": "PDO vs league (shooting % + save %)",
+     "group": "Luck check",
+     "tip": "Positive = running hot, which usually fades; negative = running cold.",
+     "home": -0.006507149955215286,
+     "away": -0.00383188405797108,
+     "home_s": "-0.007",
+     "away_s": "-0.004",
+     "better": null
+    },
+    {
+     "key": "g_sv_season",
+     "label": "Starting goalie save % (season)",
+     "group": "Goaltending",
+     "tip": "Shrunk toward the league average so small samples don't mislead.",
+     "home": 0.893521450564855,
+     "away": 0.8982715429588484,
+     "home_s": "0.894",
+     "away_s": "0.898",
+     "better": "away"
+    },
+    {
+     "key": "g_sv_l5",
+     "label": "Starting goalie save %, last 5",
+     "group": "Goaltending",
+     "tip": "Recent form.",
+     "home": 0.8910390669789529,
+     "away": 0.9014347018072901,
+     "home_s": "0.891",
+     "away_s": "0.901",
+     "better": "away"
+    },
+    {
+     "key": "g_gsax100_season",
+     "label": "Goalie goals saved above expected / 100 shots",
+     "group": "Goaltending",
+     "tip": "Saves vs the quality of shots faced; positive is better than average.",
+     "home": -2.925384939890503,
+     "away": -2.355982623820159,
+     "home_s": "-2.93",
+     "away_s": "-2.36",
+     "better": "away"
+    },
+    {
+     "key": "g_rest",
+     "label": "Goalie days of rest",
+     "group": "Goaltending",
+     "tip": "Backups usually start on the second night of a back-to-back.",
+     "home": 5.890892830526159,
+     "away": 4.369702389824614,
+     "home_s": "6",
+     "away_s": "4",
+     "better": null
+    },
+    {
+     "key": "pp_pct",
+     "label": "Power play %",
+     "group": "Special teams",
+     "tip": "Shrunk toward the league average.",
+     "home": 0.21666666666666667,
+     "away": 0.2882882882882883,
+     "home_s": "21.7%",
+     "away_s": "28.8%",
+     "better": "away"
+    },
+    {
+     "key": "pk_pct",
+     "label": "Penalty kill %",
+     "group": "Special teams",
+     "tip": "Shrunk toward the league average.",
+     "home": 0.6890756302521008,
+     "away": 0.7849462365591398,
+     "home_s": "68.9%",
+     "away_s": "78.5%",
+     "better": "away"
+    },
+    {
+     "key": "pen_taken_pg",
+     "label": "Penalties taken per game",
+     "group": "Special teams",
+     "tip": "More penalties means more time shorthanded.",
+     "home": 4.366666666666666,
+     "away": 3.1666666666666665,
+     "home_s": "4.4",
+     "away_s": "3.2",
+     "better": "away"
+    },
+    {
+     "key": "pen_drawn_pg",
+     "label": "Penalties drawn per game",
+     "group": "Special teams",
+     "tip": "More penalties drawn means more power plays.",
+     "home": 4.433333333333334,
+     "away": 3.7333333333333334,
+     "home_s": "4.4",
+     "away_s": "3.7",
+     "better": "home"
+    },
+    {
+     "key": "rest_days",
+     "label": "Days of rest",
+     "group": "Schedule and travel",
+     "tip": "Days since the last game.",
+     "home": 4.0,
+     "away": 4.0,
+     "home_s": "4",
+     "away_s": "4",
+     "better": null
+    },
+    {
+     "key": "b2b",
+     "label": "Second game in two nights",
+     "group": "Schedule and travel",
+     "tip": "Back-to-backs lower win chances a little.",
+     "home": 0.0,
+     "away": 0.0,
+     "home_s": "no",
+     "away_s": "no",
+     "better": null
+    },
+    {
+     "key": "games_last_7d",
+     "label": "Games in the last 7 days",
+     "group": "Schedule and travel",
+     "tip": "Schedule congestion.",
+     "home": 2.0,
+     "away": 2.0,
+     "home_s": "2",
+     "away_s": "2",
+     "better": null
+    },
+    {
+     "key": "travel_km",
+     "label": "Travel since last game (km)",
+     "group": "Schedule and travel",
+     "tip": "Distance from the previous game's arena.",
+     "home": 1144.6819209300968,
+     "away": 534.7644026701944,
+     "home_s": "1,145",
+     "away_s": "535",
+     "better": "away"
+    },
+    {
+     "key": "tz_shift",
+     "label": "Time-zone change",
+     "group": "Schedule and travel",
+     "tip": "Hours of time-zone shift for the trip.",
+     "home": 0.0,
+     "away": 0.0,
+     "home_s": "+0 h",
+     "away_s": "+0 h",
+     "better": null
+    },
+    {
+     "key": "gp_season",
+     "label": "Games played this season",
+     "group": "Context",
+     "tip": "Early in the season the model leans on last year's ratings.",
+     "home": 40.0,
+     "away": 38.0,
+     "home_s": "40",
+     "away_s": "38",
+     "better": null
+    }
+   ],
+   "drivers": [
+    {
+     "feature": "d_elo",
+     "label": "Elo rating (home minus away)",
+     "value": -0.29679227071519115,
+     "raw": -96.88320441806809
+    },
+    {
+     "feature": "d_xg_share",
+     "label": "Expected-goals share (home minus away)",
+     "value": -0.06981457821794643,
+     "raw": -0.03666025258781863
+    },
+    {
+     "feature": "d_ga_season_shrunk",
+     "label": "Goals against per game (season) (home minus away)",
+     "value": -0.05672469924106113,
+     "raw": 0.584984040890757
+    },
+    {
+     "feature": "a_b2b",
+     "label": "Second game in two nights (away team)",
+     "value": -0.05605086104247847,
+     "raw": 0.0
+    },
+    {
+     "feature": "d_g_sv_l5",
+     "label": "Starting goalie save %, last 5 (home minus away)",
+     "value": 0.033435553536924324,
+     "raw": -0.010395634828337275
+    },
+    {
+     "feature": "d_pen_drawn_pg",
+     "label": "Penalties drawn per game (home minus away)",
+     "value": 0.029484818416757354,
+     "raw": 0.7000000000000002
+    }
+   ],
+   "server_action": "NO_BET",
+   "server_side": null,
+   "server_stake": 0.0
+  }
+ ],
  "ranking": [],
  "evidence": [
   [
@@ -177,7 +4572,41 @@
   "player_assists": 0.05,
   "player_goals": 0.05
  },
- "ai_parlays": [],
+ "ai_parlays": [
+  {
+   "strategy": "parlay_favorites_control",
+   "description": "CONTROL: flat $10 on the market favourites of 3 different games (no model; shows what parlay margin costs)",
+   "n_legs": 3,
+   "decimal": 5.78952,
+   "p_model": 0.13453215238888377,
+   "p_market": 0.16225369605836545,
+   "stake": 10.0,
+   "ev": -0.22112341310150951,
+   "legs": [
+    {
+     "label": "FLA moneyline",
+     "game": "TBL @ FLA",
+     "decimal": 1.87,
+     "p_model": 0.48970192431527054,
+     "p_market": 0.525303113749605
+    },
+    {
+     "label": "BOS moneyline",
+     "game": "NYI @ BOS",
+     "decimal": 1.8,
+     "p_model": 0.5433067707379007,
+     "p_market": 0.5464704798345845
+    },
+    {
+     "label": "NJD moneyline",
+     "game": "NJD @ BUF",
+     "decimal": 1.72,
+     "p_model": 0.5056490116082508,
+     "p_market": 0.5652205157792842
+    }
+   ]
+  }
+ ],
  "track": {
   "resolved_games": 594,
   "bets": {
