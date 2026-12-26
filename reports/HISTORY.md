@@ -8,14 +8,14 @@ Every recommendation is logged **before** its game and settled afterwards; passe
 
 - Games with a logged recommendation and a result: **594** (bet on 23; passed on 96%)
 - Bets: staked $64.91 · profit $-37.43 · **ROI -57.7%** · win rate 17.4%
-- **Closing-line value**: -1.36% per $1 (95% CI -2.56% to -0.04%), beat the close on 26% of 23 bets
+- **Closing-line value**: -1.36% per $1 (95% CI -2.55% to -0.04%), beat the close on 26% of 23 bets
 - ⚠️ Far too few bets to separate skill from luck (about 6,900 would be needed to detect a true 3% ROI). Closing-line value converges much faster.
 
 ## By day
 
 | Date | Games | Bets | Staked | Profit | ROI | Pending | Links |
 |---|---|---|---|---|---|---|---|
-| 2026-12-26 | 11 | 0 | - | - | - | - | [report](daily/2026-12-26-morning.md) · [page](../site/archive/2026-12-26.html) |
+| 2026-12-26 | 11 | 0 | - | - | - | - | [report](daily/2026-12-26-late.md) · [page](../site/archive/2026-12-26.html) |
 | 2026-12-22 | 11 | 0 | - | - | - | - | [report](daily/2026-12-22-late.md) · [page](../site/archive/2026-12-22.html) |
 | 2026-12-21 | 5 | 0 | - | - | - | - | [report](daily/2026-12-21-late.md) · [page](../site/archive/2026-12-21.html) |
 | 2026-12-20 | 8 | 0 | - | - | - | - | [report](daily/2026-12-20-late.md) · [page](../site/archive/2026-12-20.html) |
@@ -103,8 +103,8 @@ Every recommendation is logged **before** its game and settled afterwards; passe
 
 | Date | Game | Pick | Price | Stake | Edge | Result | Profit | CLV |
 |---|---|---|---|---|---|---|---|---|
-| 2026-12-14 | BUF @ OTT | BUF | 2.63 | $3.00 | +4.8% | won | $+4.89 | +8.4% |
 | 2026-12-14 | FLA @ PHI | PHI | 2.20 | $3.50 | +5.1% | won | $+4.20 | +3.1% |
+| 2026-12-14 | BUF @ OTT | BUF | 2.63 | $3.00 | +4.8% | won | $+4.89 | +8.4% |
 | 2026-12-13 | TBL @ STL | TBL | 1.87 | $3.75 | +5.6% | won | $+3.26 | -3.2% |
 | 2026-12-10 | EDM @ BUF | BUF | 2.15 | $2.97 | +5.4% | lost | $-2.97 | -2.6% |
 | 2026-12-07 | NJD @ NYR | NYR | 2.36 | $2.05 | +5.7% | lost | $-2.05 | +0.2% |
