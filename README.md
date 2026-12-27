@@ -9,9 +9,9 @@ Updated automatically every day. Most days the honest answer is "no bet".
 
 <!-- PICKS:START -->
 
-### Today's picks: 2026-12-26
+### Today's picks: 2026-12-27
 
-**11 game(s) · 0 recommended bet(s)** · late run · model health **ALERT** · updated 2026-12-26 20:08 UTC
+**7 game(s) · 0 recommended bet(s)** · morning run · model health **WARN** · updated 2026-12-27 13:08 UTC
 
 | | |
 |---|---|
@@ -23,17 +23,13 @@ Updated automatically every day. Most days the honest answer is "no bet".
 
 | Game | Model: home win | Market (no-vig) | Decision |
 |---|---|---|---|
-| TBL @ FLA | 49.0% | 50.3% | no bet |
-| NYI @ BOS | 54.3% | 55.0% | no bet |
-| NJD @ BUF | 49.4% | 42.7% | no bet |
-| TOR @ MTL | 61.6% | 58.8% | no bet |
-| PIT @ CAR | 69.7% | 76.4% | no bet |
-| DET @ NSH | 52.3% | 55.6% | no bet |
-| WPG @ MIN | 66.9% | 66.0% | no bet |
-| CBJ @ WSH | 58.6% | 62.9% | no bet |
-| VAN @ CGY | 57.3% | 61.8% | no bet |
-| UTA @ LAK | 50.2% | 45.9% | no bet |
-| VGK @ SJS | 44.6% | 40.0% | no bet |
+| PHI @ CHI | 43.5% | 41.6% | no bet |
+| NYR @ STL | 51.9% | 54.5% | no bet |
+| EDM @ CBJ | 41.7% | 38.7% | no bet |
+| DAL @ MTL | 42.5% | 48.1% | no bet |
+| BOS @ NJD | 57.6% | 64.8% | no bet |
+| OTT @ NYI | 38.5% | 36.1% | no bet |
+| COL @ ANA | 42.0% | 37.8% | no bet |
 
 *No bets today is normal: the model only bets when it sees a sizeable edge over the market.*
 
