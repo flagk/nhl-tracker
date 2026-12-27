@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-27T13:06:50+00:00",
+ "generated_at": "2026-12-27T17:05:30+00:00",
  "public_safe": true,
  "date": "2026-12-27",
- "run_type": "morning",
+ "run_type": "late",
  "notes": [],
  "model": {
   "version": "20261226-175cc0",
@@ -127,10 +127,18 @@
  },
  "odds": {
   "enabled": true,
-  "captured_at": "2026-12-27T13:04:20+00:00",
+  "captured_at": "2026-12-27T17:02:51+00:00",
   "stale": false,
-  "remaining": 141,
-  "source": "live"
+  "remaining": 138,
+  "source": "live",
+  "props": {
+   "games": 2,
+   "markets": [
+    "player_points",
+    "player_shots_on_goal"
+   ],
+   "credits": 4
+  }
  },
  "policy": {
   "bankroll": 962.5701,
@@ -159,48 +167,1426 @@
    ],
    "model_side": "away",
    "odds_stale": false,
-   "odds_captured_at": "2026-12-27T13:04:20+00:00",
+   "odds_captured_at": "2026-12-27T17:02:51+00:00",
    "sides": {
     "home": {
      "team": "CHI",
      "p_model": 0.4347228434671938,
-     "p_market": 0.415696371395318,
-     "p_adj": 0.4243403876339385,
-     "edge": 0.0190264720718758,
-     "ev": -0.011286896812923275,
+     "p_market": 0.42130079916365454,
+     "p_adj": 0.427691993060339,
+     "edge": 0.013422044303539271,
+     "ev": -0.0077545761000136215,
      "kelly_full": 0.0,
      "best_book": null,
-     "best_decimal": 2.33,
+     "best_decimal": 2.32,
      "books": {},
      "fails": [
-      "edge +1.9% below the 4% minimum (starting goalie unconfirmed)"
+      "edge +1.3% below the 4% minimum (starting goalie unconfirmed)"
      ],
      "qualifies": false
     },
     "away": {
      "team": "PHI",
      "p_model": 0.5652771565328062,
-     "p_market": 0.584303628604682,
-     "p_adj": 0.5756596123660614,
-     "edge": -0.0190264720718758,
-     "ev": -0.03864844734867745,
+     "p_market": 0.5786992008363454,
+     "p_adj": 0.5723080069396609,
+     "edge": -0.013422044303539216,
+     "ev": -0.03279946827197311,
      "kelly_full": 0.0,
      "best_book": null,
-     "best_decimal": 1.67,
+     "best_decimal": 1.69,
      "books": {},
      "fails": [
-      "edge -1.9% below the 4% minimum (starting goalie unconfirmed)"
+      "edge -1.3% below the 4% minimum (starting goalie unconfirmed)"
      ],
      "qualifies": false
     }
    },
-   "alt": [],
+   "alt": [
+    {
+     "market": "totals",
+     "side": "over",
+     "label": "Over 6",
+     "point": 6.0,
+     "p_model": 0.523343322420607,
+     "p_market": 0.47735634034530405,
+     "p_push": 0.12546640420359995,
+     "edge": 0.04598698207530294,
+     "ev": 0.04998266574050686,
+     "best_decimal": 2.02,
+     "best_book": null,
+     "n_books": 6
+    },
+    {
+     "market": "totals",
+     "side": "under",
+     "label": "Under 6",
+     "point": 6.0,
+     "p_model": 0.476656677579393,
+     "p_market": 0.522643659654696,
+     "p_push": 0.12546640420359995,
+     "edge": -0.04598698207530294,
+     "ev": -0.10335688111923713,
+     "best_decimal": 1.85,
+     "best_book": null,
+     "n_books": 6
+    },
+    {
+     "market": "spreads",
+     "side": "home",
+     "label": "CHI +1.5",
+     "point": 1.5,
+     "p_model": 0.5943995838449264,
+     "p_market": 0.6509147852607706,
+     "p_push": 0.0,
+     "edge": -0.05651520141584421,
+     "ev": -0.10245662839416109,
+     "best_decimal": 1.51,
+     "best_book": null,
+     "n_books": 9
+    },
+    {
+     "market": "spreads",
+     "side": "away",
+     "label": "PHI -1.5",
+     "point": -1.5,
+     "p_model": 0.4056004161550736,
+     "p_market": 0.3490852147392294,
+     "p_push": 0.0,
+     "edge": 0.05651520141584421,
+     "ev": 0.13568116523420592,
+     "best_decimal": 2.8,
+     "best_book": null,
+     "n_books": 9
+    }
+   ],
    "goals": {
     "lam_home": 2.8006034530778687,
     "lam_away": 3.3575466717818276,
     "exp_total": 6.266914244189993
    },
-   "props": [],
+   "props": [
+    {
+     "player_id": 8481533,
+     "name": "T. Zegras",
+     "team": "PHI",
+     "opp": "CHI",
+     "point": 0.5,
+     "lam": 0.4953901367206425,
+     "p_over": 0.3906668623141185,
+     "p_over_market": 0.5270267379681437,
+     "over_price": 1.83,
+     "under_price": 2.05,
+     "ev_over": -0.2850796419651631,
+     "ev_under": 0.24913293225605693,
+     "edge_over": -0.1363598756540252,
+     "take": "under",
+     "best_side": "under",
+     "n_books": 3,
+     "n_prev": 196,
+     "history": [
+      {
+       "date": "2026-11-30",
+       "opp": "TOR",
+       "sog": 0,
+       "val": 0
+      },
+      {
+       "date": "2026-12-03",
+       "opp": "NYI",
+       "sog": 0,
+       "val": 0
+      },
+      {
+       "date": "2026-12-05",
+       "opp": "MIN",
+       "sog": 0,
+       "val": 0
+      },
+      {
+       "date": "2026-12-08",
+       "opp": "WPG",
+       "sog": 0,
+       "val": 0
+      },
+      {
+       "date": "2026-12-11",
+       "opp": "CGY",
+       "sog": 0,
+       "val": 0
+      },
+      {
+       "date": "2026-12-14",
+       "opp": "FLA",
+       "sog": 1,
+       "val": 1
+      },
+      {
+       "date": "2026-12-16",
+       "opp": "NYR",
+       "sog": 0,
+       "val": 0
+      },
+      {
+       "date": "2026-12-18",
+       "opp": "DET",
+       "sog": 1,
+       "val": 1
+      },
+      {
+       "date": "2026-12-20",
+       "opp": "BOS",
+       "sog": 1,
+       "val": 1
+      },
+      {
+       "date": "2026-12-21",
+       "opp": "CBJ",
+       "sog": 1,
+       "val": 1
+      }
+     ],
+     "avg_season": 0.5128205128205128,
+     "avg_l10": 0.4,
+     "hit_l10": 0.4,
+     "hit_l20": 0.3,
+     "stat": "points",
+     "one_sided": false,
+     "captured_at": "2026-12-27T17:03:11+00:00"
+    },
+    {
+     "player_id": 8484387,
+     "name": "M. Michkov",
+     "team": "PHI",
+     "opp": "CHI",
+     "point": 1.5,
+     "lam": 1.7122842609171114,
+     "p_over": 0.49643461047932746,
+     "p_over_market": 0.5896364169324468,
+     "over_price": 1.61,
+     "under_price": 2.27,
+     "ev_over": -0.20074027712828274,
+     "ev_under": 0.14309343421192666,
+     "edge_over": -0.09320180645311937,
+     "take": "under",
+     "best_side": "under",
+     "n_books": 3,
+     "n_prev": 197,
+     "history": [
+      {
+       "date": "2026-11-25",
+       "opp": "WSH",
+       "sog": 0,
+       "val": 0
+      },
+      {
+       "date": "2026-11-30",
+       "opp": "TOR",
+       "sog": 3,
+       "val": 3
+      },
+      {
+       "date": "2026-12-03",
+       "opp": "NYI",
+       "sog": 2,
+       "val": 2
+      },
+      {
+       "date": "2026-12-05",
+       "opp": "MIN",
+       "sog": 1,
+       "val": 1
+      },
+      {
+       "date": "2026-12-08",
+       "opp": "WPG",
+       "sog": 4,
+       "val": 4
+      },
+      {
+       "date": "2026-12-11",
+       "opp": "CGY",
+       "sog": 3,
+       "val": 3
+      },
+      {
+       "date": "2026-12-14",
+       "opp": "FLA",
+       "sog": 3,
+       "val": 3
+      },
+      {
+       "date": "2026-12-16",
+       "opp": "NYR",
+       "sog": 2,
+       "val": 2
+      },
+      {
+       "date": "2026-12-18",
+       "opp": "DET",
+       "sog": 0,
+       "val": 0
+      },
+      {
+       "date": "2026-12-20",
+       "opp": "BOS",
+       "sog": 1,
+       "val": 1
+      }
+     ],
+     "avg_season": 1.5833333333333333,
+     "avg_l10": 1.9,
+     "hit_l10": 0.6,
+     "hit_l20": 0.5,
+     "stat": "sog",
+     "one_sided": false,
+     "captured_at": "2026-12-27T17:03:01+00:00"
+    },
+    {
+     "player_id": 8478439,
+     "name": "T. Konecny",
+     "team": "PHI",
+     "opp": "CHI",
+     "point": 0.5,
+     "lam": 0.6029157457344734,
+     "p_over": 0.4527862284775097,
+     "p_over_market": 0.5417534702094884,
+     "over_price": 1.75,
+     "under_price": 2.05,
+     "ev_over": -0.207624100164358,
+     "ev_under": 0.12178823162110497,
+     "edge_over": -0.08896724173197867,
+     "take": "under",
+     "best_side": "under",
+     "n_books": 3,
+     "n_prev": 231,
+     "history": [
+      {
+       "date": "2026-11-30",
+       "opp": "TOR",
+       "sog": 1,
+       "val": 1
+      },
+      {
+       "date": "2026-12-03",
+       "opp": "NYI",
+       "sog": 0,
+       "val": 0
+      },
+      {
+       "date": "2026-12-05",
+       "opp": "MIN",
+       "sog": 1,
+       "val": 1
+      },
+      {
+       "date": "2026-12-08",
+       "opp": "WPG",
+       "sog": 0,
+       "val": 0
+      },
+      {
+       "date": "2026-12-11",
+       "opp": "CGY",
+       "sog": 0,
+       "val": 0
+      },
+      {
+       "date": "2026-12-14",
+       "opp": "FLA",
+       "sog": 0,
+       "val": 0
+      },
+      {
+       "date": "2026-12-16",
+       "opp": "NYR",
+       "sog": 0,
+       "val": 0
+      },
+      {
+       "date": "2026-12-18",
+       "opp": "DET",
+       "sog": 0,
+       "val": 0
+      },
+      {
+       "date": "2026-12-20",
+       "opp": "BOS",
+       "sog": 0,
+       "val": 0
+      },
+      {
+       "date": "2026-12-21",
+       "opp": "CBJ",
+       "sog": 2,
+       "val": 2
+      }
+     ],
+     "avg_season": 0.6551724137931034,
+     "avg_l10": 0.4,
+     "hit_l10": 0.3,
+     "hit_l20": 0.4,
+     "stat": "points",
+     "one_sided": false,
+     "captured_at": "2026-12-27T17:03:11+00:00"
+    },
+    {
+     "player_id": 8477479,
+     "name": "T. Bertuzzi",
+     "team": "CHI",
+     "opp": "PHI",
+     "point": 0.5,
+     "lam": 0.5788136909450484,
+     "p_over": 0.4394370267959956,
+     "p_over_market": 0.5065902893671158,
+     "over_price": 1.95,
+     "under_price": 2.0,
+     "ev_over": -0.14309779774780856,
+     "ev_under": 0.12112594640800878,
+     "edge_over": -0.0671532625711202,
+     "take": "under",
+     "best_side": "under",
+     "n_books": 3,
+     "n_prev": 243,
+     "history": [
+      {
+       "date": "2026-11-21",
+       "opp": "CGY",
+       "sog": 1,
+       "val": 1
+      },
+      {
+       "date": "2026-11-22",
+       "opp": "VAN",
+       "sog": 3,
+       "val": 3
+      },
+      {
+       "date": "2026-12-03",
+       "opp": "NSH",
+       "sog": 0,
+       "val": 0
+      },
+      {
+       "date": "2026-12-04",
+       "opp": "STL",
+       "sog": 0,
+       "val": 0
+      },
+      {
+       "date": "2026-12-06",
+       "opp": "EDM",
+       "sog": 0,
+       "val": 0
+      },
+      {
+       "date": "2026-12-08",
+       "opp": "PIT",
+       "sog": 1,
+       "val": 1
+      },
+      {
+       "date": "2026-12-10",
+       "opp": "WPG",
+       "sog": 0,
+       "val": 0
+      },
+      {
+       "date": "2026-12-12",
+       "opp": "UTA",
+       "sog": 0,
+       "val": 0
+      },
+      {
+       "date": "2026-12-18",
+       "opp": "OTT",
+       "sog": 1,
+       "val": 1
+      },
+      {
+       "date": "2026-12-20",
+       "opp": "OTT",
+       "sog": 0,
+       "val": 0
+      }
+     ],
+     "avg_season": 0.5161290322580645,
+     "avg_l10": 0.6,
+     "hit_l10": 0.4,
+     "hit_l20": 0.35,
+     "stat": "points",
+     "one_sided": false,
+     "captured_at": "2026-12-27T17:03:11+00:00"
+    },
+    {
+     "player_id": 8481533,
+     "name": "T. Zegras",
+     "team": "PHI",
+     "opp": "CHI",
+     "point": 1.5,
+     "lam": 1.742919769327476,
+     "p_over": 0.5051819661723708,
+     "p_over_market": 0.5762642656098761,
+     "over_price": 1.67,
+     "under_price": 2.25,
+     "ev_over": -0.15634611649214086,
+     "ev_under": 0.11334057611216575,
+     "edge_over": -0.07108229943750533,
+     "take": "under",
+     "best_side": "under",
+     "n_books": 5,
+     "n_prev": 196,
+     "history": [
+      {
+       "date": "2026-11-30",
+       "opp": "TOR",
+       "sog": 2,
+       "val": 2
+      },
+      {
+       "date": "2026-12-03",
+       "opp": "NYI",
+       "sog": 3,
+       "val": 3
+      },
+      {
+       "date": "2026-12-05",
+       "opp": "MIN",
+       "sog": 0,
+       "val": 0
+      },
+      {
+       "date": "2026-12-08",
+       "opp": "WPG",
+       "sog": 2,
+       "val": 2
+      },
+      {
+       "date": "2026-12-11",
+       "opp": "CGY",
+       "sog": 2,
+       "val": 2
+      },
+      {
+       "date": "2026-12-14",
+       "opp": "FLA",
+       "sog": 3,
+       "val": 3
+      },
+      {
+       "date": "2026-12-16",
+       "opp": "NYR",
+       "sog": 1,
+       "val": 1
+      },
+      {
+       "date": "2026-12-18",
+       "opp": "DET",
+       "sog": 2,
+       "val": 2
+      },
+      {
+       "date": "2026-12-20",
+       "opp": "BOS",
+       "sog": 3,
+       "val": 3
+      },
+      {
+       "date": "2026-12-21",
+       "opp": "CBJ",
+       "sog": 1,
+       "val": 1
+      }
+     ],
+     "avg_season": 1.8461538461538463,
+     "avg_l10": 1.9,
+     "hit_l10": 0.7,
+     "hit_l20": 0.45,
+     "stat": "sog",
+     "one_sided": false,
+     "captured_at": "2026-12-27T17:03:01+00:00"
+    },
+    {
+     "player_id": 8478439,
+     "name": "T. Konecny",
+     "team": "PHI",
+     "opp": "CHI",
+     "point": 2.5,
+     "lam": 1.897807677486787,
+     "p_over": 0.2970972930433362,
+     "p_over_market": 0.38582486369934854,
+     "over_price": 2.44,
+     "under_price": 1.57,
+     "ev_over": -0.2750826049742597,
+     "ev_under": 0.10355724992196219,
+     "edge_over": -0.08872757065601233,
+     "take": "under",
+     "best_side": "under",
+     "n_books": 4,
+     "n_prev": 231,
+     "history": [
+      {
+       "date": "2026-11-30",
+       "opp": "TOR",
+       "sog": 1,
+       "val": 1
+      },
+      {
+       "date": "2026-12-03",
+       "opp": "NYI",
+       "sog": 5,
+       "val": 5
+      },
+      {
+       "date": "2026-12-05",
+       "opp": "MIN",
+       "sog": 1,
+       "val": 1
+      },
+      {
+       "date": "2026-12-08",
+       "opp": "WPG",
+       "sog": 3,
+       "val": 3
+      },
+      {
+       "date": "2026-12-11",
+       "opp": "CGY",
+       "sog": 3,
+       "val": 3
+      },
+      {
+       "date": "2026-12-14",
+       "opp": "FLA",
+       "sog": 2,
+       "val": 2
+      },
+      {
+       "date": "2026-12-16",
+       "opp": "NYR",
+       "sog": 1,
+       "val": 1
+      },
+      {
+       "date": "2026-12-18",
+       "opp": "DET",
+       "sog": 1,
+       "val": 1
+      },
+      {
+       "date": "2026-12-20",
+       "opp": "BOS",
+       "sog": 0,
+       "val": 0
+      },
+      {
+       "date": "2026-12-21",
+       "opp": "CBJ",
+       "sog": 1,
+       "val": 1
+      }
+     ],
+     "avg_season": 2.0344827586206895,
+     "avg_l10": 1.8,
+     "hit_l10": 0.3,
+     "hit_l20": 0.35,
+     "stat": "sog",
+     "one_sided": false,
+     "captured_at": "2026-12-27T17:03:01+00:00"
+    },
+    {
+     "player_id": 8484387,
+     "name": "M. Michkov",
+     "team": "PHI",
+     "opp": "CHI",
+     "point": 0.5,
+     "lam": 0.6043162921899926,
+     "p_over": 0.45355209034787436,
+     "p_over_market": 0.5291342041046097,
+     "over_price": 1.8,
+     "under_price": 2.0,
+     "ev_over": -0.18360623737382614,
+     "ev_under": 0.09289581930425128,
+     "edge_over": -0.07558211375673529,
+     "take": "under",
+     "best_side": "under",
+     "n_books": 3,
+     "n_prev": 197,
+     "history": [
+      {
+       "date": "2026-11-25",
+       "opp": "WSH",
+       "sog": 0,
+       "val": 0
+      },
+      {
+       "date": "2026-11-30",
+       "opp": "TOR",
+       "sog": 1,
+       "val": 1
+      },
+      {
+       "date": "2026-12-03",
+       "opp": "NYI",
+       "sog": 1,
+       "val": 1
+      },
+      {
+       "date": "2026-12-05",
+       "opp": "MIN",
+       "sog": 1,
+       "val": 1
+      },
+      {
+       "date": "2026-12-08",
+       "opp": "WPG",
+       "sog": 1,
+       "val": 1
+      },
+      {
+       "date": "2026-12-11",
+       "opp": "CGY",
+       "sog": 0,
+       "val": 0
+      },
+      {
+       "date": "2026-12-14",
+       "opp": "FLA",
+       "sog": 2,
+       "val": 2
+      },
+      {
+       "date": "2026-12-16",
+       "opp": "NYR",
+       "sog": 1,
+       "val": 1
+      },
+      {
+       "date": "2026-12-18",
+       "opp": "DET",
+       "sog": 0,
+       "val": 0
+      },
+      {
+       "date": "2026-12-20",
+       "opp": "BOS",
+       "sog": 0,
+       "val": 0
+      }
+     ],
+     "avg_season": 0.75,
+     "avg_l10": 0.7,
+     "hit_l10": 0.6,
+     "hit_l20": 0.65,
+     "stat": "points",
+     "one_sided": false,
+     "captured_at": "2026-12-27T17:03:11+00:00"
+    },
+    {
+     "player_id": 8477479,
+     "name": "T. Bertuzzi",
+     "team": "CHI",
+     "opp": "PHI",
+     "point": 1.5,
+     "lam": 2.082265216451792,
+     "p_over": 0.5941393401070738,
+     "p_over_market": 0.5389629912083974,
+     "over_price": 1.83,
+     "under_price": 2.08,
+     "ev_over": 0.08727499239594505,
+     "ev_under": -0.15580982742271343,
+     "edge_over": 0.0551763488986764,
+     "take": "over",
+     "best_side": "over",
+     "n_books": 5,
+     "n_prev": 243,
+     "history": [
+      {
+       "date": "2026-11-21",
+       "opp": "CGY",
+       "sog": 1,
+       "val": 1
+      },
+      {
+       "date": "2026-11-22",
+       "opp": "VAN",
+       "sog": 4,
+       "val": 4
+      },
+      {
+       "date": "2026-12-03",
+       "opp": "NSH",
+       "sog": 2,
+       "val": 2
+      },
+      {
+       "date": "2026-12-04",
+       "opp": "STL",
+       "sog": 2,
+       "val": 2
+      },
+      {
+       "date": "2026-12-06",
+       "opp": "EDM",
+       "sog": 4,
+       "val": 4
+      },
+      {
+       "date": "2026-12-08",
+       "opp": "PIT",
+       "sog": 5,
+       "val": 5
+      },
+      {
+       "date": "2026-12-10",
+       "opp": "WPG",
+       "sog": 0,
+       "val": 0
+      },
+      {
+       "date": "2026-12-12",
+       "opp": "UTA",
+       "sog": 4,
+       "val": 4
+      },
+      {
+       "date": "2026-12-18",
+       "opp": "OTT",
+       "sog": 1,
+       "val": 1
+      },
+      {
+       "date": "2026-12-20",
+       "opp": "OTT",
+       "sog": 3,
+       "val": 3
+      }
+     ],
+     "avg_season": 1.7419354838709677,
+     "avg_l10": 2.6,
+     "hit_l10": 0.7,
+     "hit_l20": 0.5,
+     "stat": "sog",
+     "one_sided": false,
+     "captured_at": "2026-12-27T17:03:01+00:00"
+    },
+    {
+     "player_id": 8482159,
+     "name": "T. Foerster",
+     "team": "PHI",
+     "opp": "CHI",
+     "point": 1.5,
+     "lam": 1.922355081543501,
+     "p_over": 0.5540324245521863,
+     "p_over_market": 0.6052513916785752,
+     "over_price": 1.62,
+     "under_price": 2.4,
+     "ev_over": -0.10246747222545821,
+     "ev_under": 0.07032218107475297,
+     "edge_over": -0.05121896712638896,
+     "take": "under",
+     "best_side": "under",
+     "n_books": 5,
+     "n_prev": 193,
+     "history": [
+      {
+       "date": "2026-11-30",
+       "opp": "TOR",
+       "sog": 2,
+       "val": 2
+      },
+      {
+       "date": "2026-12-03",
+       "opp": "NYI",
+       "sog": 5,
+       "val": 5
+      },
+      {
+       "date": "2026-12-05",
+       "opp": "MIN",
+       "sog": 0,
+       "val": 0
+      },
+      {
+       "date": "2026-12-08",
+       "opp": "WPG",
+       "sog": 5,
+       "val": 5
+      },
+      {
+       "date": "2026-12-11",
+       "opp": "CGY",
+       "sog": 6,
+       "val": 6
+      },
+      {
+       "date": "2026-12-14",
+       "opp": "FLA",
+       "sog": 1,
+       "val": 1
+      },
+      {
+       "date": "2026-12-16",
+       "opp": "NYR",
+       "sog": 0,
+       "val": 0
+      },
+      {
+       "date": "2026-12-18",
+       "opp": "DET",
+       "sog": 2,
+       "val": 2
+      },
+      {
+       "date": "2026-12-20",
+       "opp": "BOS",
+       "sog": 1,
+       "val": 1
+      },
+      {
+       "date": "2026-12-21",
+       "opp": "CBJ",
+       "sog": 1,
+       "val": 1
+      }
+     ],
+     "avg_season": 2.0526315789473686,
+     "avg_l10": 2.3,
+     "hit_l10": 0.5,
+     "hit_l20": 0.5,
+     "stat": "sog",
+     "one_sided": false,
+     "captured_at": "2026-12-27T17:03:01+00:00"
+    },
+    {
+     "player_id": 8482159,
+     "name": "T. Foerster",
+     "team": "PHI",
+     "opp": "CHI",
+     "point": 0.5,
+     "lam": 0.5562320907511816,
+     "p_over": 0.42663461237147904,
+     "p_over_market": 0.4729046211503072,
+     "over_price": 2.0,
+     "under_price": 1.83,
+     "ev_over": -0.14673077525704192,
+     "ev_under": 0.04925865936019341,
+     "edge_over": -0.04627000877882814,
+     "take": "under",
+     "best_side": "under",
+     "n_books": 3,
+     "n_prev": 193,
+     "history": [
+      {
+       "date": "2026-11-30",
+       "opp": "TOR",
+       "sog": 1,
+       "val": 1
+      },
+      {
+       "date": "2026-12-03",
+       "opp": "NYI",
+       "sog": 0,
+       "val": 0
+      },
+      {
+       "date": "2026-12-05",
+       "opp": "MIN",
+       "sog": 0,
+       "val": 0
+      },
+      {
+       "date": "2026-12-08",
+       "opp": "WPG",
+       "sog": 0,
+       "val": 0
+      },
+      {
+       "date": "2026-12-11",
+       "opp": "CGY",
+       "sog": 3,
+       "val": 3
+      },
+      {
+       "date": "2026-12-14",
+       "opp": "FLA",
+       "sog": 0,
+       "val": 0
+      },
+      {
+       "date": "2026-12-16",
+       "opp": "NYR",
+       "sog": 0,
+       "val": 0
+      },
+      {
+       "date": "2026-12-18",
+       "opp": "DET",
+       "sog": 1,
+       "val": 1
+      },
+      {
+       "date": "2026-12-20",
+       "opp": "BOS",
+       "sog": 0,
+       "val": 0
+      },
+      {
+       "date": "2026-12-21",
+       "opp": "CBJ",
+       "sog": 0,
+       "val": 0
+      }
+     ],
+     "avg_season": 0.5,
+     "avg_l10": 0.5,
+     "hit_l10": 0.3,
+     "hit_l20": 0.4,
+     "stat": "points",
+     "one_sided": false,
+     "captured_at": "2026-12-27T17:03:11+00:00"
+    },
+    {
+     "player_id": 8474141,
+     "name": "P. Kane",
+     "team": "CHI",
+     "opp": "PHI",
+     "point": 0.5,
+     "lam": 0.7877837854701696,
+     "p_over": 0.5451482719106308,
+     "p_over_market": 0.5813576750391134,
+     "over_price": 1.65,
+     "under_price": 2.25,
+     "ev_over": -0.1005053513474593,
+     "ev_under": 0.02341638820108083,
+     "edge_over": -0.03620940312848264,
+     "take": "under",
+     "best_side": "under",
+     "n_books": 2,
+     "n_prev": 202,
+     "history": [
+      {
+       "date": "2026-10-29",
+       "opp": "DET",
+       "sog": 0,
+       "val": 0
+      },
+      {
+       "date": "2026-10-31",
+       "opp": "BOS",
+       "sog": 1,
+       "val": 1
+      },
+      {
+       "date": "2026-11-02",
+       "opp": "COL",
+       "sog": 0,
+       "val": 0
+      },
+      {
+       "date": "2026-11-12",
+       "opp": "BUF",
+       "sog": 0,
+       "val": 0
+      },
+      {
+       "date": "2026-11-14",
+       "opp": "WPG",
+       "sog": 1,
+       "val": 1
+      },
+      {
+       "date": "2026-11-17",
+       "opp": "TOR",
+       "sog": 1,
+       "val": 1
+      },
+      {
+       "date": "2026-11-19",
+       "opp": "CBJ",
+       "sog": 1,
+       "val": 1
+      },
+      {
+       "date": "2026-11-21",
+       "opp": "CGY",
+       "sog": 3,
+       "val": 3
+      },
+      {
+       "date": "2026-11-22",
+       "opp": "VAN",
+       "sog": 2,
+       "val": 2
+      },
+      {
+       "date": "2026-11-25",
+       "opp": "SEA",
+       "sog": 1,
+       "val": 1
+      }
+     ],
+     "avg_season": 0.8095238095238095,
+     "avg_l10": 1.0,
+     "hit_l10": 0.7,
+     "hit_l20": 0.65,
+     "stat": "points",
+     "one_sided": false,
+     "captured_at": "2026-12-27T17:03:11+00:00"
+    },
+    {
+     "player_id": 8482142,
+     "name": "J. Drysdale",
+     "team": "PHI",
+     "opp": "CHI",
+     "point": 1.5,
+     "lam": 1.4097734067851126,
+     "p_over": 0.403919216509945,
+     "p_over_market": 0.44784227336693894,
+     "over_price": 2.1,
+     "under_price": 1.71,
+     "ev_over": -0.15176964532911547,
+     "ev_under": 0.01929813976799405,
+     "edge_over": -0.043923056856993936,
+     "take": "under",
+     "best_side": "under",
+     "n_books": 3,
+     "n_prev": 218,
+     "history": [
+      {
+       "date": "2026-11-30",
+       "opp": "TOR",
+       "sog": 2,
+       "val": 2
+      },
+      {
+       "date": "2026-12-03",
+       "opp": "NYI",
+       "sog": 2,
+       "val": 2
+      },
+      {
+       "date": "2026-12-05",
+       "opp": "MIN",
+       "sog": 1,
+       "val": 1
+      },
+      {
+       "date": "2026-12-08",
+       "opp": "WPG",
+       "sog": 2,
+       "val": 2
+      },
+      {
+       "date": "2026-12-11",
+       "opp": "CGY",
+       "sog": 1,
+       "val": 1
+      },
+      {
+       "date": "2026-12-14",
+       "opp": "FLA",
+       "sog": 1,
+       "val": 1
+      },
+      {
+       "date": "2026-12-16",
+       "opp": "NYR",
+       "sog": 2,
+       "val": 2
+      },
+      {
+       "date": "2026-12-18",
+       "opp": "DET",
+       "sog": 1,
+       "val": 1
+      },
+      {
+       "date": "2026-12-20",
+       "opp": "BOS",
+       "sog": 1,
+       "val": 1
+      },
+      {
+       "date": "2026-12-21",
+       "opp": "CBJ",
+       "sog": 2,
+       "val": 2
+      }
+     ],
+     "avg_season": 1.3333333333333333,
+     "avg_l10": 1.5,
+     "hit_l10": 0.5,
+     "hit_l20": 0.45,
+     "stat": "sog",
+     "one_sided": false,
+     "captured_at": "2026-12-27T17:03:01+00:00"
+    },
+    {
+     "player_id": 8483506,
+     "name": "S. Rinzel",
+     "team": "CHI",
+     "opp": "PHI",
+     "point": 0.5,
+     "lam": 0.539304385757637,
+     "p_over": 0.4168462386193781,
+     "p_over_market": 0.44175067372046656,
+     "over_price": 2.2,
+     "under_price": 1.74,
+     "ev_over": -0.08293827503736817,
+     "ev_under": 0.014687544802282126,
+     "edge_over": -0.024904435101088473,
+     "take": "under",
+     "best_side": "under",
+     "n_books": 3,
+     "n_prev": 98,
+     "history": [
+      {
+       "date": "2026-11-29",
+       "opp": "MIN",
+       "sog": 1,
+       "val": 1
+      },
+      {
+       "date": "2026-11-30",
+       "opp": "WPG",
+       "sog": 0,
+       "val": 0
+      },
+      {
+       "date": "2026-12-03",
+       "opp": "NSH",
+       "sog": 0,
+       "val": 0
+      },
+      {
+       "date": "2026-12-04",
+       "opp": "STL",
+       "sog": 0,
+       "val": 0
+      },
+      {
+       "date": "2026-12-06",
+       "opp": "EDM",
+       "sog": 0,
+       "val": 0
+      },
+      {
+       "date": "2026-12-08",
+       "opp": "PIT",
+       "sog": 1,
+       "val": 1
+      },
+      {
+       "date": "2026-12-10",
+       "opp": "WPG",
+       "sog": 0,
+       "val": 0
+      },
+      {
+       "date": "2026-12-12",
+       "opp": "UTA",
+       "sog": 0,
+       "val": 0
+      },
+      {
+       "date": "2026-12-18",
+       "opp": "OTT",
+       "sog": 1,
+       "val": 1
+      },
+      {
+       "date": "2026-12-20",
+       "opp": "OTT",
+       "sog": 1,
+       "val": 1
+      }
+     ],
+     "avg_season": 0.6470588235294118,
+     "avg_l10": 0.4,
+     "hit_l10": 0.4,
+     "hit_l20": 0.55,
+     "stat": "points",
+     "one_sided": false,
+     "captured_at": "2026-12-27T17:03:11+00:00"
+    },
+    {
+     "player_id": 8474141,
+     "name": "P. Kane",
+     "team": "CHI",
+     "opp": "PHI",
+     "point": 2.5,
+     "lam": 2.2132435660742584,
+     "p_over": 0.375815418909744,
+     "p_over_market": 0.4031698051534569,
+     "over_price": 2.35,
+     "under_price": 1.62,
+     "ev_over": -0.11683376556210157,
+     "ev_under": 0.011179021366214736,
+     "edge_over": -0.02735438624371289,
+     "take": "under",
+     "best_side": "under",
+     "n_books": 4,
+     "n_prev": 202,
+     "history": [
+      {
+       "date": "2026-10-29",
+       "opp": "DET",
+       "sog": 1,
+       "val": 1
+      },
+      {
+       "date": "2026-10-31",
+       "opp": "BOS",
+       "sog": 2,
+       "val": 2
+      },
+      {
+       "date": "2026-11-02",
+       "opp": "COL",
+       "sog": 0,
+       "val": 0
+      },
+      {
+       "date": "2026-11-12",
+       "opp": "BUF",
+       "sog": 4,
+       "val": 4
+      },
+      {
+       "date": "2026-11-14",
+       "opp": "WPG",
+       "sog": 3,
+       "val": 3
+      },
+      {
+       "date": "2026-11-17",
+       "opp": "TOR",
+       "sog": 2,
+       "val": 2
+      },
+      {
+       "date": "2026-11-19",
+       "opp": "CBJ",
+       "sog": 2,
+       "val": 2
+      },
+      {
+       "date": "2026-11-21",
+       "opp": "CGY",
+       "sog": 7,
+       "val": 7
+      },
+      {
+       "date": "2026-11-22",
+       "opp": "VAN",
+       "sog": 3,
+       "val": 3
+      },
+      {
+       "date": "2026-11-25",
+       "opp": "SEA",
+       "sog": 1,
+       "val": 1
+      }
+     ],
+     "avg_season": 2.0476190476190474,
+     "avg_l10": 2.5,
+     "hit_l10": 0.4,
+     "hit_l20": 0.35,
+     "stat": "sog",
+     "one_sided": false,
+     "captured_at": "2026-12-27T17:03:01+00:00"
+    },
+    {
+     "player_id": 8482142,
+     "name": "J. Drysdale",
+     "team": "PHI",
+     "opp": "CHI",
+     "point": 0.5,
+     "lam": 0.5190294781180692,
+     "p_over": 0.404902176744907,
+     "p_over_market": 0.44030745295269974,
+     "over_price": 2.12,
+     "under_price": 1.69,
+     "ev_over": -0.14160738530079708,
+     "ev_under": 0.005715321301107079,
+     "edge_over": -0.03540527620779271,
+     "take": "under",
+     "best_side": "under",
+     "n_books": 3,
+     "n_prev": 218,
+     "history": [
+      {
+       "date": "2026-11-30",
+       "opp": "TOR",
+       "sog": 1,
+       "val": 1
+      },
+      {
+       "date": "2026-12-03",
+       "opp": "NYI",
+       "sog": 1,
+       "val": 1
+      },
+      {
+       "date": "2026-12-05",
+       "opp": "MIN",
+       "sog": 0,
+       "val": 0
+      },
+      {
+       "date": "2026-12-08",
+       "opp": "WPG",
+       "sog": 0,
+       "val": 0
+      },
+      {
+       "date": "2026-12-11",
+       "opp": "CGY",
+       "sog": 1,
+       "val": 1
+      },
+      {
+       "date": "2026-12-14",
+       "opp": "FLA",
+       "sog": 1,
+       "val": 1
+      },
+      {
+       "date": "2026-12-16",
+       "opp": "NYR",
+       "sog": 0,
+       "val": 0
+      },
+      {
+       "date": "2026-12-18",
+       "opp": "DET",
+       "sog": 1,
+       "val": 1
+      },
+      {
+       "date": "2026-12-20",
+       "opp": "BOS",
+       "sog": 1,
+       "val": 1
+      },
+      {
+       "date": "2026-12-21",
+       "opp": "CBJ",
+       "sog": 0,
+       "val": 0
+      }
+     ],
+     "avg_season": 0.5641025641025641,
+     "avg_l10": 0.6,
+     "hit_l10": 0.6,
+     "hit_l20": 0.5,
+     "stat": "points",
+     "one_sided": false,
+     "captured_at": "2026-12-27T17:03:11+00:00"
+    }
+   ],
    "stats": [
     {
      "key": "elo",
@@ -558,48 +1944,1426 @@
    ],
    "model_side": "home",
    "odds_stale": false,
-   "odds_captured_at": "2026-12-27T13:04:20+00:00",
+   "odds_captured_at": "2026-12-27T17:02:51+00:00",
    "sides": {
     "home": {
      "team": "STL",
      "p_model": 0.5187646085867589,
-     "p_market": 0.5450979631095278,
-     "p_adj": 0.5340578701413229,
-     "edge": -0.02633335452276897,
-     "ev": -0.0386958337456188,
+     "p_market": 0.5561055231381831,
+     "p_adj": 0.5426475699926663,
+     "edge": -0.03734091455142419,
+     "ev": -0.05036675251283401,
      "kelly_full": 0.0,
      "best_book": null,
-     "best_decimal": 1.8,
+     "best_decimal": 1.75,
      "books": {},
      "fails": [
-      "edge -2.6% below the 4% minimum (starting goalie unconfirmed)"
+      "edge -3.7% below the 4% minimum (starting goalie unconfirmed)"
      ],
      "qualifies": false
     },
     "away": {
      "team": "NYR",
      "p_model": 0.4812353914132411,
-     "p_market": 0.45490203689047215,
-     "p_adj": 0.46594212985867717,
-     "edge": 0.02633335452276897,
-     "ev": 0.0017755791961558964,
-     "kelly_full": 0.0015439819097007796,
+     "p_market": 0.44389447686181693,
+     "p_adj": 0.4573524300073338,
+     "edge": 0.03734091455142419,
+     "ev": 0.006175346016134342,
+     "kelly_full": 0.005146121680111951,
      "best_book": null,
-     "best_decimal": 2.15,
+     "best_decimal": 2.2,
      "books": {},
      "fails": [
-      "edge +2.6% below the 4% minimum (starting goalie unconfirmed)"
+      "edge +3.7% below the 4% minimum (starting goalie unconfirmed)"
      ],
      "qualifies": false
     }
    },
-   "alt": [],
+   "alt": [
+    {
+     "market": "totals",
+     "side": "over",
+     "label": "Over 6.5",
+     "point": 6.5,
+     "p_model": 0.44790579877404196,
+     "p_market": 0.48581582899768694,
+     "p_push": 0.0,
+     "edge": -0.037910030223644975,
+     "ev": -0.10418840245191602,
+     "best_decimal": 2.0,
+     "best_book": null,
+     "n_books": 9
+    },
+    {
+     "market": "totals",
+     "side": "under",
+     "label": "Under 6.5",
+     "point": 6.5,
+     "p_model": 0.552094201225958,
+     "p_market": 0.5141841710023131,
+     "p_push": 0.0,
+     "edge": 0.03791003022364492,
+     "ev": 0.054499924341579686,
+     "best_decimal": 1.91,
+     "best_book": null,
+     "n_books": 9
+    },
+    {
+     "market": "spreads",
+     "side": "home",
+     "label": "STL -1.5",
+     "point": -1.5,
+     "p_model": 0.3002993120746468,
+     "p_market": 0.33334795945233076,
+     "p_push": 0.0,
+     "edge": -0.03304864737768398,
+     "ev": -0.1351379812250173,
+     "best_decimal": 2.88,
+     "best_book": null,
+     "n_books": 9
+    },
+    {
+     "market": "spreads",
+     "side": "away",
+     "label": "NYR +1.5",
+     "point": 1.5,
+     "p_model": 0.6997006879253532,
+     "p_market": 0.6666520405476692,
+     "p_push": 0.0,
+     "edge": 0.03304864737768398,
+     "ev": 0.03555701812952278,
+     "best_decimal": 1.48,
+     "best_book": null,
+     "n_books": 9
+    }
+   ],
    "goals": {
     "lam_home": 3.0826535959173507,
     "lam_away": 3.012926355456796,
     "exp_total": 6.208836050593104
    },
-   "props": [],
+   "props": [
+    {
+     "player_id": 8482077,
+     "name": "D. Holloway",
+     "team": "STL",
+     "opp": "NYR",
+     "point": 2.5,
+     "lam": 2.708347483186829,
+     "p_over": 0.4914434711087501,
+     "p_over_market": 0.3888684938008028,
+     "over_price": 2.42,
+     "under_price": 1.57,
+     "ev_over": 0.18929320008317518,
+     "ev_under": -0.2015662496407376,
+     "edge_over": 0.10257497730794729,
+     "take": "over",
+     "best_side": "over",
+     "n_books": 4,
+     "n_prev": 199,
+     "history": [
+      {
+       "date": "2026-12-06",
+       "opp": "NSH",
+       "sog": 1,
+       "val": 1
+      },
+      {
+       "date": "2026-12-08",
+       "opp": "COL",
+       "sog": 1,
+       "val": 1
+      },
+      {
+       "date": "2026-12-10",
+       "opp": "UTA",
+       "sog": 3,
+       "val": 3
+      },
+      {
+       "date": "2026-12-12",
+       "opp": "DAL",
+       "sog": 2,
+       "val": 2
+      },
+      {
+       "date": "2026-12-13",
+       "opp": "TBL",
+       "sog": 1,
+       "val": 1
+      },
+      {
+       "date": "2026-12-15",
+       "opp": "WPG",
+       "sog": 6,
+       "val": 6
+      },
+      {
+       "date": "2026-12-17",
+       "opp": "BOS",
+       "sog": 1,
+       "val": 1
+      },
+      {
+       "date": "2026-12-19",
+       "opp": "WSH",
+       "sog": 1,
+       "val": 1
+      },
+      {
+       "date": "2026-12-21",
+       "opp": "FLA",
+       "sog": 4,
+       "val": 4
+      },
+      {
+       "date": "2026-12-22",
+       "opp": "TBL",
+       "sog": 7,
+       "val": 7
+      }
+     ],
+     "avg_season": 2.4871794871794872,
+     "avg_l10": 2.7,
+     "hit_l10": 0.4,
+     "hit_l20": 0.4,
+     "stat": "sog",
+     "one_sided": false,
+     "captured_at": "2026-12-27T17:03:21+00:00"
+    },
+    {
+     "player_id": 8482157,
+     "name": "W. Cuylle",
+     "team": "NYR",
+     "opp": "STL",
+     "point": 0.5,
+     "lam": 0.6707457121924253,
+     "p_over": 0.4886728672970805,
+     "p_over_market": 0.39121165843298994,
+     "over_price": 2.39,
+     "under_price": 1.57,
+     "ev_over": 0.16792815284002238,
+     "ev_under": -0.19721640165641635,
+     "edge_over": 0.09746120886409054,
+     "take": "over",
+     "best_side": "over",
+     "n_books": 3,
+     "n_prev": 252,
+     "history": [
+      {
+       "date": "2026-12-05",
+       "opp": "COL",
+       "sog": 2,
+       "val": 2
+      },
+      {
+       "date": "2026-12-07",
+       "opp": "NJD",
+       "sog": 0,
+       "val": 0
+      },
+      {
+       "date": "2026-12-08",
+       "opp": "CAR",
+       "sog": 0,
+       "val": 0
+      },
+      {
+       "date": "2026-12-11",
+       "opp": "DET",
+       "sog": 3,
+       "val": 3
+      },
+      {
+       "date": "2026-12-13",
+       "opp": "CBJ",
+       "sog": 1,
+       "val": 1
+      },
+      {
+       "date": "2026-12-15",
+       "opp": "NJD",
+       "sog": 1,
+       "val": 1
+      },
+      {
+       "date": "2026-12-16",
+       "opp": "PHI",
+       "sog": 0,
+       "val": 0
+      },
+      {
+       "date": "2026-12-18",
+       "opp": "NSH",
+       "sog": 0,
+       "val": 0
+      },
+      {
+       "date": "2026-12-20",
+       "opp": "NYI",
+       "sog": 1,
+       "val": 1
+      },
+      {
+       "date": "2026-12-22",
+       "opp": "NJD",
+       "sog": 0,
+       "val": 0
+      }
+     ],
+     "avg_season": 0.5945945945945946,
+     "avg_l10": 0.8,
+     "hit_l10": 0.5,
+     "hit_l20": 0.35,
+     "stat": "points",
+     "one_sided": false,
+     "captured_at": "2026-12-27T17:03:31+00:00"
+    },
+    {
+     "player_id": 8479323,
+     "name": "A. Fox",
+     "team": "NYR",
+     "opp": "STL",
+     "point": 1.5,
+     "lam": 1.45952061021861,
+     "p_over": 0.41986801429750853,
+     "p_over_market": 0.5217902745431973,
+     "over_price": 1.83,
+     "under_price": 2.0,
+     "ev_over": -0.23164153383555935,
+     "ev_under": 0.16026397140498294,
+     "edge_over": -0.10192226024568873,
+     "take": "under",
+     "best_side": "under",
+     "n_books": 4,
+     "n_prev": 217,
+     "history": [
+      {
+       "date": "2026-12-03",
+       "opp": "SJS",
+       "sog": 0,
+       "val": 0
+      },
+      {
+       "date": "2026-12-07",
+       "opp": "NJD",
+       "sog": 2,
+       "val": 2
+      },
+      {
+       "date": "2026-12-08",
+       "opp": "CAR",
+       "sog": 0,
+       "val": 0
+      },
+      {
+       "date": "2026-12-11",
+       "opp": "DET",
+       "sog": 1,
+       "val": 1
+      },
+      {
+       "date": "2026-12-13",
+       "opp": "CBJ",
+       "sog": 3,
+       "val": 3
+      },
+      {
+       "date": "2026-12-15",
+       "opp": "NJD",
+       "sog": 1,
+       "val": 1
+      },
+      {
+       "date": "2026-12-16",
+       "opp": "PHI",
+       "sog": 1,
+       "val": 1
+      },
+      {
+       "date": "2026-12-18",
+       "opp": "NSH",
+       "sog": 2,
+       "val": 2
+      },
+      {
+       "date": "2026-12-20",
+       "opp": "NYI",
+       "sog": 1,
+       "val": 1
+      },
+      {
+       "date": "2026-12-22",
+       "opp": "NJD",
+       "sog": 0,
+       "val": 0
+      }
+     ],
+     "avg_season": 1.4444444444444444,
+     "avg_l10": 1.1,
+     "hit_l10": 0.3,
+     "hit_l20": 0.5,
+     "stat": "sog",
+     "one_sided": false,
+     "captured_at": "2026-12-27T17:03:21+00:00"
+    },
+    {
+     "player_id": 8482157,
+     "name": "W. Cuylle",
+     "team": "NYR",
+     "opp": "STL",
+     "point": 1.5,
+     "lam": 2.349187837101012,
+     "p_over": 0.654101357010082,
+     "p_over_market": 0.538966158506357,
+     "over_price": 1.77,
+     "under_price": 2.05,
+     "ev_over": 0.15775940190784504,
+     "ev_under": -0.29090778187066807,
+     "edge_over": 0.115135198503725,
+     "take": "over",
+     "best_side": "over",
+     "n_books": 4,
+     "n_prev": 252,
+     "history": [
+      {
+       "date": "2026-12-05",
+       "opp": "COL",
+       "sog": 4,
+       "val": 4
+      },
+      {
+       "date": "2026-12-07",
+       "opp": "NJD",
+       "sog": 3,
+       "val": 3
+      },
+      {
+       "date": "2026-12-08",
+       "opp": "CAR",
+       "sog": 0,
+       "val": 0
+      },
+      {
+       "date": "2026-12-11",
+       "opp": "DET",
+       "sog": 2,
+       "val": 2
+      },
+      {
+       "date": "2026-12-13",
+       "opp": "CBJ",
+       "sog": 5,
+       "val": 5
+      },
+      {
+       "date": "2026-12-15",
+       "opp": "NJD",
+       "sog": 3,
+       "val": 3
+      },
+      {
+       "date": "2026-12-16",
+       "opp": "PHI",
+       "sog": 2,
+       "val": 2
+      },
+      {
+       "date": "2026-12-18",
+       "opp": "NSH",
+       "sog": 5,
+       "val": 5
+      },
+      {
+       "date": "2026-12-20",
+       "opp": "NYI",
+       "sog": 2,
+       "val": 2
+      },
+      {
+       "date": "2026-12-22",
+       "opp": "NJD",
+       "sog": 0,
+       "val": 0
+      }
+     ],
+     "avg_season": 2.2432432432432434,
+     "avg_l10": 2.6,
+     "hit_l10": 0.8,
+     "hit_l20": 0.7,
+     "stat": "sog",
+     "one_sided": false,
+     "captured_at": "2026-12-27T17:03:21+00:00"
+    },
+    {
+     "player_id": 8476459,
+     "name": "M. Zibanejad",
+     "team": "NYR",
+     "opp": "STL",
+     "point": 2.5,
+     "lam": 2.6587478006568888,
+     "p_over": 0.4804644656556003,
+     "p_over_market": 0.39274386637319275,
+     "over_price": 2.4,
+     "under_price": 1.57,
+     "ev_over": 0.15311471757344064,
+     "ev_under": -0.18432921107929245,
+     "edge_over": 0.08772059928240755,
+     "take": "over",
+     "best_side": "over",
+     "n_books": 4,
+     "n_prev": 250,
+     "history": [
+      {
+       "date": "2026-12-03",
+       "opp": "SJS",
+       "sog": 2,
+       "val": 2
+      },
+      {
+       "date": "2026-12-05",
+       "opp": "COL",
+       "sog": 1,
+       "val": 1
+      },
+      {
+       "date": "2026-12-07",
+       "opp": "NJD",
+       "sog": 0,
+       "val": 0
+      },
+      {
+       "date": "2026-12-11",
+       "opp": "DET",
+       "sog": 1,
+       "val": 1
+      },
+      {
+       "date": "2026-12-13",
+       "opp": "CBJ",
+       "sog": 3,
+       "val": 3
+      },
+      {
+       "date": "2026-12-15",
+       "opp": "NJD",
+       "sog": 5,
+       "val": 5
+      },
+      {
+       "date": "2026-12-16",
+       "opp": "PHI",
+       "sog": 4,
+       "val": 4
+      },
+      {
+       "date": "2026-12-18",
+       "opp": "NSH",
+       "sog": 2,
+       "val": 2
+      },
+      {
+       "date": "2026-12-20",
+       "opp": "NYI",
+       "sog": 4,
+       "val": 4
+      },
+      {
+       "date": "2026-12-22",
+       "opp": "NJD",
+       "sog": 3,
+       "val": 3
+      }
+     ],
+     "avg_season": 2.0555555555555554,
+     "avg_l10": 2.5,
+     "hit_l10": 0.5,
+     "hit_l20": 0.4,
+     "stat": "sog",
+     "one_sided": false,
+     "captured_at": "2026-12-27T17:03:21+00:00"
+    },
+    {
+     "player_id": 8476468,
+     "name": "J. Miller",
+     "team": "NYR",
+     "opp": "STL",
+     "point": 1.5,
+     "lam": 2.536131983055999,
+     "p_over": 0.6911799313719302,
+     "p_over_market": 0.5846306714013063,
+     "over_price": 1.65,
+     "under_price": 2.3,
+     "ev_over": 0.14044688676368489,
+     "ev_under": -0.28971384215543966,
+     "edge_over": 0.10654925997062392,
+     "take": "over",
+     "best_side": "over",
+     "n_books": 4,
+     "n_prev": 225,
+     "history": [
+      {
+       "date": "2026-12-05",
+       "opp": "COL",
+       "sog": 3,
+       "val": 3
+      },
+      {
+       "date": "2026-12-07",
+       "opp": "NJD",
+       "sog": 1,
+       "val": 1
+      },
+      {
+       "date": "2026-12-08",
+       "opp": "CAR",
+       "sog": 2,
+       "val": 2
+      },
+      {
+       "date": "2026-12-11",
+       "opp": "DET",
+       "sog": 0,
+       "val": 0
+      },
+      {
+       "date": "2026-12-13",
+       "opp": "CBJ",
+       "sog": 3,
+       "val": 3
+      },
+      {
+       "date": "2026-12-15",
+       "opp": "NJD",
+       "sog": 2,
+       "val": 2
+      },
+      {
+       "date": "2026-12-16",
+       "opp": "PHI",
+       "sog": 3,
+       "val": 3
+      },
+      {
+       "date": "2026-12-18",
+       "opp": "NSH",
+       "sog": 1,
+       "val": 1
+      },
+      {
+       "date": "2026-12-20",
+       "opp": "NYI",
+       "sog": 3,
+       "val": 3
+      },
+      {
+       "date": "2026-12-22",
+       "opp": "NJD",
+       "sog": 3,
+       "val": 3
+      }
+     ],
+     "avg_season": 2.054054054054054,
+     "avg_l10": 2.1,
+     "hit_l10": 0.7,
+     "hit_l20": 0.75,
+     "stat": "sog",
+     "one_sided": false,
+     "captured_at": "2026-12-27T17:03:21+00:00"
+    },
+    {
+     "player_id": 8475765,
+     "name": "V. Tarasenko",
+     "team": "NYR",
+     "opp": "STL",
+     "point": 0.5,
+     "lam": 0.57378077673504,
+     "p_over": 0.4366086499237595,
+     "p_over_market": 0.37202581930195383,
+     "over_price": 2.6,
+     "under_price": 1.57,
+     "ev_over": 0.13518248980177472,
+     "ev_under": -0.11547558038030231,
+     "edge_over": 0.06458283062180564,
+     "take": "over",
+     "best_side": "over",
+     "n_books": 3,
+     "n_prev": 214,
+     "history": [
+      {
+       "date": "2026-04-14",
+       "opp": "ANA",
+       "sog": 1,
+       "val": 1
+      },
+      {
+       "date": "2026-12-07",
+       "opp": "NJD",
+       "sog": 0,
+       "val": 0
+      },
+      {
+       "date": "2026-12-08",
+       "opp": "CAR",
+       "sog": 0,
+       "val": 0
+      },
+      {
+       "date": "2026-12-11",
+       "opp": "DET",
+       "sog": 2,
+       "val": 2
+      },
+      {
+       "date": "2026-12-13",
+       "opp": "CBJ",
+       "sog": 1,
+       "val": 1
+      },
+      {
+       "date": "2026-12-15",
+       "opp": "NJD",
+       "sog": 1,
+       "val": 1
+      },
+      {
+       "date": "2026-12-16",
+       "opp": "PHI",
+       "sog": 0,
+       "val": 0
+      },
+      {
+       "date": "2026-12-18",
+       "opp": "NSH",
+       "sog": 0,
+       "val": 0
+      },
+      {
+       "date": "2026-12-20",
+       "opp": "NYI",
+       "sog": 0,
+       "val": 0
+      },
+      {
+       "date": "2026-12-22",
+       "opp": "NJD",
+       "sog": 1,
+       "val": 1
+      }
+     ],
+     "avg_season": 0.5555555555555556,
+     "avg_l10": 0.6,
+     "hit_l10": 0.5,
+     "hit_l20": 0.5,
+     "stat": "points",
+     "one_sided": false,
+     "captured_at": "2026-12-27T17:03:31+00:00"
+    },
+    {
+     "player_id": 8481789,
+     "name": "T. Kartye",
+     "team": "NYR",
+     "opp": "STL",
+     "point": 0.5,
+     "lam": 0.5590397353457114,
+     "p_over": 0.42824216083436106,
+     "p_over_market": 0.3641500844738341,
+     "over_price": 2.65,
+     "under_price": 1.54,
+     "ev_over": 0.13484172621105683,
+     "ev_under": -0.11949292768491604,
+     "edge_over": 0.06409207636052694,
+     "take": "over",
+     "best_side": "over",
+     "n_books": 3,
+     "n_prev": 209,
+     "history": [
+      {
+       "date": "2026-12-05",
+       "opp": "COL",
+       "sog": 0,
+       "val": 0
+      },
+      {
+       "date": "2026-12-07",
+       "opp": "NJD",
+       "sog": 1,
+       "val": 1
+      },
+      {
+       "date": "2026-12-08",
+       "opp": "CAR",
+       "sog": 0,
+       "val": 0
+      },
+      {
+       "date": "2026-12-11",
+       "opp": "DET",
+       "sog": 0,
+       "val": 0
+      },
+      {
+       "date": "2026-12-13",
+       "opp": "CBJ",
+       "sog": 0,
+       "val": 0
+      },
+      {
+       "date": "2026-12-15",
+       "opp": "NJD",
+       "sog": 1,
+       "val": 1
+      },
+      {
+       "date": "2026-12-16",
+       "opp": "PHI",
+       "sog": 0,
+       "val": 0
+      },
+      {
+       "date": "2026-12-18",
+       "opp": "NSH",
+       "sog": 0,
+       "val": 0
+      },
+      {
+       "date": "2026-12-20",
+       "opp": "NYI",
+       "sog": 0,
+       "val": 0
+      },
+      {
+       "date": "2026-12-22",
+       "opp": "NJD",
+       "sog": 1,
+       "val": 1
+      }
+     ],
+     "avg_season": 0.5135135135135135,
+     "avg_l10": 0.3,
+     "hit_l10": 0.3,
+     "hit_l20": 0.25,
+     "stat": "points",
+     "one_sided": false,
+     "captured_at": "2026-12-27T17:03:31+00:00"
+    },
+    {
+     "player_id": 8482109,
+     "name": "A. Lafreni\u00e8re",
+     "team": "NYR",
+     "opp": "STL",
+     "point": 0.5,
+     "lam": 1.0345277492299736,
+     "p_over": 0.6446058235254526,
+     "p_over_market": 0.5615293297099787,
+     "over_price": 1.71,
+     "under_price": 2.15,
+     "ev_over": 0.10227595822852398,
+     "ev_under": -0.23590252057972316,
+     "edge_over": 0.08307649381547388,
+     "take": "over",
+     "best_side": "over",
+     "n_books": 3,
+     "n_prev": 253,
+     "history": [
+      {
+       "date": "2026-12-05",
+       "opp": "COL",
+       "sog": 0,
+       "val": 0
+      },
+      {
+       "date": "2026-12-07",
+       "opp": "NJD",
+       "sog": 0,
+       "val": 0
+      },
+      {
+       "date": "2026-12-08",
+       "opp": "CAR",
+       "sog": 0,
+       "val": 0
+      },
+      {
+       "date": "2026-12-11",
+       "opp": "DET",
+       "sog": 2,
+       "val": 2
+      },
+      {
+       "date": "2026-12-13",
+       "opp": "CBJ",
+       "sog": 1,
+       "val": 1
+      },
+      {
+       "date": "2026-12-15",
+       "opp": "NJD",
+       "sog": 2,
+       "val": 2
+      },
+      {
+       "date": "2026-12-16",
+       "opp": "PHI",
+       "sog": 2,
+       "val": 2
+      },
+      {
+       "date": "2026-12-18",
+       "opp": "NSH",
+       "sog": 1,
+       "val": 1
+      },
+      {
+       "date": "2026-12-20",
+       "opp": "NYI",
+       "sog": 2,
+       "val": 2
+      },
+      {
+       "date": "2026-12-22",
+       "opp": "NJD",
+       "sog": 1,
+       "val": 1
+      }
+     ],
+     "avg_season": 1.027027027027027,
+     "avg_l10": 1.1,
+     "hit_l10": 0.7,
+     "hit_l20": 0.5,
+     "stat": "points",
+     "one_sided": false,
+     "captured_at": "2026-12-27T17:03:31+00:00"
+    },
+    {
+     "player_id": 8482745,
+     "name": "M. McTavish",
+     "team": "STL",
+     "opp": "NYR",
+     "point": 0.5,
+     "lam": 0.5075970970339979,
+     "p_over": 0.39805975357741097,
+     "p_over_market": 0.48808554964570877,
+     "over_price": 1.95,
+     "under_price": 1.83,
+     "ev_over": -0.22378348052404862,
+     "ev_under": 0.10155065095333798,
+     "edge_over": -0.0900257960682978,
+     "take": "under",
+     "best_side": "under",
+     "n_books": 3,
+     "n_prev": 229,
+     "history": [
+      {
+       "date": "2026-12-06",
+       "opp": "NSH",
+       "sog": 1,
+       "val": 1
+      },
+      {
+       "date": "2026-12-08",
+       "opp": "COL",
+       "sog": 0,
+       "val": 0
+      },
+      {
+       "date": "2026-12-10",
+       "opp": "UTA",
+       "sog": 0,
+       "val": 0
+      },
+      {
+       "date": "2026-12-12",
+       "opp": "DAL",
+       "sog": 1,
+       "val": 1
+      },
+      {
+       "date": "2026-12-13",
+       "opp": "TBL",
+       "sog": 0,
+       "val": 0
+      },
+      {
+       "date": "2026-12-15",
+       "opp": "WPG",
+       "sog": 0,
+       "val": 0
+      },
+      {
+       "date": "2026-12-17",
+       "opp": "BOS",
+       "sog": 2,
+       "val": 2
+      },
+      {
+       "date": "2026-12-19",
+       "opp": "WSH",
+       "sog": 1,
+       "val": 1
+      },
+      {
+       "date": "2026-12-21",
+       "opp": "FLA",
+       "sog": 1,
+       "val": 1
+      },
+      {
+       "date": "2026-12-22",
+       "opp": "TBL",
+       "sog": 0,
+       "val": 0
+      }
+     ],
+     "avg_season": 0.5384615384615384,
+     "avg_l10": 0.6,
+     "hit_l10": 0.5,
+     "hit_l20": 0.4,
+     "stat": "points",
+     "one_sided": false,
+     "captured_at": "2026-12-27T17:03:31+00:00"
+    },
+    {
+     "player_id": 8479323,
+     "name": "A. Fox",
+     "team": "NYR",
+     "opp": "STL",
+     "point": 0.5,
+     "lam": 0.6841503269503453,
+     "p_over": 0.49548127652843155,
+     "p_over_market": 0.5692624616869162,
+     "over_price": 1.67,
+     "under_price": 2.15,
+     "ev_over": -0.17254626819751934,
+     "ev_under": 0.08471525546387215,
+     "edge_over": -0.07378118515848464,
+     "take": "under",
+     "best_side": "under",
+     "n_books": 3,
+     "n_prev": 217,
+     "history": [
+      {
+       "date": "2026-12-03",
+       "opp": "SJS",
+       "sog": 2,
+       "val": 2
+      },
+      {
+       "date": "2026-12-07",
+       "opp": "NJD",
+       "sog": 1,
+       "val": 1
+      },
+      {
+       "date": "2026-12-08",
+       "opp": "CAR",
+       "sog": 0,
+       "val": 0
+      },
+      {
+       "date": "2026-12-11",
+       "opp": "DET",
+       "sog": 2,
+       "val": 2
+      },
+      {
+       "date": "2026-12-13",
+       "opp": "CBJ",
+       "sog": 0,
+       "val": 0
+      },
+      {
+       "date": "2026-12-15",
+       "opp": "NJD",
+       "sog": 1,
+       "val": 1
+      },
+      {
+       "date": "2026-12-16",
+       "opp": "PHI",
+       "sog": 2,
+       "val": 2
+      },
+      {
+       "date": "2026-12-18",
+       "opp": "NSH",
+       "sog": 0,
+       "val": 0
+      },
+      {
+       "date": "2026-12-20",
+       "opp": "NYI",
+       "sog": 1,
+       "val": 1
+      },
+      {
+       "date": "2026-12-22",
+       "opp": "NJD",
+       "sog": 0,
+       "val": 0
+      }
+     ],
+     "avg_season": 1.0277777777777777,
+     "avg_l10": 0.9,
+     "hit_l10": 0.6,
+     "hit_l20": 0.6,
+     "stat": "points",
+     "one_sided": false,
+     "captured_at": "2026-12-27T17:03:31+00:00"
+    },
+    {
+     "player_id": 8482745,
+     "name": "M. McTavish",
+     "team": "STL",
+     "opp": "NYR",
+     "point": 1.5,
+     "lam": 1.9473797022506785,
+     "p_over": 0.5605210473998207,
+     "p_over_market": 0.6229562790841062,
+     "over_price": 1.53,
+     "under_price": 2.45,
+     "ev_over": -0.14240279747827433,
+     "ev_under": 0.07672343387043945,
+     "edge_over": -0.06243523168428555,
+     "take": "under",
+     "best_side": "under",
+     "n_books": 4,
+     "n_prev": 229,
+     "history": [
+      {
+       "date": "2026-12-06",
+       "opp": "NSH",
+       "sog": 3,
+       "val": 3
+      },
+      {
+       "date": "2026-12-08",
+       "opp": "COL",
+       "sog": 0,
+       "val": 0
+      },
+      {
+       "date": "2026-12-10",
+       "opp": "UTA",
+       "sog": 4,
+       "val": 4
+      },
+      {
+       "date": "2026-12-12",
+       "opp": "DAL",
+       "sog": 2,
+       "val": 2
+      },
+      {
+       "date": "2026-12-13",
+       "opp": "TBL",
+       "sog": 0,
+       "val": 0
+      },
+      {
+       "date": "2026-12-15",
+       "opp": "WPG",
+       "sog": 1,
+       "val": 1
+      },
+      {
+       "date": "2026-12-17",
+       "opp": "BOS",
+       "sog": 3,
+       "val": 3
+      },
+      {
+       "date": "2026-12-19",
+       "opp": "WSH",
+       "sog": 3,
+       "val": 3
+      },
+      {
+       "date": "2026-12-21",
+       "opp": "FLA",
+       "sog": 1,
+       "val": 1
+      },
+      {
+       "date": "2026-12-22",
+       "opp": "TBL",
+       "sog": 4,
+       "val": 4
+      }
+     ],
+     "avg_season": 2.2051282051282053,
+     "avg_l10": 2.1,
+     "hit_l10": 0.6,
+     "hit_l20": 0.45,
+     "stat": "sog",
+     "one_sided": false,
+     "captured_at": "2026-12-27T17:03:21+00:00"
+    },
+    {
+     "player_id": 8476468,
+     "name": "J. Miller",
+     "team": "NYR",
+     "opp": "STL",
+     "point": 0.5,
+     "lam": 1.0245972611320664,
+     "p_over": 0.6410590042097041,
+     "p_over_market": 0.5698394218717988,
+     "over_price": 1.67,
+     "under_price": 2.2,
+     "ev_over": 0.07056853703020577,
+     "ev_under": -0.21032980926134892,
+     "edge_over": 0.07121958233790526,
+     "take": "over",
+     "best_side": "over",
+     "n_books": 3,
+     "n_prev": 225,
+     "history": [
+      {
+       "date": "2026-12-05",
+       "opp": "COL",
+       "sog": 1,
+       "val": 1
+      },
+      {
+       "date": "2026-12-07",
+       "opp": "NJD",
+       "sog": 1,
+       "val": 1
+      },
+      {
+       "date": "2026-12-08",
+       "opp": "CAR",
+       "sog": 0,
+       "val": 0
+      },
+      {
+       "date": "2026-12-11",
+       "opp": "DET",
+       "sog": 3,
+       "val": 3
+      },
+      {
+       "date": "2026-12-13",
+       "opp": "CBJ",
+       "sog": 1,
+       "val": 1
+      },
+      {
+       "date": "2026-12-15",
+       "opp": "NJD",
+       "sog": 0,
+       "val": 0
+      },
+      {
+       "date": "2026-12-16",
+       "opp": "PHI",
+       "sog": 1,
+       "val": 1
+      },
+      {
+       "date": "2026-12-18",
+       "opp": "NSH",
+       "sog": 0,
+       "val": 0
+      },
+      {
+       "date": "2026-12-20",
+       "opp": "NYI",
+       "sog": 1,
+       "val": 1
+      },
+      {
+       "date": "2026-12-22",
+       "opp": "NJD",
+       "sog": 0,
+       "val": 0
+      }
+     ],
+     "avg_season": 0.8918918918918919,
+     "avg_l10": 0.8,
+     "hit_l10": 0.6,
+     "hit_l20": 0.6,
+     "stat": "points",
+     "one_sided": false,
+     "captured_at": "2026-12-27T17:03:31+00:00"
+    },
+    {
+     "player_id": 8482089,
+     "name": "J. Neighbours",
+     "team": "STL",
+     "opp": "NYR",
+     "point": 0.5,
+     "lam": 0.6780848219418842,
+     "p_over": 0.492411816181336,
+     "p_over_market": 0.5499039515598242,
+     "over_price": 1.74,
+     "under_price": 2.1,
+     "ev_over": -0.14320343984447537,
+     "ev_under": 0.06593518601919446,
+     "edge_over": -0.057492135378488185,
+     "take": "under",
+     "best_side": "under",
+     "n_books": 3,
+     "n_prev": 235,
+     "history": [
+      {
+       "date": "2026-12-06",
+       "opp": "NSH",
+       "sog": 1,
+       "val": 1
+      },
+      {
+       "date": "2026-12-08",
+       "opp": "COL",
+       "sog": 0,
+       "val": 0
+      },
+      {
+       "date": "2026-12-10",
+       "opp": "UTA",
+       "sog": 0,
+       "val": 0
+      },
+      {
+       "date": "2026-12-12",
+       "opp": "DAL",
+       "sog": 1,
+       "val": 1
+      },
+      {
+       "date": "2026-12-13",
+       "opp": "TBL",
+       "sog": 0,
+       "val": 0
+      },
+      {
+       "date": "2026-12-15",
+       "opp": "WPG",
+       "sog": 0,
+       "val": 0
+      },
+      {
+       "date": "2026-12-17",
+       "opp": "BOS",
+       "sog": 1,
+       "val": 1
+      },
+      {
+       "date": "2026-12-19",
+       "opp": "WSH",
+       "sog": 1,
+       "val": 1
+      },
+      {
+       "date": "2026-12-21",
+       "opp": "FLA",
+       "sog": 1,
+       "val": 1
+      },
+      {
+       "date": "2026-12-22",
+       "opp": "TBL",
+       "sog": 0,
+       "val": 0
+      }
+     ],
+     "avg_season": 0.6923076923076923,
+     "avg_l10": 0.5,
+     "hit_l10": 0.5,
+     "hit_l20": 0.5,
+     "stat": "points",
+     "one_sided": false,
+     "captured_at": "2026-12-27T17:03:31+00:00"
+    },
+    {
+     "player_id": 8476459,
+     "name": "M. Zibanejad",
+     "team": "NYR",
+     "opp": "STL",
+     "point": 0.5,
+     "lam": 1.0307792038294226,
+     "p_over": 0.6432711122698784,
+     "p_over_market": 0.5882513170377202,
+     "over_price": 1.65,
+     "under_price": 2.3,
+     "ev_over": 0.06139733524529939,
+     "ev_under": -0.17952355822072052,
+     "edge_over": 0.055019795232158275,
+     "take": "over",
+     "best_side": "over",
+     "n_books": 3,
+     "n_prev": 250,
+     "history": [
+      {
+       "date": "2026-12-03",
+       "opp": "SJS",
+       "sog": 3,
+       "val": 3
+      },
+      {
+       "date": "2026-12-05",
+       "opp": "COL",
+       "sog": 1,
+       "val": 1
+      },
+      {
+       "date": "2026-12-07",
+       "opp": "NJD",
+       "sog": 1,
+       "val": 1
+      },
+      {
+       "date": "2026-12-11",
+       "opp": "DET",
+       "sog": 1,
+       "val": 1
+      },
+      {
+       "date": "2026-12-13",
+       "opp": "CBJ",
+       "sog": 1,
+       "val": 1
+      },
+      {
+       "date": "2026-12-15",
+       "opp": "NJD",
+       "sog": 2,
+       "val": 2
+      },
+      {
+       "date": "2026-12-16",
+       "opp": "PHI",
+       "sog": 1,
+       "val": 1
+      },
+      {
+       "date": "2026-12-18",
+       "opp": "NSH",
+       "sog": 1,
+       "val": 1
+      },
+      {
+       "date": "2026-12-20",
+       "opp": "NYI",
+       "sog": 0,
+       "val": 0
+      },
+      {
+       "date": "2026-12-22",
+       "opp": "NJD",
+       "sog": 1,
+       "val": 1
+      }
+     ],
+     "avg_season": 0.9166666666666666,
+     "avg_l10": 1.2,
+     "hit_l10": 0.9,
+     "hit_l20": 0.75,
+     "stat": "points",
+     "one_sided": false,
+     "captured_at": "2026-12-27T17:03:31+00:00"
+    }
+   ],
    "stats": [
     {
      "key": "elo",
@@ -959,42 +3723,99 @@
    ],
    "model_side": "away",
    "odds_stale": false,
-   "odds_captured_at": "2026-12-27T13:04:20+00:00",
+   "odds_captured_at": "2026-12-27T17:02:51+00:00",
    "sides": {
     "home": {
      "team": "CBJ",
      "p_model": 0.4173420533457353,
-     "p_market": 0.38669792521346763,
-     "p_adj": 0.39885008869583854,
-     "edge": 0.03064412813226769,
-     "ev": 0.00909072440047154,
-     "kelly_full": 0.005941649934948719,
+     "p_market": 0.3820422361448666,
+     "p_adj": 0.39515380447604215,
+     "edge": 0.03529981720086872,
+     "ev": -0.0002608746756135316,
+     "kelly_full": 0.0,
      "best_book": null,
      "best_decimal": 2.53,
      "books": {},
      "fails": [
-      "edge +3.1% below the 4% minimum (starting goalie unconfirmed)"
+      "edge +3.5% below the 4% minimum (starting goalie unconfirmed)"
      ],
      "qualifies": false
     },
     "away": {
      "team": "EDM",
      "p_model": 0.5826579466542647,
-     "p_market": 0.6133020747865323,
-     "p_adj": 0.6011499113041614,
-     "edge": -0.03064412813226758,
-     "ev": -0.038160141913341716,
+     "p_market": 0.6179577638551335,
+     "p_adj": 0.6048461955239579,
+     "edge": -0.03529981720086872,
+     "ev": -0.03224608716166727,
      "kelly_full": 0.0,
      "best_book": null,
      "best_decimal": 1.6,
      "books": {},
      "fails": [
-      "edge -3.1% below the 4% minimum (starting goalie unconfirmed)"
+      "edge -3.5% below the 4% minimum (starting goalie unconfirmed)"
      ],
      "qualifies": false
     }
    },
-   "alt": [],
+   "alt": [
+    {
+     "market": "totals",
+     "side": "over",
+     "label": "Over 6",
+     "point": 6.0,
+     "p_model": 0.5174044927635053,
+     "p_market": 0.5006889329805997,
+     "p_push": 0.12565444118210273,
+     "edge": 0.01671555978290562,
+     "ev": -0.001232240522715644,
+     "best_decimal": 1.93,
+     "best_book": null,
+     "n_books": 6
+    },
+    {
+     "market": "totals",
+     "side": "under",
+     "label": "Under 6",
+     "point": 6.0,
+     "p_model": 0.4825955072364947,
+     "p_market": 0.4993110670194003,
+     "p_push": 0.12565444118210273,
+     "edge": -0.01671555978290562,
+     "ev": -0.059971948594537305,
+     "best_decimal": 1.93,
+     "best_book": null,
+     "n_books": 6
+    },
+    {
+     "market": "spreads",
+     "side": "home",
+     "label": "CBJ +1.5",
+     "point": 1.5,
+     "p_model": 0.590084783571904,
+     "p_market": 0.6172797911299664,
+     "p_push": 0.0,
+     "edge": -0.02719500755806248,
+     "ev": -0.049963498449234534,
+     "best_decimal": 1.61,
+     "best_book": null,
+     "n_books": 9
+    },
+    {
+     "market": "spreads",
+     "side": "away",
+     "label": "EDM -1.5",
+     "point": -1.5,
+     "p_model": 0.40991521642809603,
+     "p_market": 0.38272020887003355,
+     "p_push": 0.0,
+     "edge": 0.02719500755806248,
+     "ev": 0.03708549756308288,
+     "best_decimal": 2.53,
+     "best_book": null,
+     "n_books": 9
+    }
+   ],
    "goals": {
     "lam_home": 2.7644224988543376,
     "lam_away": 3.3477689597085676,
@@ -1359,42 +4180,99 @@
    ],
    "model_side": "away",
    "odds_stale": false,
-   "odds_captured_at": "2026-12-27T13:04:20+00:00",
+   "odds_captured_at": "2026-12-27T17:02:51+00:00",
    "sides": {
     "home": {
      "team": "MTL",
      "p_model": 0.42508882233435075,
-     "p_market": 0.4809061024481913,
-     "p_adj": 0.4659451798806616,
-     "edge": -0.05581728011384057,
-     "ev": -0.04015292944583715,
+     "p_market": 0.47849516034453976,
+     "p_adj": 0.46359623314807086,
+     "edge": -0.053406338010189014,
+     "ev": -0.04499175971497399,
      "kelly_full": 0.0,
      "best_book": null,
      "best_decimal": 2.06,
      "books": {},
      "fails": [
-      "edge -5.6% below the 4% minimum (starting goalie unconfirmed)"
+      "edge -5.3% below the 4% minimum (starting goalie unconfirmed)"
      ],
      "qualifies": false
     },
     "away": {
      "team": "DAL",
      "p_model": 0.5749111776656493,
-     "p_market": 0.5190938975518087,
-     "p_adj": 0.5340548201193385,
-     "edge": 0.05581728011384057,
-     "ev": 0.004023061824356244,
-     "kelly_full": 0.004571661164041187,
+     "p_market": 0.5215048396554602,
+     "p_adj": 0.5364037668519291,
+     "edge": 0.053406338010189014,
+     "ev": 0.008439081681626714,
+     "kelly_full": 0.009589865547303086,
      "best_book": null,
      "best_decimal": 1.88,
      "books": {},
      "fails": [
-      "expected value after shrinkage toward the market is only +0.4% (< 1%)"
+      "expected value after shrinkage toward the market is only +0.8% (< 1%)"
      ],
      "qualifies": false
     }
    },
-   "alt": [],
+   "alt": [
+    {
+     "market": "totals",
+     "side": "over",
+     "label": "Over 5.5",
+     "point": 5.5,
+     "p_model": 0.58357922693826,
+     "p_market": 0.4649304277163838,
+     "p_push": 0.0,
+     "edge": 0.11864879922187621,
+     "ev": 0.23718796110911133,
+     "best_decimal": 2.12,
+     "best_book": null,
+     "n_books": 9
+    },
+    {
+     "market": "totals",
+     "side": "under",
+     "label": "Under 5.5",
+     "point": 5.5,
+     "p_model": 0.41642077306173997,
+     "p_market": 0.5350695722836162,
+     "p_push": 0.0,
+     "edge": -0.11864879922187621,
+     "ev": -0.23794998529701583,
+     "best_decimal": 1.83,
+     "best_book": null,
+     "n_books": 9
+    },
+    {
+     "market": "spreads",
+     "side": "home",
+     "label": "MTL +1.5",
+     "point": 1.5,
+     "p_model": 0.6164537627046367,
+     "p_market": 0.7123684497592987,
+     "p_push": 0.0,
+     "edge": -0.095914687054662,
+     "ev": -0.14929380746760143,
+     "best_decimal": 1.38,
+     "best_book": null,
+     "n_books": 9
+    },
+    {
+     "market": "spreads",
+     "side": "away",
+     "label": "DAL -1.5",
+     "point": -1.5,
+     "p_model": 0.3835462372953633,
+     "p_market": 0.2876315502407013,
+     "p_push": 0.0,
+     "edge": 0.095914687054662,
+     "ev": 0.3040572068042352,
+     "best_decimal": 3.4,
+     "best_book": null,
+     "n_books": 9
+    }
+   ],
    "goals": {
     "lam_home": 2.8371912472923624,
     "lam_away": 3.2739771772435433,
@@ -1758,46 +4636,103 @@
    ],
    "model_side": "home",
    "odds_stale": false,
-   "odds_captured_at": "2026-12-27T13:04:20+00:00",
+   "odds_captured_at": "2026-12-27T17:02:51+00:00",
    "sides": {
     "home": {
      "team": "NJD",
      "p_model": 0.5764692994595118,
-     "p_market": 0.6482293173036372,
-     "p_adj": 0.6334664131670856,
-     "edge": -0.07176001784412545,
-     "ev": -0.03713105198602984,
+     "p_market": 0.6400036677843715,
+     "p_adj": 0.6250282043582749,
+     "edge": -0.0635343683248597,
+     "ev": -0.04370684733183938,
      "kelly_full": 0.0,
      "best_book": null,
-     "best_decimal": 1.52,
+     "best_decimal": 1.53,
      "books": {},
      "fails": [
-      "edge -7.2% below the 4% minimum (starting goalie unconfirmed)"
+      "edge -6.4% below the 4% minimum (starting goalie unconfirmed)"
      ],
      "qualifies": false
     },
     "away": {
      "team": "BOS",
      "p_model": 0.42353070054048825,
-     "p_market": 0.3517706826963628,
-     "p_adj": 0.3665335868329143,
-     "edge": 0.07176001784412545,
-     "ev": 0.0006366920538559695,
-     "kelly_full": 0.0003680300889340864,
+     "p_market": 0.35999633221562855,
+     "p_adj": 0.37497179564172506,
+     "edge": 0.0635343683248597,
+     "ev": 0.004924412319823324,
+     "kelly_full": 0.002931197809418645,
      "best_book": null,
-     "best_decimal": 2.73,
+     "best_decimal": 2.68,
      "books": {},
      "fails": [
-      "expected value after shrinkage toward the market is only +0.1% (< 1%)"
+      "expected value after shrinkage toward the market is only +0.5% (< 1%)"
      ],
      "qualifies": false
     }
    },
-   "alt": [],
+   "alt": [
+    {
+     "market": "totals",
+     "side": "over",
+     "label": "Over 6.5",
+     "point": 6.5,
+     "p_model": 0.4523951228021501,
+     "p_market": 0.5410355880135553,
+     "p_push": 0.0,
+     "edge": -0.08864046521140523,
+     "ev": -0.18568877895612979,
+     "best_decimal": 1.8,
+     "best_book": null,
+     "n_books": 9
+    },
+    {
+     "market": "totals",
+     "side": "under",
+     "label": "Under 6.5",
+     "point": 6.5,
+     "p_model": 0.5476048771978499,
+     "p_market": 0.45896441198644466,
+     "p_push": 0.0,
+     "edge": 0.08864046521140523,
+     "ev": 0.1609223396594418,
+     "best_decimal": 2.12,
+     "best_book": null,
+     "n_books": 9
+    },
+    {
+     "market": "spreads",
+     "side": "home",
+     "label": "NJD -1.5",
+     "point": -1.5,
+     "p_model": 0.37070821985533536,
+     "p_market": 0.42660884553149414,
+     "p_push": 0.0,
+     "edge": -0.05590062567615878,
+     "ev": -0.15849234092838876,
+     "best_decimal": 2.27,
+     "best_book": null,
+     "n_books": 9
+    },
+    {
+     "market": "spreads",
+     "side": "away",
+     "label": "BOS +1.5",
+     "point": 1.5,
+     "p_model": 0.6292917801446647,
+     "p_market": 0.5733911544685059,
+     "p_push": 0.0,
+     "edge": 0.05590062567615883,
+     "ev": 0.06350310844448331,
+     "best_decimal": 1.69,
+     "best_book": null,
+     "n_books": 9
+    }
+   ],
    "goals": {
-    "lam_home": 3.3058045479435214,
-    "lam_away": 2.8336272487123977,
-    "exp_total": 6.249493398934125
+    "lam_home": 3.305804547943521,
+    "lam_away": 2.8336272487123972,
+    "exp_total": 6.249493398934126
    },
    "props": [],
    "stats": [
@@ -2158,21 +5093,21 @@
    ],
    "model_side": "away",
    "odds_stale": false,
-   "odds_captured_at": "2026-12-27T13:04:20+00:00",
+   "odds_captured_at": "2026-12-27T17:02:51+00:00",
    "sides": {
     "home": {
      "team": "NYI",
      "p_model": 0.3848092630500772,
-     "p_market": 0.3613928706185938,
-     "p_adj": 0.3715534731848416,
-     "edge": 0.023416392431483357,
-     "ev": -0.01538329606016986,
+     "p_market": 0.36415651665153165,
+     "p_adj": 0.37338900436020933,
+     "edge": 0.02065274639854553,
+     "ev": -0.014253028489047415,
      "kelly_full": 0.0,
      "best_book": null,
-     "best_decimal": 2.65,
+     "best_decimal": 2.64,
      "books": {},
      "fails": [
-      "edge +2.3% below the 4% minimum (starting goalie unconfirmed)",
+      "edge +2.1% below the 4% minimum (starting goalie unconfirmed)",
       "model win probability 38.5% below the 40% confidence floor"
      ],
      "qualifies": false
@@ -2180,21 +5115,78 @@
     "away": {
      "team": "OTT",
      "p_model": 0.6151907369499228,
-     "p_market": 0.6386071293814062,
-     "p_adj": 0.6284465268151583,
-     "edge": -0.023416392431483413,
-     "ev": -0.03219234870465615,
+     "p_market": 0.6358434833484683,
+     "p_adj": 0.6266109956397906,
+     "edge": -0.02065274639854553,
+     "ev": -0.035019066714722435,
      "kelly_full": 0.0,
      "best_book": null,
      "best_decimal": 1.54,
      "books": {},
      "fails": [
-      "edge -2.3% below the 4% minimum (starting goalie unconfirmed)"
+      "edge -2.1% below the 4% minimum (starting goalie unconfirmed)"
      ],
      "qualifies": false
     }
    },
-   "alt": [],
+   "alt": [
+    {
+     "market": "totals",
+     "side": "over",
+     "label": "Over 5.5",
+     "point": 5.5,
+     "p_model": 0.5842223258262348,
+     "p_market": 0.5175242765297049,
+     "p_push": 0.0,
+     "edge": 0.0666980492965299,
+     "ev": 0.10418019581158366,
+     "best_decimal": 1.89,
+     "best_book": null,
+     "n_books": 9
+    },
+    {
+     "market": "totals",
+     "side": "under",
+     "label": "Under 5.5",
+     "point": 5.5,
+     "p_model": 0.4157776741737652,
+     "p_market": 0.4824757234702951,
+     "p_push": 0.0,
+     "edge": -0.0666980492965299,
+     "ev": -0.16844465165246958,
+     "best_decimal": 2.0,
+     "best_book": null,
+     "n_books": 9
+    },
+    {
+     "market": "spreads",
+     "side": "home",
+     "label": "NYI +1.5",
+     "point": 1.5,
+     "p_model": 0.6097234911946235,
+     "p_market": 0.6037897985177201,
+     "p_push": 0.0,
+     "edge": 0.005933692676903468,
+     "ev": -0.018345179176656012,
+     "best_decimal": 1.61,
+     "best_book": null,
+     "n_books": 9
+    },
+    {
+     "market": "spreads",
+     "side": "away",
+     "label": "OTT -1.5",
+     "point": -1.5,
+     "p_model": 0.39027650880537645,
+     "p_market": 0.3962102014822799,
+     "p_push": 0.0,
+     "edge": -0.005933692676903468,
+     "ev": -0.043822553426827615,
+     "best_decimal": 2.45,
+     "best_book": null,
+     "n_books": 9
+    }
+   ],
    "goals": {
     "lam_home": 2.8216746669429895,
     "lam_away": 3.2955242326096985,
@@ -2559,42 +5551,99 @@
    ],
    "model_side": "away",
    "odds_stale": false,
-   "odds_captured_at": "2026-12-27T13:04:20+00:00",
+   "odds_captured_at": "2026-12-27T17:02:51+00:00",
    "sides": {
     "home": {
      "team": "ANA",
      "p_model": 0.4201156843020361,
-     "p_market": 0.37795454723613,
-     "p_adj": 0.39206690039459474,
-     "edge": 0.04216113706590613,
-     "ev": -0.00022940399378357235,
-     "kelly_full": 0.0,
+     "p_market": 0.383001549052165,
+     "p_adj": 0.39642314488557556,
+     "edge": 0.037114135249871116,
+     "ev": 0.010879019458217565,
+     "kelly_full": 0.007018722231108107,
      "best_book": null,
      "best_decimal": 2.55,
      "books": {},
      "fails": [
-      "expected value after shrinkage toward the market is only -0.0% (< 1%)"
+      "edge +3.7% below the 4% minimum (starting goalie unconfirmed)"
      ],
      "qualifies": false
     },
     "away": {
      "team": "COL",
      "p_model": 0.5798843156979638,
-     "p_market": 0.62204545276387,
-     "p_adj": 0.6079330996054052,
-     "edge": -0.042161137065906185,
-     "ev": -0.045545033619513786,
+     "p_market": 0.616998450947835,
+     "p_adj": 0.6035768551144244,
+     "edge": -0.03711413524987117,
+     "ev": -0.04634856891920941,
      "kelly_full": 0.0,
      "best_book": null,
-     "best_decimal": 1.57,
+     "best_decimal": 1.58,
      "books": {},
      "fails": [
-      "edge -4.2% below the 4% minimum (starting goalie unconfirmed)"
+      "edge -3.7% below the 4% minimum (starting goalie unconfirmed)"
      ],
      "qualifies": false
     }
    },
-   "alt": [],
+   "alt": [
+    {
+     "market": "totals",
+     "side": "over",
+     "label": "Over 6.5",
+     "point": 6.5,
+     "p_model": 0.44833124558093,
+     "p_market": 0.5463638222997869,
+     "p_push": 0.0,
+     "edge": -0.09803257671885685,
+     "ev": -0.1930037579543259,
+     "best_decimal": 1.8,
+     "best_book": null,
+     "n_books": 9
+    },
+    {
+     "market": "totals",
+     "side": "under",
+     "label": "Under 6.5",
+     "point": 6.5,
+     "p_model": 0.5516687544190699,
+     "p_market": 0.45363617770021314,
+     "p_push": 0.0,
+     "edge": 0.09803257671885679,
+     "ev": 0.18608782200100027,
+     "best_decimal": 2.15,
+     "best_book": null,
+     "n_books": 9
+    },
+    {
+     "market": "spreads",
+     "side": "home",
+     "label": "ANA +1.5",
+     "point": 1.5,
+     "p_model": 0.6121421197372601,
+     "p_market": 0.600300977878705,
+     "p_push": 0.0,
+     "edge": 0.011841141858555115,
+     "ev": 0.010034497566479061,
+     "best_decimal": 1.65,
+     "best_book": null,
+     "n_books": 9
+    },
+    {
+     "market": "spreads",
+     "side": "away",
+     "label": "COL -1.5",
+     "point": -1.5,
+     "p_model": 0.38785788026273993,
+     "p_market": 0.39969902212129504,
+     "p_push": 0.0,
+     "edge": -0.011841141858555115,
+     "ev": -0.04974819335628711,
+     "best_decimal": 2.45,
+     "best_book": null,
+     "n_books": 9
+    }
+   ],
    "goals": {
     "lam_home": 2.8210651957839614,
     "lam_away": 3.2822962786452057,
@@ -2947,31 +5996,31 @@
   {
    "kind": "moneyline",
    "type": "Moneyline",
-   "game_id": 2026020615,
-   "game": "DAL @ MTL",
+   "game_id": 2026020616,
+   "game": "BOS @ NJD",
    "start_utc": "2026-12-28T00:00:00+00:00",
-   "pick": "DAL moneyline",
-   "p_model": 0.5340548201193385,
-   "p_market": 0.5190938975518087,
-   "price": 1.88,
-   "ev_raw": 0.004023061824356244,
-   "score": 0.014960922567529789,
+   "pick": "BOS moneyline",
+   "p_model": 0.37497179564172506,
+   "p_market": 0.35999633221562855,
+   "price": 2.68,
+   "ev_raw": 0.004924412319823324,
+   "score": 0.014975463426096514,
    "weight": 1.0,
    "experimental": false,
    "p_push": 0.0,
-   "captured_at": "2026-12-27T13:04:20+00:00",
+   "captured_at": "2026-12-27T17:02:51+00:00",
    "leg": {
-    "game_id": 2026020615,
-    "decimal": 1.88,
-    "p_model": 0.5340548201193385,
-    "p_market": 0.5190938975518087,
+    "game_id": 2026020616,
+    "decimal": 2.68,
+    "p_model": 0.37497179564172506,
+    "p_market": 0.35999633221562855,
     "market": "h2h",
     "side": "away",
     "point": null,
     "player_id": 0
    },
    "recommended": false,
-   "note": "expected value after shrinkage toward the market is only +0.4% (< 1%)",
+   "note": "expected value after shrinkage toward the market is only +0.5% (< 1%)",
    "line": null,
    "rank": 1,
    "has_edge": true
@@ -2979,97 +6028,33 @@
   {
    "kind": "moneyline",
    "type": "Moneyline",
-   "game_id": 2026020616,
-   "game": "BOS @ NJD",
+   "game_id": 2026020615,
+   "game": "DAL @ MTL",
    "start_utc": "2026-12-28T00:00:00+00:00",
-   "pick": "BOS moneyline",
-   "p_model": 0.3665335868329143,
-   "p_market": 0.3517706826963628,
-   "price": 2.73,
-   "ev_raw": 0.0006366920538559695,
-   "score": 0.014762904136551513,
+   "pick": "DAL moneyline",
+   "p_model": 0.5364037668519291,
+   "p_market": 0.5215048396554602,
+   "price": 1.88,
+   "ev_raw": 0.008439081681626714,
+   "score": 0.014898927196468903,
    "weight": 1.0,
    "experimental": false,
    "p_push": 0.0,
-   "captured_at": "2026-12-27T13:04:20+00:00",
+   "captured_at": "2026-12-27T17:02:51+00:00",
    "leg": {
-    "game_id": 2026020616,
-    "decimal": 2.73,
-    "p_model": 0.3665335868329143,
-    "p_market": 0.3517706826963628,
+    "game_id": 2026020615,
+    "decimal": 1.88,
+    "p_model": 0.5364037668519291,
+    "p_market": 0.5215048396554602,
     "market": "h2h",
     "side": "away",
     "point": null,
     "player_id": 0
    },
    "recommended": false,
-   "note": "expected value after shrinkage toward the market is only +0.1% (< 1%)",
+   "note": "expected value after shrinkage toward the market is only +0.8% (< 1%)",
    "line": null,
    "rank": 2,
-   "has_edge": true
-  },
-  {
-   "kind": "moneyline",
-   "type": "Moneyline",
-   "game_id": 2026020618,
-   "game": "COL @ ANA",
-   "start_utc": "2026-12-28T01:00:00+00:00",
-   "pick": "ANA moneyline",
-   "p_model": 0.39206690039459474,
-   "p_market": 0.37795454723613,
-   "price": 2.55,
-   "ev_raw": -0.00022940399378357235,
-   "score": 0.014112353158464763,
-   "weight": 1.0,
-   "experimental": false,
-   "p_push": 0.0,
-   "captured_at": "2026-12-27T13:04:20+00:00",
-   "leg": {
-    "game_id": 2026020618,
-    "decimal": 2.55,
-    "p_model": 0.39206690039459474,
-    "p_market": 0.37795454723613,
-    "market": "h2h",
-    "side": "home",
-    "point": null,
-    "player_id": 0
-   },
-   "recommended": false,
-   "note": "expected value after shrinkage toward the market is only -0.0% (< 1%)",
-   "line": null,
-   "rank": 3,
-   "has_edge": true
-  },
-  {
-   "kind": "moneyline",
-   "type": "Moneyline",
-   "game_id": 2026020613,
-   "game": "EDM @ CBJ",
-   "start_utc": "2026-12-27T23:00:00+00:00",
-   "pick": "CBJ moneyline",
-   "p_model": 0.39885008869583854,
-   "p_market": 0.38669792521346763,
-   "price": 2.53,
-   "ev_raw": 0.00909072440047154,
-   "score": 0.012152163482370915,
-   "weight": 1.0,
-   "experimental": false,
-   "p_push": 0.0,
-   "captured_at": "2026-12-27T13:04:20+00:00",
-   "leg": {
-    "game_id": 2026020613,
-    "decimal": 2.53,
-    "p_model": 0.39885008869583854,
-    "p_market": 0.38669792521346763,
-    "market": "h2h",
-    "side": "home",
-    "point": null,
-    "player_id": 0
-   },
-   "recommended": false,
-   "note": "edge +3.1% below the 4% minimum (starting goalie unconfirmed)",
-   "line": null,
-   "rank": 4,
    "has_edge": true
   },
   {
@@ -3079,27 +6064,91 @@
    "game": "NYR @ STL",
    "start_utc": "2026-12-27T22:00:00+00:00",
    "pick": "NYR moneyline",
-   "p_model": 0.46594212985867717,
-   "p_market": 0.45490203689047215,
-   "price": 2.15,
-   "ev_raw": 0.0017755791961558964,
-   "score": 0.011040092968205018,
+   "p_model": 0.4573524300073338,
+   "p_market": 0.44389447686181693,
+   "price": 2.2,
+   "ev_raw": 0.006175346016134342,
+   "score": 0.013457953145516843,
    "weight": 1.0,
    "experimental": false,
    "p_push": 0.0,
-   "captured_at": "2026-12-27T13:04:20+00:00",
+   "captured_at": "2026-12-27T17:02:51+00:00",
    "leg": {
     "game_id": 2026020614,
-    "decimal": 2.15,
-    "p_model": 0.46594212985867717,
-    "p_market": 0.45490203689047215,
+    "decimal": 2.2,
+    "p_model": 0.4573524300073338,
+    "p_market": 0.44389447686181693,
     "market": "h2h",
     "side": "away",
     "point": null,
     "player_id": 0
    },
    "recommended": false,
-   "note": "edge +2.6% below the 4% minimum (starting goalie unconfirmed)",
+   "note": "edge +3.7% below the 4% minimum (starting goalie unconfirmed)",
+   "line": null,
+   "rank": 3,
+   "has_edge": true
+  },
+  {
+   "kind": "moneyline",
+   "type": "Moneyline",
+   "game_id": 2026020618,
+   "game": "COL @ ANA",
+   "start_utc": "2026-12-28T01:00:00+00:00",
+   "pick": "ANA moneyline",
+   "p_model": 0.39642314488557556,
+   "p_market": 0.383001549052165,
+   "price": 2.55,
+   "ev_raw": 0.010879019458217565,
+   "score": 0.013421595833410571,
+   "weight": 1.0,
+   "experimental": false,
+   "p_push": 0.0,
+   "captured_at": "2026-12-27T17:02:51+00:00",
+   "leg": {
+    "game_id": 2026020618,
+    "decimal": 2.55,
+    "p_model": 0.39642314488557556,
+    "p_market": 0.383001549052165,
+    "market": "h2h",
+    "side": "home",
+    "point": null,
+    "player_id": 0
+   },
+   "recommended": false,
+   "note": "edge +3.7% below the 4% minimum (starting goalie unconfirmed)",
+   "line": null,
+   "rank": 4,
+   "has_edge": true
+  },
+  {
+   "kind": "moneyline",
+   "type": "Moneyline",
+   "game_id": 2026020613,
+   "game": "EDM @ CBJ",
+   "start_utc": "2026-12-27T23:00:00+00:00",
+   "pick": "CBJ moneyline",
+   "p_model": 0.39515380447604215,
+   "p_market": 0.3820422361448666,
+   "price": 2.53,
+   "ev_raw": -0.0002608746756135316,
+   "score": 0.01311156833117555,
+   "weight": 1.0,
+   "experimental": false,
+   "p_push": 0.0,
+   "captured_at": "2026-12-27T17:02:51+00:00",
+   "leg": {
+    "game_id": 2026020613,
+    "decimal": 2.53,
+    "p_model": 0.39515380447604215,
+    "p_market": 0.3820422361448666,
+    "market": "h2h",
+    "side": "home",
+    "point": null,
+    "player_id": 0
+   },
+   "recommended": false,
+   "note": "edge +3.5% below the 4% minimum (starting goalie unconfirmed)",
    "line": null,
    "rank": 5,
    "has_edge": true
@@ -3111,29 +6160,63 @@
    "game": "OTT @ NYI",
    "start_utc": "2026-12-28T00:00:00+00:00",
    "pick": "NYI moneyline",
-   "p_model": 0.3715534731848416,
-   "p_market": 0.3613928706185938,
-   "price": 2.65,
-   "ev_raw": -0.01538329606016986,
-   "score": 0.01016060256624779,
+   "p_model": 0.37338900436020933,
+   "p_market": 0.36415651665153165,
+   "price": 2.64,
+   "ev_raw": -0.014253028489047415,
+   "score": 0.009232487708677684,
    "weight": 1.0,
    "experimental": false,
    "p_push": 0.0,
-   "captured_at": "2026-12-27T13:04:20+00:00",
+   "captured_at": "2026-12-27T17:02:51+00:00",
    "leg": {
     "game_id": 2026020617,
-    "decimal": 2.65,
-    "p_model": 0.3715534731848416,
-    "p_market": 0.3613928706185938,
+    "decimal": 2.64,
+    "p_model": 0.37338900436020933,
+    "p_market": 0.36415651665153165,
     "market": "h2h",
     "side": "home",
     "point": null,
     "player_id": 0
    },
    "recommended": false,
-   "note": "edge +2.3% below the 4% minimum (starting goalie unconfirmed); model win probability 38.5% below the 40% confidence floor",
+   "note": "edge +2.1% below the 4% minimum (starting goalie unconfirmed); model win probability 38.5% below the 40% confidence floor",
    "line": null,
    "rank": 6,
+   "has_edge": true
+  },
+  {
+   "kind": "player_points",
+   "type": "Player points",
+   "game_id": 2026020612,
+   "game": "PHI @ CHI",
+   "start_utc": "2026-12-27T20:00:00+00:00",
+   "pick": "T. Zegras Under 0.5 points",
+   "p_model": 0.6093331376858815,
+   "p_market": 0.4729732620318563,
+   "price": 2.05,
+   "ev_raw": 0.24913293225605693,
+   "score": 0.006817993782701259,
+   "weight": 0.05,
+   "experimental": true,
+   "p_push": 0.0,
+   "captured_at": "2026-12-27T17:03:11+00:00",
+   "leg": {
+    "game_id": 2026020612,
+    "decimal": 2.05,
+    "p_model": 0.6093331376858815,
+    "p_market": 0.4729732620318563,
+    "market": "player_points",
+    "side": "under",
+    "point": 0.5,
+    "player_id": 8481533
+   },
+   "recommended": false,
+   "note": "experimental player model, paper-traded only",
+   "stat": "points",
+   "player_id": 8481533,
+   "line": 0.5,
+   "rank": 7,
    "has_edge": true
   },
   {
@@ -3143,36 +6226,2354 @@
    "game": "PHI @ CHI",
    "start_utc": "2026-12-27T20:00:00+00:00",
    "pick": "CHI moneyline",
-   "p_model": 0.4243403876339385,
-   "p_market": 0.415696371395318,
-   "price": 2.33,
-   "ev_raw": -0.011286896812923275,
-   "score": 0.008644016238620489,
+   "p_model": 0.427691993060339,
+   "p_market": 0.42130079916365454,
+   "price": 2.32,
+   "ev_raw": -0.0077545761000136215,
+   "score": 0.006391193896684466,
    "weight": 1.0,
    "experimental": false,
    "p_push": 0.0,
-   "captured_at": "2026-12-27T13:04:20+00:00",
+   "captured_at": "2026-12-27T17:02:51+00:00",
    "leg": {
     "game_id": 2026020612,
-    "decimal": 2.33,
-    "p_model": 0.4243403876339385,
-    "p_market": 0.415696371395318,
+    "decimal": 2.32,
+    "p_model": 0.427691993060339,
+    "p_market": 0.42130079916365454,
     "market": "h2h",
     "side": "home",
     "point": null,
     "player_id": 0
    },
    "recommended": false,
-   "note": "edge +1.9% below the 4% minimum (starting goalie unconfirmed)",
+   "note": "edge +1.3% below the 4% minimum (starting goalie unconfirmed)",
    "line": null,
-   "rank": 7,
+   "rank": 8,
+   "has_edge": true
+  },
+  {
+   "kind": "totals",
+   "type": "Total",
+   "game_id": 2026020615,
+   "game": "DAL @ MTL",
+   "start_utc": "2026-12-28T00:00:00+00:00",
+   "pick": "Over 5.5",
+   "p_model": 0.58357922693826,
+   "p_market": 0.4649304277163838,
+   "price": 2.12,
+   "ev_raw": 0.23718796110911133,
+   "score": 0.005932439961093811,
+   "weight": 0.05,
+   "experimental": true,
+   "p_push": 0.0,
+   "captured_at": "2026-12-27T17:02:51+00:00",
+   "leg": {
+    "game_id": 2026020615,
+    "decimal": 2.12,
+    "p_model": 0.58357922693826,
+    "p_market": 0.4649304277163838,
+    "market": "totals",
+    "side": "over",
+    "point": 5.5,
+    "player_id": 0
+   },
+   "recommended": false,
+   "note": "experimental goals model, paper-traded only",
+   "line": 5.5,
+   "rank": 9,
+   "has_edge": true
+  },
+  {
+   "kind": "player_sog",
+   "type": "Player shots",
+   "game_id": 2026020614,
+   "game": "NYR @ STL",
+   "start_utc": "2026-12-27T22:00:00+00:00",
+   "pick": "W. Cuylle Over 1.5 shots",
+   "p_model": 0.654101357010082,
+   "p_market": 0.538966158506357,
+   "price": 1.77,
+   "ev_raw": 0.15775940190784504,
+   "score": 0.005756759925186251,
+   "weight": 0.05,
+   "experimental": true,
+   "p_push": 0.0,
+   "captured_at": "2026-12-27T17:03:21+00:00",
+   "leg": {
+    "game_id": 2026020614,
+    "decimal": 1.77,
+    "p_model": 0.654101357010082,
+    "p_market": 0.538966158506357,
+    "market": "player_sog",
+    "side": "over",
+    "point": 1.5,
+    "player_id": 8482157
+   },
+   "recommended": false,
+   "note": "experimental player model, paper-traded only",
+   "stat": "sog",
+   "player_id": 8482157,
+   "line": 1.5,
+   "rank": 10,
+   "has_edge": true
+  },
+  {
+   "kind": "player_sog",
+   "type": "Player shots",
+   "game_id": 2026020614,
+   "game": "NYR @ STL",
+   "start_utc": "2026-12-27T22:00:00+00:00",
+   "pick": "J. Miller Over 1.5 shots",
+   "p_model": 0.6911799313719302,
+   "p_market": 0.5846306714013063,
+   "price": 1.65,
+   "ev_raw": 0.14044688676368489,
+   "score": 0.005327462998531197,
+   "weight": 0.05,
+   "experimental": true,
+   "p_push": 5.551115123125783e-17,
+   "captured_at": "2026-12-27T17:03:21+00:00",
+   "leg": {
+    "game_id": 2026020614,
+    "decimal": 1.65,
+    "p_model": 0.6911799313719302,
+    "p_market": 0.5846306714013063,
+    "market": "player_sog",
+    "side": "over",
+    "point": 1.5,
+    "player_id": 8476468
+   },
+   "recommended": false,
+   "note": "experimental player model, paper-traded only",
+   "stat": "sog",
+   "player_id": 8476468,
+   "line": 1.5,
+   "rank": 11,
+   "has_edge": true
+  },
+  {
+   "kind": "player_sog",
+   "type": "Player shots",
+   "game_id": 2026020614,
+   "game": "NYR @ STL",
+   "start_utc": "2026-12-27T22:00:00+00:00",
+   "pick": "D. Holloway Over 2.5 shots",
+   "p_model": 0.4914434711087501,
+   "p_market": 0.3888684938008028,
+   "price": 2.42,
+   "ev_raw": 0.18929320008317518,
+   "score": 0.005128748865397365,
+   "weight": 0.05,
+   "experimental": true,
+   "p_push": 0.0,
+   "captured_at": "2026-12-27T17:03:21+00:00",
+   "leg": {
+    "game_id": 2026020614,
+    "decimal": 2.42,
+    "p_model": 0.4914434711087501,
+    "p_market": 0.3888684938008028,
+    "market": "player_sog",
+    "side": "over",
+    "point": 2.5,
+    "player_id": 8482077
+   },
+   "recommended": false,
+   "note": "experimental player model, paper-traded only",
+   "stat": "sog",
+   "player_id": 8482077,
+   "line": 2.5,
+   "rank": 12,
+   "has_edge": true
+  },
+  {
+   "kind": "player_sog",
+   "type": "Player shots",
+   "game_id": 2026020614,
+   "game": "NYR @ STL",
+   "start_utc": "2026-12-27T22:00:00+00:00",
+   "pick": "A. Fox Under 1.5 shots",
+   "p_model": 0.5801319857024915,
+   "p_market": 0.47820972545680274,
+   "price": 2.0,
+   "ev_raw": 0.16026397140498294,
+   "score": 0.005096113012284437,
+   "weight": 0.05,
+   "experimental": true,
+   "p_push": 0.0,
+   "captured_at": "2026-12-27T17:03:21+00:00",
+   "leg": {
+    "game_id": 2026020614,
+    "decimal": 2.0,
+    "p_model": 0.5801319857024915,
+    "p_market": 0.47820972545680274,
+    "market": "player_sog",
+    "side": "under",
+    "point": 1.5,
+    "player_id": 8479323
+   },
+   "recommended": false,
+   "note": "experimental player model, paper-traded only",
+   "stat": "sog",
+   "player_id": 8479323,
+   "line": 1.5,
+   "rank": 13,
+   "has_edge": true
+  },
+  {
+   "kind": "totals",
+   "type": "Total",
+   "game_id": 2026020618,
+   "game": "COL @ ANA",
+   "start_utc": "2026-12-28T01:00:00+00:00",
+   "pick": "Under 6.5",
+   "p_model": 0.5516687544190699,
+   "p_market": 0.45363617770021314,
+   "price": 2.15,
+   "ev_raw": 0.18608782200100027,
+   "score": 0.00490162883594284,
+   "weight": 0.05,
+   "experimental": true,
+   "p_push": 0.0,
+   "captured_at": "2026-12-27T17:02:51+00:00",
+   "leg": {
+    "game_id": 2026020618,
+    "decimal": 2.15,
+    "p_model": 0.5516687544190699,
+    "p_market": 0.45363617770021314,
+    "market": "totals",
+    "side": "under",
+    "point": 6.5,
+    "player_id": 0
+   },
+   "recommended": false,
+   "note": "experimental goals model, paper-traded only",
+   "line": 6.5,
+   "rank": 14,
+   "has_edge": true
+  },
+  {
+   "kind": "player_points",
+   "type": "Player points",
+   "game_id": 2026020614,
+   "game": "NYR @ STL",
+   "start_utc": "2026-12-27T22:00:00+00:00",
+   "pick": "W. Cuylle Over 0.5 points",
+   "p_model": 0.4886728672970805,
+   "p_market": 0.39121165843298994,
+   "price": 2.39,
+   "ev_raw": 0.16792815284002238,
+   "score": 0.004873060443204527,
+   "weight": 0.05,
+   "experimental": true,
+   "p_push": 0.0,
+   "captured_at": "2026-12-27T17:03:31+00:00",
+   "leg": {
+    "game_id": 2026020614,
+    "decimal": 2.39,
+    "p_model": 0.4886728672970805,
+    "p_market": 0.39121165843298994,
+    "market": "player_points",
+    "side": "over",
+    "point": 0.5,
+    "player_id": 8482157
+   },
+   "recommended": false,
+   "note": "experimental player model, paper-traded only",
+   "stat": "points",
+   "player_id": 8482157,
+   "line": 0.5,
+   "rank": 15,
+   "has_edge": true
+  },
+  {
+   "kind": "spreads",
+   "type": "Puck line",
+   "game_id": 2026020615,
+   "game": "DAL @ MTL",
+   "start_utc": "2026-12-28T00:00:00+00:00",
+   "pick": "DAL -1.5",
+   "p_model": 0.3835462372953633,
+   "p_market": 0.2876315502407013,
+   "price": 3.4,
+   "ev_raw": 0.3040572068042352,
+   "score": 0.0047957343527331,
+   "weight": 0.05,
+   "experimental": true,
+   "p_push": 0.0,
+   "captured_at": "2026-12-27T17:02:51+00:00",
+   "leg": {
+    "game_id": 2026020615,
+    "decimal": 3.4,
+    "p_model": 0.3835462372953633,
+    "p_market": 0.2876315502407013,
+    "market": "spreads",
+    "side": "away",
+    "point": -1.5,
+    "player_id": 0
+   },
+   "recommended": false,
+   "note": "experimental goals model, paper-traded only",
+   "line": -1.5,
+   "rank": 16,
+   "has_edge": true
+  },
+  {
+   "kind": "player_sog",
+   "type": "Player shots",
+   "game_id": 2026020612,
+   "game": "PHI @ CHI",
+   "start_utc": "2026-12-27T20:00:00+00:00",
+   "pick": "M. Michkov Under 1.5 shots",
+   "p_model": 0.5035653895206725,
+   "p_market": 0.41036358306755316,
+   "price": 2.27,
+   "ev_raw": 0.14309343421192666,
+   "score": 0.004660090322655969,
+   "weight": 0.05,
+   "experimental": true,
+   "p_push": 0.0,
+   "captured_at": "2026-12-27T17:03:01+00:00",
+   "leg": {
+    "game_id": 2026020612,
+    "decimal": 2.27,
+    "p_model": 0.5035653895206725,
+    "p_market": 0.41036358306755316,
+    "market": "player_sog",
+    "side": "under",
+    "point": 1.5,
+    "player_id": 8484387
+   },
+   "recommended": false,
+   "note": "experimental player model, paper-traded only",
+   "stat": "sog",
+   "player_id": 8484387,
+   "line": 1.5,
+   "rank": 17,
+   "has_edge": true
+  },
+  {
+   "kind": "player_points",
+   "type": "Player points",
+   "game_id": 2026020614,
+   "game": "NYR @ STL",
+   "start_utc": "2026-12-27T22:00:00+00:00",
+   "pick": "M. McTavish Under 0.5 points",
+   "p_model": 0.601940246422589,
+   "p_market": 0.5119144503542912,
+   "price": 1.83,
+   "ev_raw": 0.10155065095333798,
+   "score": 0.004501289803414893,
+   "weight": 0.05,
+   "experimental": true,
+   "p_push": 0.0,
+   "captured_at": "2026-12-27T17:03:31+00:00",
+   "leg": {
+    "game_id": 2026020614,
+    "decimal": 1.83,
+    "p_model": 0.601940246422589,
+    "p_market": 0.5119144503542912,
+    "market": "player_points",
+    "side": "under",
+    "point": 0.5,
+    "player_id": 8482745
+   },
+   "recommended": false,
+   "note": "experimental player model, paper-traded only",
+   "stat": "points",
+   "player_id": 8482745,
+   "line": 0.5,
+   "rank": 18,
+   "has_edge": true
+  },
+  {
+   "kind": "player_points",
+   "type": "Player points",
+   "game_id": 2026020612,
+   "game": "PHI @ CHI",
+   "start_utc": "2026-12-27T20:00:00+00:00",
+   "pick": "T. Konecny Under 0.5 points",
+   "p_model": 0.5472137715224903,
+   "p_market": 0.4582465297905116,
+   "price": 2.05,
+   "ev_raw": 0.12178823162110497,
+   "score": 0.004448362086598934,
+   "weight": 0.05,
+   "experimental": true,
+   "p_push": 0.0,
+   "captured_at": "2026-12-27T17:03:11+00:00",
+   "leg": {
+    "game_id": 2026020612,
+    "decimal": 2.05,
+    "p_model": 0.5472137715224903,
+    "p_market": 0.4582465297905116,
+    "market": "player_points",
+    "side": "under",
+    "point": 0.5,
+    "player_id": 8478439
+   },
+   "recommended": false,
+   "note": "experimental player model, paper-traded only",
+   "stat": "points",
+   "player_id": 8478439,
+   "line": 0.5,
+   "rank": 19,
+   "has_edge": true
+  },
+  {
+   "kind": "player_sog",
+   "type": "Player shots",
+   "game_id": 2026020612,
+   "game": "PHI @ CHI",
+   "start_utc": "2026-12-27T20:00:00+00:00",
+   "pick": "T. Konecny Under 2.5 shots",
+   "p_model": 0.7029027069566638,
+   "p_market": 0.6141751363006515,
+   "price": 1.57,
+   "ev_raw": 0.10355724992196219,
+   "score": 0.0044363785328006165,
+   "weight": 0.05,
+   "experimental": true,
+   "p_push": 0.0,
+   "captured_at": "2026-12-27T17:03:01+00:00",
+   "leg": {
+    "game_id": 2026020612,
+    "decimal": 1.57,
+    "p_model": 0.7029027069566638,
+    "p_market": 0.6141751363006515,
+    "market": "player_sog",
+    "side": "under",
+    "point": 2.5,
+    "player_id": 8478439
+   },
+   "recommended": false,
+   "note": "experimental player model, paper-traded only",
+   "stat": "sog",
+   "player_id": 8478439,
+   "line": 2.5,
+   "rank": 20,
+   "has_edge": true
+  },
+  {
+   "kind": "totals",
+   "type": "Total",
+   "game_id": 2026020616,
+   "game": "BOS @ NJD",
+   "start_utc": "2026-12-28T00:00:00+00:00",
+   "pick": "Under 6.5",
+   "p_model": 0.5476048771978499,
+   "p_market": 0.45896441198644466,
+   "price": 2.12,
+   "ev_raw": 0.1609223396594418,
+   "score": 0.004432023260570262,
+   "weight": 0.05,
+   "experimental": true,
+   "p_push": 0.0,
+   "captured_at": "2026-12-27T17:02:51+00:00",
+   "leg": {
+    "game_id": 2026020616,
+    "decimal": 2.12,
+    "p_model": 0.5476048771978499,
+    "p_market": 0.45896441198644466,
+    "market": "totals",
+    "side": "under",
+    "point": 6.5,
+    "player_id": 0
+   },
+   "recommended": false,
+   "note": "experimental goals model, paper-traded only",
+   "line": 6.5,
+   "rank": 21,
+   "has_edge": true
+  },
+  {
+   "kind": "player_sog",
+   "type": "Player shots",
+   "game_id": 2026020614,
+   "game": "NYR @ STL",
+   "start_utc": "2026-12-27T22:00:00+00:00",
+   "pick": "M. Zibanejad Over 2.5 shots",
+   "p_model": 0.4804644656556003,
+   "p_market": 0.39274386637319275,
+   "price": 2.4,
+   "ev_raw": 0.15311471757344064,
+   "score": 0.004386029964120378,
+   "weight": 0.05,
+   "experimental": true,
+   "p_push": 0.0,
+   "captured_at": "2026-12-27T17:03:21+00:00",
+   "leg": {
+    "game_id": 2026020614,
+    "decimal": 2.4,
+    "p_model": 0.4804644656556003,
+    "p_market": 0.39274386637319275,
+    "market": "player_sog",
+    "side": "over",
+    "point": 2.5,
+    "player_id": 8476459
+   },
+   "recommended": false,
+   "note": "experimental player model, paper-traded only",
+   "stat": "sog",
+   "player_id": 8476459,
+   "line": 2.5,
+   "rank": 22,
+   "has_edge": true
+  },
+  {
+   "kind": "player_points",
+   "type": "Player points",
+   "game_id": 2026020614,
+   "game": "NYR @ STL",
+   "start_utc": "2026-12-27T22:00:00+00:00",
+   "pick": "A. Lafreni\u00e8re Over 0.5 points",
+   "p_model": 0.6446058235254526,
+   "p_market": 0.5615293297099787,
+   "price": 1.71,
+   "ev_raw": 0.10227595822852398,
+   "score": 0.004153824690773695,
+   "weight": 0.05,
+   "experimental": true,
+   "p_push": 5.551115123125783e-17,
+   "captured_at": "2026-12-27T17:03:31+00:00",
+   "leg": {
+    "game_id": 2026020614,
+    "decimal": 1.71,
+    "p_model": 0.6446058235254526,
+    "p_market": 0.5615293297099787,
+    "market": "player_points",
+    "side": "over",
+    "point": 0.5,
+    "player_id": 8482109
+   },
+   "recommended": false,
+   "note": "experimental player model, paper-traded only",
+   "stat": "points",
+   "player_id": 8482109,
+   "line": 0.5,
+   "rank": 23,
+   "has_edge": true
+  },
+  {
+   "kind": "player_points",
+   "type": "Player points",
+   "game_id": 2026020612,
+   "game": "PHI @ CHI",
+   "start_utc": "2026-12-27T20:00:00+00:00",
+   "pick": "M. Michkov Under 0.5 points",
+   "p_model": 0.5464479096521256,
+   "p_market": 0.47086579589539035,
+   "price": 2.0,
+   "ev_raw": 0.09289581930425128,
+   "score": 0.0037791056878367646,
+   "weight": 0.05,
+   "experimental": true,
+   "p_push": 0.0,
+   "captured_at": "2026-12-27T17:03:11+00:00",
+   "leg": {
+    "game_id": 2026020612,
+    "decimal": 2.0,
+    "p_model": 0.5464479096521256,
+    "p_market": 0.47086579589539035,
+    "market": "player_points",
+    "side": "under",
+    "point": 0.5,
+    "player_id": 8484387
+   },
+   "recommended": false,
+   "note": "experimental player model, paper-traded only",
+   "stat": "points",
+   "player_id": 8484387,
+   "line": 0.5,
+   "rank": 24,
+   "has_edge": true
+  },
+  {
+   "kind": "player_points",
+   "type": "Player points",
+   "game_id": 2026020614,
+   "game": "NYR @ STL",
+   "start_utc": "2026-12-27T22:00:00+00:00",
+   "pick": "A. Fox Under 0.5 points",
+   "p_model": 0.5045187234715685,
+   "p_market": 0.4307375383130838,
+   "price": 2.15,
+   "ev_raw": 0.08471525546387215,
+   "score": 0.003689059257924232,
+   "weight": 0.05,
+   "experimental": true,
+   "p_push": 0.0,
+   "captured_at": "2026-12-27T17:03:31+00:00",
+   "leg": {
+    "game_id": 2026020614,
+    "decimal": 2.15,
+    "p_model": 0.5045187234715685,
+    "p_market": 0.4307375383130838,
+    "market": "player_points",
+    "side": "under",
+    "point": 0.5,
+    "player_id": 8479323
+   },
+   "recommended": false,
+   "note": "experimental player model, paper-traded only",
+   "stat": "points",
+   "player_id": 8479323,
+   "line": 0.5,
+   "rank": 25,
+   "has_edge": true
+  },
+  {
+   "kind": "player_points",
+   "type": "Player points",
+   "game_id": 2026020614,
+   "game": "NYR @ STL",
+   "start_utc": "2026-12-27T22:00:00+00:00",
+   "pick": "J. Miller Over 0.5 points",
+   "p_model": 0.6410590042097041,
+   "p_market": 0.5698394218717988,
+   "price": 1.67,
+   "ev_raw": 0.07056853703020577,
+   "score": 0.003560979116895263,
+   "weight": 0.05,
+   "experimental": true,
+   "p_push": 0.0,
+   "captured_at": "2026-12-27T17:03:31+00:00",
+   "leg": {
+    "game_id": 2026020614,
+    "decimal": 1.67,
+    "p_model": 0.6410590042097041,
+    "p_market": 0.5698394218717988,
+    "market": "player_points",
+    "side": "over",
+    "point": 0.5,
+    "player_id": 8476468
+   },
+   "recommended": false,
+   "note": "experimental player model, paper-traded only",
+   "stat": "points",
+   "player_id": 8476468,
+   "line": 0.5,
+   "rank": 26,
+   "has_edge": true
+  },
+  {
+   "kind": "player_sog",
+   "type": "Player shots",
+   "game_id": 2026020612,
+   "game": "PHI @ CHI",
+   "start_utc": "2026-12-27T20:00:00+00:00",
+   "pick": "T. Zegras Under 1.5 shots",
+   "p_model": 0.49481803382762923,
+   "p_market": 0.4237357343901239,
+   "price": 2.25,
+   "ev_raw": 0.11334057611216575,
+   "score": 0.0035541149718752666,
+   "weight": 0.05,
+   "experimental": true,
+   "p_push": 0.0,
+   "captured_at": "2026-12-27T17:03:01+00:00",
+   "leg": {
+    "game_id": 2026020612,
+    "decimal": 2.25,
+    "p_model": 0.49481803382762923,
+    "p_market": 0.4237357343901239,
+    "market": "player_sog",
+    "side": "under",
+    "point": 1.5,
+    "player_id": 8481533
+   },
+   "recommended": false,
+   "note": "experimental player model, paper-traded only",
+   "stat": "sog",
+   "player_id": 8481533,
+   "line": 1.5,
+   "rank": 27,
+   "has_edge": true
+  },
+  {
+   "kind": "player_points",
+   "type": "Player points",
+   "game_id": 2026020612,
+   "game": "PHI @ CHI",
+   "start_utc": "2026-12-27T20:00:00+00:00",
+   "pick": "T. Bertuzzi Under 0.5 points",
+   "p_model": 0.5605629732040044,
+   "p_market": 0.4934097106328842,
+   "price": 2.0,
+   "ev_raw": 0.12112594640800878,
+   "score": 0.00335766312855601,
+   "weight": 0.05,
+   "experimental": true,
+   "p_push": 0.0,
+   "captured_at": "2026-12-27T17:03:11+00:00",
+   "leg": {
+    "game_id": 2026020612,
+    "decimal": 2.0,
+    "p_model": 0.5605629732040044,
+    "p_market": 0.4934097106328842,
+    "market": "player_points",
+    "side": "under",
+    "point": 0.5,
+    "player_id": 8477479
+   },
+   "recommended": false,
+   "note": "experimental player model, paper-traded only",
+   "stat": "points",
+   "player_id": 8477479,
+   "line": 0.5,
+   "rank": 28,
+   "has_edge": true
+  },
+  {
+   "kind": "totals",
+   "type": "Total",
+   "game_id": 2026020617,
+   "game": "OTT @ NYI",
+   "start_utc": "2026-12-28T00:00:00+00:00",
+   "pick": "Over 5.5",
+   "p_model": 0.5842223258262348,
+   "p_market": 0.5175242765297049,
+   "price": 1.89,
+   "ev_raw": 0.10418019581158366,
+   "score": 0.003334902464826495,
+   "weight": 0.05,
+   "experimental": true,
+   "p_push": 0.0,
+   "captured_at": "2026-12-27T17:02:51+00:00",
+   "leg": {
+    "game_id": 2026020617,
+    "decimal": 1.89,
+    "p_model": 0.5842223258262348,
+    "p_market": 0.5175242765297049,
+    "market": "totals",
+    "side": "over",
+    "point": 5.5,
+    "player_id": 0
+   },
+   "recommended": false,
+   "note": "experimental goals model, paper-traded only",
+   "line": 5.5,
+   "rank": 29,
+   "has_edge": true
+  },
+  {
+   "kind": "player_points",
+   "type": "Player points",
+   "game_id": 2026020614,
+   "game": "NYR @ STL",
+   "start_utc": "2026-12-27T22:00:00+00:00",
+   "pick": "V. Tarasenko Over 0.5 points",
+   "p_model": 0.4366086499237595,
+   "p_market": 0.37202581930195383,
+   "price": 2.6,
+   "ev_raw": 0.13518248980177472,
+   "score": 0.0032291415310902825,
+   "weight": 0.05,
+   "experimental": true,
+   "p_push": 0.0,
+   "captured_at": "2026-12-27T17:03:31+00:00",
+   "leg": {
+    "game_id": 2026020614,
+    "decimal": 2.6,
+    "p_model": 0.4366086499237595,
+    "p_market": 0.37202581930195383,
+    "market": "player_points",
+    "side": "over",
+    "point": 0.5,
+    "player_id": 8475765
+   },
+   "recommended": false,
+   "note": "experimental player model, paper-traded only",
+   "stat": "points",
+   "player_id": 8475765,
+   "line": 0.5,
+   "rank": 30,
+   "has_edge": true
+  },
+  {
+   "kind": "player_points",
+   "type": "Player points",
+   "game_id": 2026020614,
+   "game": "NYR @ STL",
+   "start_utc": "2026-12-27T22:00:00+00:00",
+   "pick": "T. Kartye Over 0.5 points",
+   "p_model": 0.42824216083436106,
+   "p_market": 0.3641500844738341,
+   "price": 2.65,
+   "ev_raw": 0.13484172621105683,
+   "score": 0.003204603818026347,
+   "weight": 0.05,
+   "experimental": true,
+   "p_push": 0.0,
+   "captured_at": "2026-12-27T17:03:31+00:00",
+   "leg": {
+    "game_id": 2026020614,
+    "decimal": 2.65,
+    "p_model": 0.42824216083436106,
+    "p_market": 0.3641500844738341,
+    "market": "player_points",
+    "side": "over",
+    "point": 0.5,
+    "player_id": 8481789
+   },
+   "recommended": false,
+   "note": "experimental player model, paper-traded only",
+   "stat": "points",
+   "player_id": 8481789,
+   "line": 0.5,
+   "rank": 31,
+   "has_edge": true
+  },
+  {
+   "kind": "player_sog",
+   "type": "Player shots",
+   "game_id": 2026020614,
+   "game": "NYR @ STL",
+   "start_utc": "2026-12-27T22:00:00+00:00",
+   "pick": "M. McTavish Under 1.5 shots",
+   "p_model": 0.43947895260017933,
+   "p_market": 0.3770437209158938,
+   "price": 2.45,
+   "ev_raw": 0.07672343387043945,
+   "score": 0.003121761584214278,
+   "weight": 0.05,
+   "experimental": true,
+   "p_push": 0.0,
+   "captured_at": "2026-12-27T17:03:21+00:00",
+   "leg": {
+    "game_id": 2026020614,
+    "decimal": 2.45,
+    "p_model": 0.43947895260017933,
+    "p_market": 0.3770437209158938,
+    "market": "player_sog",
+    "side": "under",
+    "point": 1.5,
+    "player_id": 8482745
+   },
+   "recommended": false,
+   "note": "experimental player model, paper-traded only",
+   "stat": "sog",
+   "player_id": 8482745,
+   "line": 1.5,
+   "rank": 32,
+   "has_edge": true
+  },
+  {
+   "kind": "player_points",
+   "type": "Player points",
+   "game_id": 2026020614,
+   "game": "NYR @ STL",
+   "start_utc": "2026-12-27T22:00:00+00:00",
+   "pick": "J. Neighbours Under 0.5 points",
+   "p_model": 0.507588183818664,
+   "p_market": 0.4500960484401758,
+   "price": 2.1,
+   "ev_raw": 0.06593518601919446,
+   "score": 0.0028746067689244094,
+   "weight": 0.05,
+   "experimental": true,
+   "p_push": 0.0,
+   "captured_at": "2026-12-27T17:03:31+00:00",
+   "leg": {
+    "game_id": 2026020614,
+    "decimal": 2.1,
+    "p_model": 0.507588183818664,
+    "p_market": 0.4500960484401758,
+    "market": "player_points",
+    "side": "under",
+    "point": 0.5,
+    "player_id": 8482089
+   },
+   "recommended": false,
+   "note": "experimental player model, paper-traded only",
+   "stat": "points",
+   "player_id": 8482089,
+   "line": 0.5,
+   "rank": 33,
+   "has_edge": true
+  },
+  {
+   "kind": "spreads",
+   "type": "Puck line",
+   "game_id": 2026020612,
+   "game": "PHI @ CHI",
+   "start_utc": "2026-12-27T20:00:00+00:00",
+   "pick": "PHI -1.5",
+   "p_model": 0.4056004161550736,
+   "p_market": 0.3490852147392294,
+   "price": 2.8,
+   "ev_raw": 0.13568116523420592,
+   "score": 0.0028257600707922107,
+   "weight": 0.05,
+   "experimental": true,
+   "p_push": 0.0,
+   "captured_at": "2026-12-27T17:02:51+00:00",
+   "leg": {
+    "game_id": 2026020612,
+    "decimal": 2.8,
+    "p_model": 0.4056004161550736,
+    "p_market": 0.3490852147392294,
+    "market": "spreads",
+    "side": "away",
+    "point": -1.5,
+    "player_id": 0
+   },
+   "recommended": false,
+   "note": "experimental goals model, paper-traded only",
+   "line": -1.5,
+   "rank": 34,
+   "has_edge": true
+  },
+  {
+   "kind": "spreads",
+   "type": "Puck line",
+   "game_id": 2026020616,
+   "game": "BOS @ NJD",
+   "start_utc": "2026-12-28T00:00:00+00:00",
+   "pick": "BOS +1.5",
+   "p_model": 0.6292917801446647,
+   "p_market": 0.5733911544685059,
+   "price": 1.69,
+   "ev_raw": 0.06350310844448331,
+   "score": 0.002795031283807942,
+   "weight": 0.05,
+   "experimental": true,
+   "p_push": 0.0,
+   "captured_at": "2026-12-27T17:02:51+00:00",
+   "leg": {
+    "game_id": 2026020616,
+    "decimal": 1.69,
+    "p_model": 0.6292917801446647,
+    "p_market": 0.5733911544685059,
+    "market": "spreads",
+    "side": "away",
+    "point": 1.5,
+    "player_id": 0
+   },
+   "recommended": false,
+   "note": "experimental goals model, paper-traded only",
+   "line": 1.5,
+   "rank": 35,
+   "has_edge": true
+  },
+  {
+   "kind": "player_sog",
+   "type": "Player shots",
+   "game_id": 2026020614,
+   "game": "NYR @ STL",
+   "start_utc": "2026-12-27T22:00:00+00:00",
+   "pick": "C. McMichael Under 1.5 shots",
+   "p_model": 0.5709467826299063,
+   "p_market": 0.515758149860646,
+   "price": 1.83,
+   "ev_raw": 0.04483261221272855,
+   "score": 0.0027594316384630113,
+   "weight": 0.05,
+   "experimental": true,
+   "p_push": 0.0,
+   "captured_at": "2026-12-27T17:03:21+00:00",
+   "leg": {
+    "game_id": 2026020614,
+    "decimal": 1.83,
+    "p_model": 0.5709467826299063,
+    "p_market": 0.515758149860646,
+    "market": "player_sog",
+    "side": "under",
+    "point": 1.5,
+    "player_id": 8481580
+   },
+   "recommended": false,
+   "note": "experimental player model, paper-traded only",
+   "stat": "sog",
+   "player_id": 8481580,
+   "line": 1.5,
+   "rank": 36,
+   "has_edge": true
+  },
+  {
+   "kind": "player_sog",
+   "type": "Player shots",
+   "game_id": 2026020612,
+   "game": "PHI @ CHI",
+   "start_utc": "2026-12-27T20:00:00+00:00",
+   "pick": "T. Bertuzzi Over 1.5 shots",
+   "p_model": 0.5941393401070738,
+   "p_market": 0.5389629912083974,
+   "price": 1.83,
+   "ev_raw": 0.08727499239594505,
+   "score": 0.00275881744493382,
+   "weight": 0.05,
+   "experimental": true,
+   "p_push": 0.0,
+   "captured_at": "2026-12-27T17:03:01+00:00",
+   "leg": {
+    "game_id": 2026020612,
+    "decimal": 1.83,
+    "p_model": 0.5941393401070738,
+    "p_market": 0.5389629912083974,
+    "market": "player_sog",
+    "side": "over",
+    "point": 1.5,
+    "player_id": 8477479
+   },
+   "recommended": false,
+   "note": "experimental player model, paper-traded only",
+   "stat": "sog",
+   "player_id": 8477479,
+   "line": 1.5,
+   "rank": 37,
+   "has_edge": true
+  },
+  {
+   "kind": "player_points",
+   "type": "Player points",
+   "game_id": 2026020614,
+   "game": "NYR @ STL",
+   "start_utc": "2026-12-27T22:00:00+00:00",
+   "pick": "M. Zibanejad Over 0.5 points",
+   "p_model": 0.6432711122698784,
+   "p_market": 0.5882513170377202,
+   "price": 1.65,
+   "ev_raw": 0.06139733524529939,
+   "score": 0.002750989761607914,
+   "weight": 0.05,
+   "experimental": true,
+   "p_push": 5.551115123125783e-17,
+   "captured_at": "2026-12-27T17:03:31+00:00",
+   "leg": {
+    "game_id": 2026020614,
+    "decimal": 1.65,
+    "p_model": 0.6432711122698784,
+    "p_market": 0.5882513170377202,
+    "market": "player_points",
+    "side": "over",
+    "point": 0.5,
+    "player_id": 8476459
+   },
+   "recommended": false,
+   "note": "experimental player model, paper-traded only",
+   "stat": "points",
+   "player_id": 8476459,
+   "line": 0.5,
+   "rank": 38,
+   "has_edge": true
+  },
+  {
+   "kind": "player_sog",
+   "type": "Player shots",
+   "game_id": 2026020612,
+   "game": "PHI @ CHI",
+   "start_utc": "2026-12-27T20:00:00+00:00",
+   "pick": "T. Foerster Under 1.5 shots",
+   "p_model": 0.44596757544781374,
+   "p_market": 0.3947486083214248,
+   "price": 2.4,
+   "ev_raw": 0.07032218107475297,
+   "score": 0.0025609483563194483,
+   "weight": 0.05,
+   "experimental": true,
+   "p_push": 0.0,
+   "captured_at": "2026-12-27T17:03:01+00:00",
+   "leg": {
+    "game_id": 2026020612,
+    "decimal": 2.4,
+    "p_model": 0.44596757544781374,
+    "p_market": 0.3947486083214248,
+    "market": "player_sog",
+    "side": "under",
+    "point": 1.5,
+    "player_id": 8482159
+   },
+   "recommended": false,
+   "note": "experimental player model, paper-traded only",
+   "stat": "sog",
+   "player_id": 8482159,
+   "line": 1.5,
+   "rank": 39,
+   "has_edge": true
+  },
+  {
+   "kind": "player_points",
+   "type": "Player points",
+   "game_id": 2026020612,
+   "game": "PHI @ CHI",
+   "start_utc": "2026-12-27T20:00:00+00:00",
+   "pick": "T. Foerster Under 0.5 points",
+   "p_model": 0.573365387628521,
+   "p_market": 0.5270953788496928,
+   "price": 1.83,
+   "ev_raw": 0.04925865936019341,
+   "score": 0.002313500438941407,
+   "weight": 0.05,
+   "experimental": true,
+   "p_push": 0.0,
+   "captured_at": "2026-12-27T17:03:11+00:00",
+   "leg": {
+    "game_id": 2026020612,
+    "decimal": 1.83,
+    "p_model": 0.573365387628521,
+    "p_market": 0.5270953788496928,
+    "market": "player_points",
+    "side": "under",
+    "point": 0.5,
+    "player_id": 8482159
+   },
+   "recommended": false,
+   "note": "experimental player model, paper-traded only",
+   "stat": "points",
+   "player_id": 8482159,
+   "line": 0.5,
+   "rank": 40,
+   "has_edge": true
+  },
+  {
+   "kind": "totals",
+   "type": "Total",
+   "game_id": 2026020612,
+   "game": "PHI @ CHI",
+   "start_utc": "2026-12-27T20:00:00+00:00",
+   "pick": "Over 6",
+   "p_model": 0.523343322420607,
+   "p_market": 0.47735634034530405,
+   "price": 2.02,
+   "ev_raw": 0.04998266574050686,
+   "score": 0.002299349103765147,
+   "weight": 0.05,
+   "experimental": true,
+   "p_push": 0.12546640420359995,
+   "captured_at": "2026-12-27T17:02:51+00:00",
+   "leg": {
+    "game_id": 2026020612,
+    "decimal": 2.02,
+    "p_model": 0.523343322420607,
+    "p_market": 0.47735634034530405,
+    "market": "totals",
+    "side": "over",
+    "point": 6.0,
+    "player_id": 0
+   },
+   "recommended": false,
+   "note": "experimental goals model, paper-traded only",
+   "line": 6.0,
+   "rank": 41,
+   "has_edge": true
+  },
+  {
+   "kind": "player_sog",
+   "type": "Player shots",
+   "game_id": 2026020612,
+   "game": "PHI @ CHI",
+   "start_utc": "2026-12-27T20:00:00+00:00",
+   "pick": "J. Drysdale Under 1.5 shots",
+   "p_model": 0.596080783490055,
+   "p_market": 0.5521577266330611,
+   "price": 1.71,
+   "ev_raw": 0.01929813976799405,
+   "score": 0.002196152842849697,
+   "weight": 0.05,
+   "experimental": true,
+   "p_push": 0.0,
+   "captured_at": "2026-12-27T17:03:01+00:00",
+   "leg": {
+    "game_id": 2026020612,
+    "decimal": 1.71,
+    "p_model": 0.596080783490055,
+    "p_market": 0.5521577266330611,
+    "market": "player_sog",
+    "side": "under",
+    "point": 1.5,
+    "player_id": 8482142
+   },
+   "recommended": false,
+   "note": "experimental player model, paper-traded only",
+   "stat": "sog",
+   "player_id": 8482142,
+   "line": 1.5,
+   "rank": 42,
+   "has_edge": true
+  },
+  {
+   "kind": "player_points",
+   "type": "Player points",
+   "game_id": 2026020614,
+   "game": "NYR @ STL",
+   "start_utc": "2026-12-27T22:00:00+00:00",
+   "pick": "P. Broberg Over 0.5 points",
+   "p_model": 0.5309376056766074,
+   "p_market": 0.4914664582644353,
+   "price": 1.93,
+   "ev_raw": 0.024709578955852296,
+   "score": 0.001973557370608606,
+   "weight": 0.05,
+   "experimental": true,
+   "p_push": 0.0,
+   "captured_at": "2026-12-27T17:03:31+00:00",
+   "leg": {
+    "game_id": 2026020614,
+    "decimal": 1.93,
+    "p_model": 0.5309376056766074,
+    "p_market": 0.4914664582644353,
+    "market": "player_points",
+    "side": "over",
+    "point": 0.5,
+    "player_id": 8481598
+   },
+   "recommended": false,
+   "note": "experimental player model, paper-traded only",
+   "stat": "points",
+   "player_id": 8481598,
+   "line": 0.5,
+   "rank": 43,
+   "has_edge": true
+  },
+  {
+   "kind": "totals",
+   "type": "Total",
+   "game_id": 2026020614,
+   "game": "NYR @ STL",
+   "start_utc": "2026-12-27T22:00:00+00:00",
+   "pick": "Under 6.5",
+   "p_model": 0.552094201225958,
+   "p_market": 0.5141841710023131,
+   "price": 1.91,
+   "ev_raw": 0.054499924341579686,
+   "score": 0.001895501511182246,
+   "weight": 0.05,
+   "experimental": true,
+   "p_push": 0.0,
+   "captured_at": "2026-12-27T17:02:51+00:00",
+   "leg": {
+    "game_id": 2026020614,
+    "decimal": 1.91,
+    "p_model": 0.552094201225958,
+    "p_market": 0.5141841710023131,
+    "market": "totals",
+    "side": "under",
+    "point": 6.5,
+    "player_id": 0
+   },
+   "recommended": false,
+   "note": "experimental goals model, paper-traded only",
+   "line": 6.5,
+   "rank": 44,
+   "has_edge": true
+  },
+  {
+   "kind": "player_points",
+   "type": "Player points",
+   "game_id": 2026020612,
+   "game": "PHI @ CHI",
+   "start_utc": "2026-12-27T20:00:00+00:00",
+   "pick": "P. Kane Under 0.5 points",
+   "p_model": 0.45485172808936924,
+   "p_market": 0.4186423249608866,
+   "price": 2.25,
+   "ev_raw": 0.02341638820108083,
+   "score": 0.0018104701564241321,
+   "weight": 0.05,
+   "experimental": true,
+   "p_push": 0.0,
+   "captured_at": "2026-12-27T17:03:11+00:00",
+   "leg": {
+    "game_id": 2026020612,
+    "decimal": 2.25,
+    "p_model": 0.45485172808936924,
+    "p_market": 0.4186423249608866,
+    "market": "player_points",
+    "side": "under",
+    "point": 0.5,
+    "player_id": 8474141
+   },
+   "recommended": false,
+   "note": "experimental player model, paper-traded only",
+   "stat": "points",
+   "player_id": 8474141,
+   "line": 0.5,
+   "rank": 45,
+   "has_edge": true
+  },
+  {
+   "kind": "player_points",
+   "type": "Player points",
+   "game_id": 2026020612,
+   "game": "PHI @ CHI",
+   "start_utc": "2026-12-27T20:00:00+00:00",
+   "pick": "J. Drysdale Under 0.5 points",
+   "p_model": 0.595097823255093,
+   "p_market": 0.5596925470473002,
+   "price": 1.69,
+   "ev_raw": 0.005715321301107079,
+   "score": 0.0017702638103896384,
+   "weight": 0.05,
+   "experimental": true,
+   "p_push": 0.0,
+   "captured_at": "2026-12-27T17:03:11+00:00",
+   "leg": {
+    "game_id": 2026020612,
+    "decimal": 1.69,
+    "p_model": 0.595097823255093,
+    "p_market": 0.5596925470473002,
+    "market": "player_points",
+    "side": "under",
+    "point": 0.5,
+    "player_id": 8482142
+   },
+   "recommended": false,
+   "note": "experimental player model, paper-traded only",
+   "stat": "points",
+   "player_id": 8482142,
+   "line": 0.5,
+   "rank": 46,
+   "has_edge": true
+  },
+  {
+   "kind": "spreads",
+   "type": "Puck line",
+   "game_id": 2026020614,
+   "game": "NYR @ STL",
+   "start_utc": "2026-12-27T22:00:00+00:00",
+   "pick": "NYR +1.5",
+   "p_model": 0.6997006879253532,
+   "p_market": 0.6666520405476692,
+   "price": 1.48,
+   "ev_raw": 0.03555701812952278,
+   "score": 0.0016524323688841991,
+   "weight": 0.05,
+   "experimental": true,
+   "p_push": 0.0,
+   "captured_at": "2026-12-27T17:02:51+00:00",
+   "leg": {
+    "game_id": 2026020614,
+    "decimal": 1.48,
+    "p_model": 0.6997006879253532,
+    "p_market": 0.6666520405476692,
+    "market": "spreads",
+    "side": "away",
+    "point": 1.5,
+    "player_id": 0
+   },
+   "recommended": false,
+   "note": "experimental goals model, paper-traded only",
+   "line": 1.5,
+   "rank": 47,
+   "has_edge": true
+  },
+  {
+   "kind": "player_points",
+   "type": "Player points",
+   "game_id": 2026020614,
+   "game": "NYR @ STL",
+   "start_utc": "2026-12-27T22:00:00+00:00",
+   "pick": "R. Thomas Over 0.5 points",
+   "p_model": 0.6774432175068574,
+   "p_market": 0.6477729573034583,
+   "price": 1.48,
+   "ev_raw": 0.0026159619101490117,
+   "score": 0.0014835130101699568,
+   "weight": 0.05,
+   "experimental": true,
+   "p_push": 0.0,
+   "captured_at": "2026-12-27T17:03:31+00:00",
+   "leg": {
+    "game_id": 2026020614,
+    "decimal": 1.48,
+    "p_model": 0.6774432175068574,
+    "p_market": 0.6477729573034583,
+    "market": "player_points",
+    "side": "over",
+    "point": 0.5,
+    "player_id": 8480023
+   },
+   "recommended": false,
+   "note": "experimental player model, paper-traded only",
+   "stat": "points",
+   "player_id": 8480023,
+   "line": 0.5,
+   "rank": 48,
+   "has_edge": true
+  },
+  {
+   "kind": "player_sog",
+   "type": "Player shots",
+   "game_id": 2026020612,
+   "game": "PHI @ CHI",
+   "start_utc": "2026-12-27T20:00:00+00:00",
+   "pick": "P. Kane Under 2.5 shots",
+   "p_model": 0.624184581090256,
+   "p_market": 0.5968301948465431,
+   "price": 1.62,
+   "ev_raw": 0.011179021366214736,
+   "score": 0.0013677193121856446,
+   "weight": 0.05,
+   "experimental": true,
+   "p_push": 0.0,
+   "captured_at": "2026-12-27T17:03:01+00:00",
+   "leg": {
+    "game_id": 2026020612,
+    "decimal": 1.62,
+    "p_model": 0.624184581090256,
+    "p_market": 0.5968301948465431,
+    "market": "player_sog",
+    "side": "under",
+    "point": 2.5,
+    "player_id": 8474141
+   },
+   "recommended": false,
+   "note": "experimental player model, paper-traded only",
+   "stat": "sog",
+   "player_id": 8474141,
+   "line": 2.5,
+   "rank": 49,
+   "has_edge": true
+  },
+  {
+   "kind": "spreads",
+   "type": "Puck line",
+   "game_id": 2026020613,
+   "game": "EDM @ CBJ",
+   "start_utc": "2026-12-27T23:00:00+00:00",
+   "pick": "EDM -1.5",
+   "p_model": 0.40991521642809603,
+   "p_market": 0.38272020887003355,
+   "price": 2.53,
+   "ev_raw": 0.03708549756308288,
+   "score": 0.001359750377903124,
+   "weight": 0.05,
+   "experimental": true,
+   "p_push": 0.0,
+   "captured_at": "2026-12-27T17:02:51+00:00",
+   "leg": {
+    "game_id": 2026020613,
+    "decimal": 2.53,
+    "p_model": 0.40991521642809603,
+    "p_market": 0.38272020887003355,
+    "market": "spreads",
+    "side": "away",
+    "point": -1.5,
+    "player_id": 0
+   },
+   "recommended": false,
+   "note": "experimental goals model, paper-traded only",
+   "line": -1.5,
+   "rank": 50,
+   "has_edge": true
+  },
+  {
+   "kind": "player_points",
+   "type": "Player points",
+   "game_id": 2026020612,
+   "game": "PHI @ CHI",
+   "start_utc": "2026-12-27T20:00:00+00:00",
+   "pick": "S. Rinzel Under 0.5 points",
+   "p_model": 0.5831537613806219,
+   "p_market": 0.5582493262795334,
+   "price": 1.74,
+   "ev_raw": 0.014687544802282126,
+   "score": 0.0012452217550544264,
+   "weight": 0.05,
+   "experimental": true,
+   "p_push": 0.0,
+   "captured_at": "2026-12-27T17:03:11+00:00",
+   "leg": {
+    "game_id": 2026020612,
+    "decimal": 1.74,
+    "p_model": 0.5831537613806219,
+    "p_market": 0.5582493262795334,
+    "market": "player_points",
+    "side": "under",
+    "point": 0.5,
+    "player_id": 8483506
+   },
+   "recommended": false,
+   "note": "experimental player model, paper-traded only",
+   "stat": "points",
+   "player_id": 8483506,
+   "line": 0.5,
+   "rank": 51,
+   "has_edge": true
+  },
+  {
+   "kind": "player_sog",
+   "type": "Player shots",
+   "game_id": 2026020614,
+   "game": "NYR @ STL",
+   "start_utc": "2026-12-27T22:00:00+00:00",
+   "pick": "J. Neighbours Under 1.5 shots",
+   "p_model": 0.4944523295637723,
+   "p_market": 0.47002787799499246,
+   "price": 2.0,
+   "ev_raw": -0.01109534087245545,
+   "score": 0.0012212225784389908,
+   "weight": 0.05,
+   "experimental": true,
+   "p_push": 0.0,
+   "captured_at": "2026-12-27T17:03:21+00:00",
+   "leg": {
+    "game_id": 2026020614,
+    "decimal": 2.0,
+    "p_model": 0.4944523295637723,
+    "p_market": 0.47002787799499246,
+    "market": "player_sog",
+    "side": "under",
+    "point": 1.5,
+    "player_id": 8482089
+   },
+   "recommended": false,
+   "note": "experimental player model, paper-traded only",
+   "stat": "sog",
+   "player_id": 8482089,
+   "line": 1.5,
+   "rank": 52,
+   "has_edge": true
+  },
+  {
+   "kind": "player_sog",
+   "type": "Player shots",
+   "game_id": 2026020614,
+   "game": "NYR @ STL",
+   "start_utc": "2026-12-27T22:00:00+00:00",
+   "pick": "A. Lafreni\u00e8re Over 2.5 shots",
+   "p_model": 0.43322555824837305,
+   "p_market": 0.40899403800872686,
+   "price": 2.3,
+   "ev_raw": -0.0035812160287420625,
+   "score": 0.00121157601198231,
+   "weight": 0.05,
+   "experimental": true,
+   "p_push": 0.0,
+   "captured_at": "2026-12-27T17:03:21+00:00",
+   "leg": {
+    "game_id": 2026020614,
+    "decimal": 2.3,
+    "p_model": 0.43322555824837305,
+    "p_market": 0.40899403800872686,
+    "market": "player_sog",
+    "side": "over",
+    "point": 2.5,
+    "player_id": 8482109
+   },
+   "recommended": false,
+   "note": "experimental player model, paper-traded only",
+   "stat": "sog",
+   "player_id": 8482109,
+   "line": 2.5,
+   "rank": 53,
+   "has_edge": true
+  },
+  {
+   "kind": "player_sog",
+   "type": "Player shots",
+   "game_id": 2026020612,
+   "game": "PHI @ CHI",
+   "start_utc": "2026-12-27T20:00:00+00:00",
+   "pick": "F. Nazar Over 1.5 shots",
+   "p_model": 0.6326217038058197,
+   "p_market": 0.6091907971284715,
+   "price": 1.57,
+   "ev_raw": -0.0067839250248629135,
+   "score": 0.001171545333867413,
+   "weight": 0.05,
+   "experimental": true,
+   "p_push": 5.551115123125783e-17,
+   "captured_at": "2026-12-27T17:03:01+00:00",
+   "leg": {
+    "game_id": 2026020612,
+    "decimal": 1.57,
+    "p_model": 0.6326217038058197,
+    "p_market": 0.6091907971284715,
+    "market": "player_sog",
+    "side": "over",
+    "point": 1.5,
+    "player_id": 8483493
+   },
+   "recommended": false,
+   "note": "experimental player model, paper-traded only",
+   "stat": "sog",
+   "player_id": 8483493,
+   "line": 1.5,
+   "rank": 54,
+   "has_edge": true
+  },
+  {
+   "kind": "player_points",
+   "type": "Player points",
+   "game_id": 2026020614,
+   "game": "NYR @ STL",
+   "start_utc": "2026-12-27T22:00:00+00:00",
+   "pick": "G. Perreault Under 0.5 points",
+   "p_model": 0.5399297032178738,
+   "p_market": 0.5166820968249184,
+   "price": 1.87,
+   "ev_raw": 0.00966854501742409,
+   "score": 0.0011623803196477711,
+   "weight": 0.05,
+   "experimental": true,
+   "p_push": 0.0,
+   "captured_at": "2026-12-27T17:03:31+00:00",
+   "leg": {
+    "game_id": 2026020614,
+    "decimal": 1.87,
+    "p_model": 0.5399297032178738,
+    "p_market": 0.5166820968249184,
+    "market": "player_points",
+    "side": "under",
+    "point": 0.5,
+    "player_id": 8484210
+   },
+   "recommended": false,
+   "note": "experimental player model, paper-traded only",
+   "stat": "points",
+   "player_id": 8484210,
+   "line": 0.5,
+   "rank": 55,
+   "has_edge": true
+  },
+  {
+   "kind": "player_points",
+   "type": "Player points",
+   "game_id": 2026020612,
+   "game": "PHI @ CHI",
+   "start_utc": "2026-12-27T20:00:00+00:00",
+   "pick": "C. Dvorak Over 0.5 points",
+   "p_model": 0.4835744796303968,
+   "p_market": 0.4647807430771696,
+   "price": 2.05,
+   "ev_raw": -0.008672316757686649,
+   "score": 0.0009396868276613596,
+   "weight": 0.05,
+   "experimental": true,
+   "p_push": 0.0,
+   "captured_at": "2026-12-27T17:03:11+00:00",
+   "leg": {
+    "game_id": 2026020612,
+    "decimal": 2.05,
+    "p_model": 0.4835744796303968,
+    "p_market": 0.4647807430771696,
+    "market": "player_points",
+    "side": "over",
+    "point": 0.5,
+    "player_id": 8477989
+   },
+   "recommended": false,
+   "note": "experimental player model, paper-traded only",
+   "stat": "points",
+   "player_id": 8477989,
+   "line": 0.5,
+   "rank": 56,
+   "has_edge": true
+  },
+  {
+   "kind": "player_sog",
+   "type": "Player shots",
+   "game_id": 2026020612,
+   "game": "PHI @ CHI",
+   "start_utc": "2026-12-27T20:00:00+00:00",
+   "pick": "C. Dvorak Under 1.5 shots",
+   "p_model": 0.4847184853847132,
+   "p_market": 0.4659993867946527,
+   "price": 2.05,
+   "ev_raw": -0.006327104961338037,
+   "score": 0.0009359549295030246,
+   "weight": 0.05,
+   "experimental": true,
+   "p_push": 0.0,
+   "captured_at": "2026-12-27T17:03:01+00:00",
+   "leg": {
+    "game_id": 2026020612,
+    "decimal": 2.05,
+    "p_model": 0.4847184853847132,
+    "p_market": 0.4659993867946527,
+    "market": "player_sog",
+    "side": "under",
+    "point": 1.5,
+    "player_id": 8477989
+   },
+   "recommended": false,
+   "note": "experimental player model, paper-traded only",
+   "stat": "sog",
+   "player_id": 8477989,
+   "line": 1.5,
+   "rank": 57,
+   "has_edge": true
+  },
+  {
+   "kind": "player_sog",
+   "type": "Player shots",
+   "game_id": 2026020614,
+   "game": "NYR @ STL",
+   "start_utc": "2026-12-27T22:00:00+00:00",
+   "pick": "P. Broberg Over 1.5 shots",
+   "p_model": 0.5559805632538105,
+   "p_market": 0.5387258939888063,
+   "price": 1.77,
+   "ev_raw": -0.015914403040755365,
+   "score": 0.0008627334632502093,
+   "weight": 0.05,
+   "experimental": true,
+   "p_push": 0.0,
+   "captured_at": "2026-12-27T17:03:21+00:00",
+   "leg": {
+    "game_id": 2026020614,
+    "decimal": 1.77,
+    "p_model": 0.5559805632538105,
+    "p_market": 0.5387258939888063,
+    "market": "player_sog",
+    "side": "over",
+    "point": 1.5,
+    "player_id": 8481598
+   },
+   "recommended": false,
+   "note": "experimental player model, paper-traded only",
+   "stat": "sog",
+   "player_id": 8481598,
+   "line": 1.5,
+   "rank": 58,
+   "has_edge": true
+  },
+  {
+   "kind": "totals",
+   "type": "Total",
+   "game_id": 2026020613,
+   "game": "EDM @ CBJ",
+   "start_utc": "2026-12-27T23:00:00+00:00",
+   "pick": "Over 6",
+   "p_model": 0.5174044927635053,
+   "p_market": 0.5006889329805997,
+   "price": 1.93,
+   "ev_raw": -0.001232240522715644,
+   "score": 0.0008357779891452811,
+   "weight": 0.05,
+   "experimental": true,
+   "p_push": 0.12565444118210273,
+   "captured_at": "2026-12-27T17:02:51+00:00",
+   "leg": {
+    "game_id": 2026020613,
+    "decimal": 1.93,
+    "p_model": 0.5174044927635053,
+    "p_market": 0.5006889329805997,
+    "market": "totals",
+    "side": "over",
+    "point": 6.0,
+    "player_id": 0
+   },
+   "recommended": false,
+   "note": "experimental goals model, paper-traded only",
+   "line": 6.0,
+   "rank": 59,
+   "has_edge": true
+  },
+  {
+   "kind": "player_sog",
+   "type": "Player shots",
+   "game_id": 2026020612,
+   "game": "PHI @ CHI",
+   "start_utc": "2026-12-27T20:00:00+00:00",
+   "pick": "A. Frondell Over 1.5 shots",
+   "p_model": 0.6124951985175207,
+   "p_market": 0.5960888614161336,
+   "price": 1.62,
+   "ev_raw": -0.007757778401616455,
+   "score": 0.000820316855069353,
+   "weight": 0.05,
+   "experimental": true,
+   "p_push": 0.0,
+   "captured_at": "2026-12-27T17:03:01+00:00",
+   "leg": {
+    "game_id": 2026020612,
+    "decimal": 1.62,
+    "p_model": 0.6124951985175207,
+    "p_market": 0.5960888614161336,
+    "market": "player_sog",
+    "side": "over",
+    "point": 1.5,
+    "player_id": 8485391
+   },
+   "recommended": false,
+   "note": "experimental player model, paper-traded only",
+   "stat": "sog",
+   "player_id": 8485391,
+   "line": 1.5,
+   "rank": 60,
+   "has_edge": true
+  },
+  {
+   "kind": "player_points",
+   "type": "Player points",
+   "game_id": 2026020614,
+   "game": "NYR @ STL",
+   "start_utc": "2026-12-27T22:00:00+00:00",
+   "pick": "C. McMichael Under 0.5 points",
+   "p_model": 0.6126454129733048,
+   "p_market": 0.6007084241645069,
+   "price": 1.57,
+   "ev_raw": -0.03814670163191147,
+   "score": 0.000596849440439895,
+   "weight": 0.05,
+   "experimental": true,
+   "p_push": 0.0,
+   "captured_at": "2026-12-27T17:03:31+00:00",
+   "leg": {
+    "game_id": 2026020614,
+    "decimal": 1.57,
+    "p_model": 0.6126454129733048,
+    "p_market": 0.6007084241645069,
+    "market": "player_points",
+    "side": "under",
+    "point": 0.5,
+    "player_id": 8481580
+   },
+   "recommended": false,
+   "note": "experimental player model, paper-traded only",
+   "stat": "points",
+   "player_id": 8481580,
+   "line": 0.5,
+   "rank": 61,
+   "has_edge": true
+  },
+  {
+   "kind": "spreads",
+   "type": "Puck line",
+   "game_id": 2026020618,
+   "game": "COL @ ANA",
+   "start_utc": "2026-12-28T01:00:00+00:00",
+   "pick": "ANA +1.5",
+   "p_model": 0.6121421197372601,
+   "p_market": 0.600300977878705,
+   "price": 1.65,
+   "ev_raw": 0.010034497566479061,
+   "score": 0.0005920570929277558,
+   "weight": 0.05,
+   "experimental": true,
+   "p_push": 0.0,
+   "captured_at": "2026-12-27T17:02:51+00:00",
+   "leg": {
+    "game_id": 2026020618,
+    "decimal": 1.65,
+    "p_model": 0.6121421197372601,
+    "p_market": 0.600300977878705,
+    "market": "spreads",
+    "side": "home",
+    "point": 1.5,
+    "player_id": 0
+   },
+   "recommended": false,
+   "note": "experimental goals model, paper-traded only",
+   "line": 1.5,
+   "rank": 62,
+   "has_edge": true
+  },
+  {
+   "kind": "player_sog",
+   "type": "Player shots",
+   "game_id": 2026020614,
+   "game": "NYR @ STL",
+   "start_utc": "2026-12-27T22:00:00+00:00",
+   "pick": "V. Tarasenko Over 1.5 shots",
+   "p_model": 0.49733252497330527,
+   "p_market": 0.48568869501955764,
+   "price": 1.97,
+   "ev_raw": -0.02025492580258864,
+   "score": 0.0005821914976873816,
+   "weight": 0.05,
+   "experimental": true,
+   "p_push": 0.0,
+   "captured_at": "2026-12-27T17:03:21+00:00",
+   "leg": {
+    "game_id": 2026020614,
+    "decimal": 1.97,
+    "p_model": 0.49733252497330527,
+    "p_market": 0.48568869501955764,
+    "market": "player_sog",
+    "side": "over",
+    "point": 1.5,
+    "player_id": 8475765
+   },
+   "recommended": false,
+   "note": "experimental player model, paper-traded only",
+   "stat": "sog",
+   "player_id": 8475765,
+   "line": 1.5,
+   "rank": 63,
+   "has_edge": true
+  },
+  {
+   "kind": "player_points",
+   "type": "Player points",
+   "game_id": 2026020612,
+   "game": "PHI @ CHI",
+   "start_utc": "2026-12-27T20:00:00+00:00",
+   "pick": "F. Nazar Over 0.5 points",
+   "p_model": 0.4956101084330704,
+   "p_market": 0.48424185013935395,
+   "price": 1.95,
+   "ev_raw": -0.03356028855551274,
+   "score": 0.000568412914685823,
+   "weight": 0.05,
+   "experimental": true,
+   "p_push": 0.0,
+   "captured_at": "2026-12-27T17:03:11+00:00",
+   "leg": {
+    "game_id": 2026020612,
+    "decimal": 1.95,
+    "p_model": 0.4956101084330704,
+    "p_market": 0.48424185013935395,
+    "market": "player_points",
+    "side": "over",
+    "point": 0.5,
+    "player_id": 8483493
+   },
+   "recommended": false,
+   "note": "experimental player model, paper-traded only",
+   "stat": "points",
+   "player_id": 8483493,
+   "line": 0.5,
+   "rank": 64,
+   "has_edge": true
+  },
+  {
+   "kind": "player_sog",
+   "type": "Player shots",
+   "game_id": 2026020614,
+   "game": "NYR @ STL",
+   "start_utc": "2026-12-27T22:00:00+00:00",
+   "pick": "J. Snuggerud Over 2.5 shots",
+   "p_model": 0.49780192261312384,
+   "p_market": 0.48841634246981086,
+   "price": 2.0,
+   "ev_raw": -0.0043961547737523254,
+   "score": 0.0004692790071656489,
+   "weight": 0.05,
+   "experimental": true,
+   "p_push": 0.0,
+   "captured_at": "2026-12-27T17:03:21+00:00",
+   "leg": {
+    "game_id": 2026020614,
+    "decimal": 2.0,
+    "p_model": 0.49780192261312384,
+    "p_market": 0.48841634246981086,
+    "market": "player_sog",
+    "side": "over",
+    "point": 2.5,
+    "player_id": 8483516
+   },
+   "recommended": false,
+   "note": "experimental player model, paper-traded only",
+   "stat": "sog",
+   "player_id": 8483516,
+   "line": 2.5,
+   "rank": 65,
+   "has_edge": true
+  },
+  {
+   "kind": "player_points",
+   "type": "Player points",
+   "game_id": 2026020614,
+   "game": "NYR @ STL",
+   "start_utc": "2026-12-27T22:00:00+00:00",
+   "pick": "P. Dorofeyev Under 0.5 points",
+   "p_model": 0.5717485959514335,
+   "p_market": 0.5631516590296715,
+   "price": 1.67,
+   "ev_raw": -0.04517984476110615,
+   "score": 0.0004298468460881,
+   "weight": 0.05,
+   "experimental": true,
+   "p_push": 0.0,
+   "captured_at": "2026-12-27T17:03:31+00:00",
+   "leg": {
+    "game_id": 2026020614,
+    "decimal": 1.67,
+    "p_model": 0.5717485959514335,
+    "p_market": 0.5631516590296715,
+    "market": "player_points",
+    "side": "under",
+    "point": 0.5,
+    "player_id": 8481604
+   },
+   "recommended": false,
+   "note": "experimental player model, paper-traded only",
+   "stat": "points",
+   "player_id": 8481604,
+   "line": 0.5,
+   "rank": 66,
+   "has_edge": true
+  },
+  {
+   "kind": "player_points",
+   "type": "Player points",
+   "game_id": 2026020614,
+   "game": "NYR @ STL",
+   "start_utc": "2026-12-27T22:00:00+00:00",
+   "pick": "J. Snuggerud Over 0.5 points",
+   "p_model": 0.5998667061155067,
+   "p_market": 0.5918610950366268,
+   "price": 1.65,
+   "ev_raw": -0.010219934909413975,
+   "score": 0.0004002805539439991,
+   "weight": 0.05,
+   "experimental": true,
+   "p_push": 0.0,
+   "captured_at": "2026-12-27T17:03:31+00:00",
+   "leg": {
+    "game_id": 2026020614,
+    "decimal": 1.65,
+    "p_model": 0.5998667061155067,
+    "p_market": 0.5918610950366268,
+    "market": "player_points",
+    "side": "over",
+    "point": 0.5,
+    "player_id": 8483516
+   },
+   "recommended": false,
+   "note": "experimental player model, paper-traded only",
+   "stat": "points",
+   "player_id": 8483516,
+   "line": 0.5,
+   "rank": 67,
+   "has_edge": true
+  },
+  {
+   "kind": "spreads",
+   "type": "Puck line",
+   "game_id": 2026020617,
+   "game": "OTT @ NYI",
+   "start_utc": "2026-12-28T00:00:00+00:00",
+   "pick": "NYI +1.5",
+   "p_model": 0.6097234911946235,
+   "p_market": 0.6037897985177201,
+   "price": 1.61,
+   "ev_raw": -0.018345179176656012,
+   "score": 0.0002966846338451734,
+   "weight": 0.05,
+   "experimental": true,
+   "p_push": 0.0,
+   "captured_at": "2026-12-27T17:02:51+00:00",
+   "leg": {
+    "game_id": 2026020617,
+    "decimal": 1.61,
+    "p_model": 0.6097234911946235,
+    "p_market": 0.6037897985177201,
+    "market": "spreads",
+    "side": "home",
+    "point": 1.5,
+    "player_id": 0
+   },
+   "recommended": false,
+   "note": "experimental goals model, paper-traded only",
+   "line": 1.5,
+   "rank": 68,
+   "has_edge": true
+  },
+  {
+   "kind": "player_points",
+   "type": "Player points",
+   "game_id": 2026020614,
+   "game": "NYR @ STL",
+   "start_utc": "2026-12-27T22:00:00+00:00",
+   "pick": "D. Holloway Over 0.5 points",
+   "p_model": 0.5047228612073302,
+   "p_market": 0.4990364696247049,
+   "price": 1.91,
+   "ev_raw": -0.03597933509399931,
+   "score": 0.0002843195791312675,
+   "weight": 0.05,
+   "experimental": true,
+   "p_push": 0.0,
+   "captured_at": "2026-12-27T17:03:31+00:00",
+   "leg": {
+    "game_id": 2026020614,
+    "decimal": 1.91,
+    "p_model": 0.5047228612073302,
+    "p_market": 0.4990364696247049,
+    "market": "player_points",
+    "side": "over",
+    "point": 0.5,
+    "player_id": 8482077
+   },
+   "recommended": false,
+   "note": "experimental player model, paper-traded only",
+   "stat": "points",
+   "player_id": 8482077,
+   "line": 0.5,
+   "rank": 69,
+   "has_edge": true
+  },
+  {
+   "kind": "player_points",
+   "type": "Player points",
+   "game_id": 2026020612,
+   "game": "PHI @ CHI",
+   "start_utc": "2026-12-27T20:00:00+00:00",
+   "pick": "A. Frondell Over 0.5 points",
+   "p_model": 0.43495881463413033,
+   "p_market": 0.4313416479412306,
+   "price": 2.2,
+   "ev_raw": -0.04309060780491325,
+   "score": 0.00018085833464498715,
+   "weight": 0.05,
+   "experimental": true,
+   "p_push": 0.0,
+   "captured_at": "2026-12-27T17:03:11+00:00",
+   "leg": {
+    "game_id": 2026020612,
+    "decimal": 2.2,
+    "p_model": 0.43495881463413033,
+    "p_market": 0.4313416479412306,
+    "market": "player_points",
+    "side": "over",
+    "point": 0.5,
+    "player_id": 8485391
+   },
+   "recommended": false,
+   "note": "experimental player model, paper-traded only",
+   "stat": "points",
+   "player_id": 8485391,
+   "line": 0.5,
+   "rank": 70,
+   "has_edge": true
+  },
+  {
+   "kind": "player_sog",
+   "type": "Player shots",
+   "game_id": 2026020614,
+   "game": "NYR @ STL",
+   "start_utc": "2026-12-27T22:00:00+00:00",
+   "pick": "G. Perreault Over 1.5 shots",
+   "p_model": 0.5983517327929766,
+   "p_market": 0.5949042556835374,
+   "price": 1.61,
+   "ev_raw": -0.036653710203307543,
+   "score": 0.00017237385547195784,
+   "weight": 0.05,
+   "experimental": true,
+   "p_push": 5.551115123125783e-17,
+   "captured_at": "2026-12-27T17:03:21+00:00",
+   "leg": {
+    "game_id": 2026020614,
+    "decimal": 1.61,
+    "p_model": 0.5983517327929766,
+    "p_market": 0.5949042556835374,
+    "market": "player_sog",
+    "side": "over",
+    "point": 1.5,
+    "player_id": 8484210
+   },
+   "recommended": false,
+   "note": "experimental player model, paper-traded only",
+   "stat": "sog",
+   "player_id": 8484210,
+   "line": 1.5,
+   "rank": 71,
+   "has_edge": true
+  },
+  {
+   "kind": "player_sog",
+   "type": "Player shots",
+   "game_id": 2026020614,
+   "game": "NYR @ STL",
+   "start_utc": "2026-12-27T22:00:00+00:00",
+   "pick": "P. Dorofeyev Over 2.5 shots",
+   "p_model": 0.4310206239824197,
+   "p_market": 0.4282372949729064,
+   "price": 2.2,
+   "ev_raw": -0.05175462723867663,
+   "score": 0.00013916645047566402,
+   "weight": 0.05,
+   "experimental": true,
+   "p_push": 0.0,
+   "captured_at": "2026-12-27T17:03:21+00:00",
+   "leg": {
+    "game_id": 2026020614,
+    "decimal": 2.2,
+    "p_model": 0.4310206239824197,
+    "p_market": 0.4282372949729064,
+    "market": "player_sog",
+    "side": "over",
+    "point": 2.5,
+    "player_id": 8481604
+   },
+   "recommended": false,
+   "note": "experimental player model, paper-traded only",
+   "stat": "sog",
+   "player_id": 8481604,
+   "line": 2.5,
+   "rank": 72,
+   "has_edge": true
+  },
+  {
+   "kind": "player_sog",
+   "type": "Player shots",
+   "game_id": 2026020612,
+   "game": "PHI @ CHI",
+   "start_utc": "2026-12-27T20:00:00+00:00",
+   "pick": "S. Rinzel Under 1.5 shots",
+   "p_model": 0.4504992246419933,
+   "p_market": 0.44794422491419306,
+   "price": 2.2,
+   "ev_raw": -0.008901705787614622,
+   "score": 0.00012774998639001334,
+   "weight": 0.05,
+   "experimental": true,
+   "p_push": 0.0,
+   "captured_at": "2026-12-27T17:03:01+00:00",
+   "leg": {
+    "game_id": 2026020612,
+    "decimal": 2.2,
+    "p_model": 0.4504992246419933,
+    "p_market": 0.44794422491419306,
+    "market": "player_sog",
+    "side": "under",
+    "point": 1.5,
+    "player_id": 8483506
+   },
+   "recommended": false,
+   "note": "experimental player model, paper-traded only",
+   "stat": "sog",
+   "player_id": 8483506,
+   "line": 1.5,
+   "rank": 73,
+   "has_edge": true
+  },
+  {
+   "kind": "player_points",
+   "type": "Player points",
+   "game_id": 2026020612,
+   "game": "PHI @ CHI",
+   "start_utc": "2026-12-27T20:00:00+00:00",
+   "pick": "R. Kantserov Under 0.5 points",
+   "p_model": 0.5056287371374775,
+   "p_market": 0.5032936979905924,
+   "price": 1.87,
+   "ev_raw": -0.05447426155291707,
+   "score": 0.00011675195734425215,
+   "weight": 0.05,
+   "experimental": true,
+   "p_push": 0.0,
+   "captured_at": "2026-12-27T17:03:11+00:00",
+   "leg": {
+    "game_id": 2026020612,
+    "decimal": 1.87,
+    "p_model": 0.5056287371374775,
+    "p_market": 0.5032936979905924,
+    "market": "player_points",
+    "side": "under",
+    "point": 0.5,
+    "player_id": 8484390
+   },
+   "recommended": false,
+   "note": "experimental player model, paper-traded only",
+   "stat": "points",
+   "player_id": 8484390,
+   "line": 0.5,
+   "rank": 74,
+   "has_edge": true
+  },
+  {
+   "kind": "player_sog",
+   "type": "Player shots",
+   "game_id": 2026020612,
+   "game": "PHI @ CHI",
+   "start_utc": "2026-12-27T20:00:00+00:00",
+   "pick": "R. Kantserov Over 1.5 shots",
+   "p_model": 0.538789230325799,
+   "p_market": 0.5366212613975472,
+   "price": 1.78,
+   "ev_raw": -0.04095517002007787,
+   "score": 0.00010839844641258867,
+   "weight": 0.05,
+   "experimental": true,
+   "p_push": 0.0,
+   "captured_at": "2026-12-27T17:03:01+00:00",
+   "leg": {
+    "game_id": 2026020612,
+    "decimal": 1.78,
+    "p_model": 0.538789230325799,
+    "p_market": 0.5366212613975472,
+    "market": "player_sog",
+    "side": "over",
+    "point": 1.5,
+    "player_id": 8484390
+   },
+   "recommended": false,
+   "note": "experimental player model, paper-traded only",
+   "stat": "sog",
+   "player_id": 8484390,
+   "line": 1.5,
+   "rank": 75,
+   "has_edge": true
+  },
+  {
+   "kind": "player_points",
+   "type": "Player points",
+   "game_id": 2026020612,
+   "game": "PHI @ CHI",
+   "start_utc": "2026-12-27T20:00:00+00:00",
+   "pick": "D. Barkey Under 0.5 points",
+   "p_model": 0.5241500502554265,
+   "p_market": 0.5229592162583263,
+   "price": 1.8,
+   "ev_raw": -0.05652990954023229,
+   "score": 5.954169985500913e-05,
+   "weight": 0.05,
+   "experimental": true,
+   "p_push": 0.0,
+   "captured_at": "2026-12-27T17:03:11+00:00",
+   "leg": {
+    "game_id": 2026020612,
+    "decimal": 1.8,
+    "p_model": 0.5241500502554265,
+    "p_market": 0.5229592162583263,
+    "market": "player_points",
+    "side": "under",
+    "point": 0.5,
+    "player_id": 8484142
+   },
+   "recommended": false,
+   "note": "experimental player model, paper-traded only",
+   "stat": "points",
+   "player_id": 8484142,
+   "line": 0.5,
+   "rank": 76,
+   "has_edge": true
+  },
+  {
+   "kind": "player_sog",
+   "type": "Player shots",
+   "game_id": 2026020614,
+   "game": "NYR @ STL",
+   "start_utc": "2026-12-27T22:00:00+00:00",
+   "pick": "R. Thomas Over 1.5 shots",
+   "p_model": 0.5233520294291273,
+   "p_market": 0.5224253260586244,
+   "price": 1.81,
+   "ev_raw": -0.05273282673327956,
+   "score": 4.633516852514674e-05,
+   "weight": 0.05,
+   "experimental": true,
+   "p_push": 0.0,
+   "captured_at": "2026-12-27T17:03:21+00:00",
+   "leg": {
+    "game_id": 2026020614,
+    "decimal": 1.81,
+    "p_model": 0.5233520294291273,
+    "p_market": 0.5224253260586244,
+    "market": "player_sog",
+    "side": "over",
+    "point": 1.5,
+    "player_id": 8480023
+   },
+   "recommended": false,
+   "note": "experimental player model, paper-traded only",
+   "stat": "sog",
+   "player_id": 8480023,
+   "line": 1.5,
+   "rank": 77,
    "has_edge": true
   }
  ],
  "evidence": [
   [
-   "Model vs market, 594 games",
-   "log loss +0.0090 (95% interval +0.0016 to +0.0163). The model's probabilities are WORSE than the market's closing probabilities (the interval is above zero)."
+   "Model vs market, 605 games",
+   "log loss +0.0086 (95% interval +0.0012 to +0.0159). The model's probabilities are WORSE than the market's closing probabilities (the interval is above zero)."
   ],
   [
    "Moneyline picks, one per game",
@@ -3205,25 +8606,25 @@
    "strategy": "parlay_top2",
    "description": "The model's 2 best-ranked picks from different games combined into one ticket",
    "n_legs": 2,
-   "decimal": 5.1324,
-   "p_model": 0.19574902878374797,
-   "p_market": 0.18260201472531556,
+   "decimal": 5.0384,
+   "p_model": 0.2011362836454531,
+   "p_market": 0.18773982950866516,
    "stake": 10.0,
-   "ev": 0.004662315329708067,
+   "ev": 0.013405051519250977,
    "legs": [
+    {
+     "label": "BOS moneyline",
+     "game": "BOS @ NJD",
+     "decimal": 2.68,
+     "p_model": 0.37497179564172506,
+     "p_market": 0.35999633221562855
+    },
     {
      "label": "DAL moneyline",
      "game": "DAL @ MTL",
      "decimal": 1.88,
-     "p_model": 0.5340548201193385,
-     "p_market": 0.5190938975518087
-    },
-    {
-     "label": "BOS moneyline",
-     "game": "BOS @ NJD",
-     "decimal": 2.73,
-     "p_model": 0.3665335868329143,
-     "p_market": 0.3517706826963628
+     "p_model": 0.5364037668519291,
+     "p_market": 0.5215048396554602
     }
    ]
   },
@@ -3231,32 +8632,58 @@
    "strategy": "parlay_top3",
    "description": "The model's 3 best-ranked picks from different games combined into one ticket",
    "n_legs": 3,
-   "decimal": 13.087619999999998,
-   "p_model": 0.07674671497049637,
-   "p_market": 0.06901526179991178,
+   "decimal": 11.084480000000001,
+   "p_model": 0.09199016808789233,
+   "p_market": 0.08333667340587562,
    "stake": 10.0,
-   "ev": 0.004431841782167489,
+   "ev": 0.019663178366880807,
    "legs": [
+    {
+     "label": "BOS moneyline",
+     "game": "BOS @ NJD",
+     "decimal": 2.68,
+     "p_model": 0.37497179564172506,
+     "p_market": 0.35999633221562855
+    },
     {
      "label": "DAL moneyline",
      "game": "DAL @ MTL",
      "decimal": 1.88,
-     "p_model": 0.5340548201193385,
-     "p_market": 0.5190938975518087
+     "p_model": 0.5364037668519291,
+     "p_market": 0.5215048396554602
     },
     {
-     "label": "BOS moneyline",
-     "game": "BOS @ NJD",
-     "decimal": 2.73,
-     "p_model": 0.3665335868329143,
-     "p_market": 0.3517706826963628
+     "label": "NYR moneyline",
+     "game": "NYR @ STL",
+     "decimal": 2.2,
+     "p_model": 0.4573524300073338,
+     "p_market": 0.44389447686181693
+    }
+   ]
+  },
+  {
+   "strategy": "parlay_players3",
+   "description": "The 3 best-ranked PLAYER props (shots, points, assists, anytime goals) from different games in one ticket",
+   "n_legs": 2,
+   "decimal": 3.6285,
+   "p_model": 0.39856563223154623,
+   "p_market": 0.2549165821135302,
+   "stake": 10.0,
+   "ev": 0.44619539655216545,
+   "legs": [
+    {
+     "label": "T. Zegras Under 0.5 points",
+     "game": "PHI @ CHI",
+     "decimal": 2.05,
+     "p_model": 0.6093331376858815,
+     "p_market": 0.4729732620318563
     },
     {
-     "label": "ANA moneyline",
-     "game": "COL @ ANA",
-     "decimal": 2.55,
-     "p_model": 0.39206690039459474,
-     "p_market": 0.37795454723613
+     "label": "W. Cuylle Over 1.5 shots",
+     "game": "NYR @ STL",
+     "decimal": 1.77,
+     "p_model": 0.654101357010082,
+     "p_market": 0.538966158506357
     }
    ]
   },
@@ -3264,32 +8691,32 @@
    "strategy": "parlay_favorites_control",
    "description": "CONTROL: flat $10 on the market favourites of 3 different games (no model; shows what parlay margin costs)",
    "n_legs": 3,
-   "decimal": 4.8096,
+   "decimal": 4.732,
    "p_model": 0.1708619857014389,
-   "p_market": 0.19533837764570622,
+   "p_market": 0.19886982154107694,
    "stake": 10.0,
-   "ev": -0.17822219357035962,
+   "ev": -0.1914810836607912,
    "legs": [
     {
      "label": "PHI moneyline",
      "game": "PHI @ CHI",
-     "decimal": 1.67,
+     "decimal": 1.69,
      "p_model": 0.5652771565328062,
-     "p_market": 0.584303628604682
+     "p_market": 0.5786992008363454
     },
     {
      "label": "STL moneyline",
      "game": "NYR @ STL",
-     "decimal": 1.8,
+     "decimal": 1.75,
      "p_model": 0.5187646085867589,
-     "p_market": 0.5450979631095278
+     "p_market": 0.5561055231381831
     },
     {
      "label": "EDM moneyline",
      "game": "EDM @ CBJ",
      "decimal": 1.6,
      "p_model": 0.5826579466542647,
-     "p_market": 0.6133020747865323
+     "p_market": 0.6179577638551335
     }
    ]
   }
@@ -3306,12 +8733,12 @@
   },
   "model": {
    "brier": 0.23608688440716427,
-   "log_loss": 0.664502201946249,
+   "log_loss": 0.6645022019462489,
    "accuracy": 0.5900826446280992
   },
   "vs_market": {
    "n": 605,
-   "model_log_loss": 0.664502201946249,
+   "model_log_loss": 0.6645022019462489,
    "market_close_log_loss": 0.6559126593541301,
    "model_brier": 0.23608688440716427,
    "market_close_brier": 0.23200704842760075
@@ -3320,8 +8747,8 @@
    "n": 23,
    "mean": -0.01360491137322712,
    "ci": [
-    -0.025537042411415946,
-    -0.0004284741943242832
+    -0.025445621758732256,
+    -6.752737927275974e-05
    ],
    "beat_close": 0.2608695652173913,
    "move_pts": 0.27796985923661727
@@ -3340,8 +8767,8 @@
    "staked": 5080.0,
    "profit": -161.70000000000005,
    "roi": -0.03183070866141733,
-   "roi_lo": -0.11181791338582676,
-   "roi_hi": 0.051381397637795256,
+   "roi_lo": -0.11722588582677165,
+   "roi_hi": 0.04958956692913383,
    "win_rate": 0.5039370078740157,
    "avg_clv": null,
    "n_clv": 0.0
@@ -3352,8 +8779,8 @@
    "staked": 4630.0,
    "profit": -124.50000000000004,
    "roi": -0.02688984881209504,
-   "roi_lo": -0.11090712742980562,
-   "roi_hi": 0.06389578833693299,
+   "roi_lo": -0.11376133909287259,
+   "roi_hi": 0.06445086393088553,
    "win_rate": 0.49676025917926564,
    "avg_clv": null,
    "n_clv": 0.0
@@ -3362,10 +8789,10 @@
    "strategy": "ast_edge",
    "bets": 267.0,
    "staked": 2670.0,
-   "profit": -23.59999999999995,
-   "roi": -0.008838951310861405,
-   "roi_lo": -0.11632397003745314,
-   "roi_hi": 0.1121732209737828,
+   "profit": -23.599999999999937,
+   "roi": -0.0088389513108614,
+   "roi_lo": -0.1171001872659176,
+   "roi_hi": 0.10808052434456918,
    "win_rate": 0.5917602996254682,
    "avg_clv": null,
    "n_clv": 0.0
@@ -3374,10 +8801,10 @@
    "strategy": "ast_over_control",
    "bets": 270.0,
    "staked": 2700.0,
-   "profit": 113.20000000000003,
-   "roi": 0.041925925925925936,
-   "roi_lo": -0.07534351851851849,
-   "roi_hi": 0.15774999999999995,
+   "profit": 113.20000000000002,
+   "roi": 0.04192592592592593,
+   "roi_lo": -0.07445740740740739,
+   "roi_hi": 0.15579814814814805,
    "win_rate": 0.5296296296296297,
    "avg_clv": null,
    "n_clv": 0.0
@@ -3388,8 +8815,8 @@
    "staked": 1970.0,
    "profit": -478.2,
    "roi": -0.24274111675126903,
-   "roi_lo": -0.42914340101522847,
-   "roi_hi": -0.03480837563451784,
+   "roi_lo": -0.42392131979695435,
+   "roi_hi": -0.034101522842639675,
    "win_rate": 0.25888324873096447,
    "avg_clv": null,
    "n_clv": 0.0
@@ -3400,8 +8827,8 @@
    "staked": 2660.0,
    "profit": -66.3,
    "roi": -0.024924812030075186,
-   "roi_lo": -0.12000751879699245,
-   "roi_hi": 0.061659774436090206,
+   "roi_lo": -0.1189360902255639,
+   "roi_hi": 0.06327255639097744,
    "win_rate": 0.6428571428571429,
    "avg_clv": null,
    "n_clv": 0.0
@@ -3412,8 +8839,8 @@
    "staked": 780.0,
    "profit": -184.10000000000002,
    "roi": -0.23602564102564105,
-   "roi_lo": -0.4628269230769231,
-   "roi_hi": -0.004099358974359009,
+   "roi_lo": -0.4637211538461539,
+   "roi_hi": -0.002942307692307724,
    "win_rate": 0.34615384615384615,
    "avg_clv": -0.015731070994636755,
    "n_clv": 78.0
@@ -3422,10 +8849,10 @@
    "strategy": "every_game",
    "bets": 530.0,
    "staked": 5300.0,
-   "profit": -47.70000000000003,
-   "roi": -0.009000000000000006,
-   "roi_lo": -0.0805056603773585,
-   "roi_hi": 0.06168301886792451,
+   "profit": -47.7,
+   "roi": -0.009000000000000001,
+   "roi_lo": -0.07751226415094341,
+   "roi_hi": 0.05978018867924525,
    "win_rate": 0.5943396226415094,
    "avg_clv": -0.02103090280758356,
    "n_clv": 530.0
@@ -3436,8 +8863,8 @@
    "staked": 5290.0,
    "profit": -377.9,
    "roi": -0.07143667296786389,
-   "roi_lo": -0.13504820415879018,
-   "roi_hi": -0.011340737240075624,
+   "roi_lo": -0.13558128544423442,
+   "roi_hi": -0.009941398865784516,
    "win_rate": 0.6049149338374291,
    "avg_clv": null,
    "n_clv": 0.0
@@ -3448,8 +8875,8 @@
    "staked": 5080.0,
    "profit": -180.70000000000005,
    "roi": -0.03557086614173229,
-   "roi_lo": -0.11921801181102365,
-   "roi_hi": 0.046614173228346455,
+   "roi_lo": -0.12164812992125985,
+   "roi_hi": 0.047575787401574705,
    "win_rate": 0.5039370078740157,
    "avg_clv": null,
    "n_clv": 0.0
@@ -3458,10 +8885,10 @@
    "strategy": "flat_model_side",
    "bets": 530.0,
    "staked": 5300.0,
-   "profit": -867.4,
-   "roi": -0.16366037735849057,
-   "roi_lo": -0.25361179245283016,
-   "roi_hi": -0.07341320754716993,
+   "profit": -867.4000000000001,
+   "roi": -0.1636603773584906,
+   "roi_lo": -0.2538707547169811,
+   "roi_hi": -0.07419292452830197,
    "win_rate": 0.3905660377358491,
    "avg_clv": -0.026745300314554594,
    "n_clv": 530.0
@@ -3472,8 +8899,8 @@
    "staked": 2700.0,
    "profit": 47.8,
    "roi": 0.017703703703703704,
-   "roi_lo": -0.14111759259259257,
-   "roi_hi": 0.18630740740740714,
+   "roi_lo": -0.14089629629629627,
+   "roi_hi": 0.18827592592592585,
    "win_rate": 0.35555555555555557,
    "avg_clv": null,
    "n_clv": 0.0
@@ -3484,8 +8911,8 @@
    "staked": 1520.0,
    "profit": -185.0,
    "roi": -0.12171052631578948,
-   "roi_lo": -0.46294407894736844,
-   "roi_hi": 0.2790296052631574,
+   "roi_lo": -0.48029605263157893,
+   "roi_hi": 0.2855427631578946,
    "win_rate": 0.13815789473684212,
    "avg_clv": null,
    "n_clv": 0.0
@@ -3494,10 +8921,10 @@
    "strategy": "home_ml_control",
    "bets": 483.0,
    "staked": 4830.0,
-   "profit": -379.19999999999993,
+   "profit": -379.2,
    "roi": -0.07850931677018633,
-   "roi_lo": -0.16244409937888196,
-   "roi_hi": 0.005303312629399571,
+   "roi_lo": -0.1637644927536232,
+   "roi_hi": 0.004017080745341616,
    "win_rate": 0.5134575569358178,
    "avg_clv": -0.02494655178488602,
    "n_clv": 483.0
@@ -3506,10 +8933,10 @@
    "strategy": "market_favorite",
    "bets": 530.0,
    "staked": 5300.0,
-   "profit": 215.10000000000002,
-   "roi": 0.04058490566037736,
-   "roi_lo": -0.029453301886792446,
-   "roi_hi": 0.1106641509433962,
+   "profit": 215.1,
+   "roi": 0.040584905660377354,
+   "roi_lo": -0.028305188679245284,
+   "roi_hi": 0.10686698113207539,
    "win_rate": 0.6264150943396226,
    "avg_clv": -0.02127411367989031,
    "n_clv": 530.0
@@ -3532,20 +8959,20 @@
    "staked": 780.0,
    "profit": -189.40000000000003,
    "roi": -0.24282051282051287,
-   "roi_lo": -0.4702788461538462,
-   "roi_hi": -0.015381410256410275,
+   "roi_lo": -0.4689935897435897,
+   "roi_hi": -0.014336538461538597,
    "win_rate": 0.358974358974359,
-   "avg_clv": -0.02274338617830073,
+   "avg_clv": -0.022743386178300722,
    "n_clv": 78.0
   },
   {
    "strategy": "over_edge",
    "bets": 122.0,
    "staked": 1220.0,
-   "profit": -24.600000000000037,
-   "roi": -0.02016393442622954,
-   "roi_lo": -0.19049385245901637,
-   "roi_hi": 0.15107581967213105,
+   "profit": -24.60000000000001,
+   "roi": -0.020163934426229515,
+   "roi_lo": -0.19123975409836066,
+   "roi_hi": 0.14975819672131147,
    "win_rate": 0.5163934426229508,
    "avg_clv": null,
    "n_clv": 0.0
@@ -3604,8 +9031,8 @@
    "staked": 4030.0,
    "profit": -529.7,
    "roi": -0.131439205955335,
-   "roi_lo": -0.22588275434243174,
-   "roi_hi": -0.03910607940446651,
+   "roi_lo": -0.22261786600496275,
+   "roi_hi": -0.03470099255583134,
    "win_rate": 0.46153846153846156,
    "avg_clv": null,
    "n_clv": 0.0
@@ -3614,10 +9041,10 @@
    "strategy": "pts_over_control",
    "bets": 410.0,
    "staked": 4100.0,
-   "profit": -8.199999999999974,
-   "roi": -0.001999999999999994,
-   "roi_lo": -0.09606280487804876,
-   "roi_hi": 0.07978170731707317,
+   "profit": -8.199999999999989,
+   "roi": -0.0019999999999999974,
+   "roi_lo": -0.0918890243902439,
+   "roi_hi": 0.07890670731707315,
    "win_rate": 0.5780487804878048,
    "avg_clv": null,
    "n_clv": 0.0
@@ -3628,8 +9055,8 @@
    "staked": 3490.0,
    "profit": -769.5999999999999,
    "roi": -0.2205157593123209,
-   "roi_lo": -0.33198495702005726,
-   "roi_hi": -0.11000358166189125,
+   "roi_lo": -0.33739756446991404,
+   "roi_hi": -0.10495558739255013,
    "win_rate": 0.36103151862464183,
    "avg_clv": null,
    "n_clv": 0.0
@@ -3640,8 +9067,8 @@
    "staked": 3960.0,
    "profit": -231.10000000000002,
    "roi": -0.05835858585858587,
-   "roi_lo": -0.1511256313131313,
-   "roi_hi": 0.03756565656565648,
+   "roi_lo": -0.15386868686868685,
+   "roi_hi": 0.03601957070707066,
    "win_rate": 0.5151515151515151,
    "avg_clv": null,
    "n_clv": 0.0
@@ -3652,8 +9079,8 @@
    "staked": 4820.0,
    "profit": -313.70000000000005,
    "roi": -0.06508298755186723,
-   "roi_lo": -0.13745902489626557,
-   "roi_hi": 0.00215871369294604,
+   "roi_lo": -0.1338630705394191,
+   "roi_hi": 0.0026581950207468816,
    "win_rate": 0.6037344398340249,
    "avg_clv": null,
    "n_clv": 0.0
@@ -3664,8 +9091,8 @@
    "staked": 1710.0,
    "profit": -144.5,
    "roi": -0.08450292397660819,
-   "roi_lo": -0.2050877192982456,
-   "roi_hi": 0.03161111111111094,
+   "roi_lo": -0.20046929824561405,
+   "roi_hi": 0.030410818713450288,
    "win_rate": 0.5789473684210527,
    "avg_clv": null,
    "n_clv": 0.0
@@ -3674,10 +9101,10 @@
    "strategy": "puckline_edge",
    "bets": 237.0,
    "staked": 2370.0,
-   "profit": -224.39999999999998,
-   "roi": -0.09468354430379745,
-   "roi_lo": -0.22481434599156117,
-   "roi_hi": 0.039616033755274054,
+   "profit": -224.4,
+   "roi": -0.09468354430379747,
+   "roi_lo": -0.2287848101265823,
+   "roi_hi": 0.036603375527426034,
    "win_rate": 0.4767932489451477,
    "avg_clv": null,
    "n_clv": 0.0
@@ -3688,8 +9115,8 @@
    "staked": 1160.0,
    "profit": -155.79999999999998,
    "roi": -0.1343103448275862,
-   "roi_lo": -0.3626939655172414,
-   "roi_hi": 0.10860344827586167,
+   "roi_lo": -0.3678469827586207,
+   "roi_hi": 0.1089008620689654,
    "win_rate": 0.31896551724137934,
    "avg_clv": null,
    "n_clv": 0.0
@@ -3698,10 +9125,10 @@
    "strategy": "sog_edge",
    "bets": 458.0,
    "staked": 4580.0,
-   "profit": -102.40000000000003,
-   "roi": -0.022358078602620096,
-   "roi_lo": -0.10703056768558952,
-   "roi_hi": 0.0682887554585151,
+   "profit": -102.4,
+   "roi": -0.02235807860262009,
+   "roi_lo": -0.10722816593886464,
+   "roi_hi": 0.0681544759825327,
    "win_rate": 0.517467248908297,
    "avg_clv": null,
    "n_clv": 0.0
@@ -3712,8 +9139,8 @@
    "staked": 4620.0,
    "profit": -152.90000000000003,
    "roi": -0.0330952380952381,
-   "roi_lo": -0.12680194805194805,
-   "roi_hi": 0.06138690476190473,
+   "roi_lo": -0.1253030303030303,
+   "roi_hi": 0.061324134199134184,
    "win_rate": 0.48484848484848486,
    "avg_clv": null,
    "n_clv": 0.0
@@ -3724,8 +9151,8 @@
    "staked": 3530.0,
    "profit": -294.20000000000005,
    "roi": -0.08334277620396602,
-   "roi_lo": -0.18635694050991503,
-   "roi_hi": 0.02235339943342776,
+   "roi_lo": -0.18492563739376772,
+   "roi_hi": 0.0222988668555239,
    "win_rate": 0.46175637393767704,
    "avg_clv": null,
    "n_clv": 0.0
@@ -3734,10 +9161,10 @@
    "strategy": "sog_under_edge",
    "bets": 419.0,
    "staked": 4190.0,
-   "profit": -129.4,
-   "roi": -0.030883054892601434,
-   "roi_lo": -0.11993019093078759,
-   "roi_hi": 0.06413186157517897,
+   "profit": -129.40000000000003,
+   "roi": -0.03088305489260144,
+   "roi_lo": -0.11999761336515512,
+   "roi_hi": 0.06215155131264914,
    "win_rate": 0.5178997613365155,
    "avg_clv": null,
    "n_clv": 0.0
@@ -3746,10 +9173,10 @@
    "strategy": "totals_edge",
    "bets": 296.0,
    "staked": 2960.0,
-   "profit": -154.60000000000002,
-   "roi": -0.05222972972972974,
-   "roi_lo": -0.15750844594594599,
-   "roi_hi": 0.06077787162162162,
+   "profit": -154.6,
+   "roi": -0.05222972972972973,
+   "roi_lo": -0.16193158783783787,
+   "roi_hi": 0.06135472972972971,
    "win_rate": 0.48986486486486486,
    "avg_clv": null,
    "n_clv": 0.0
@@ -3760,8 +9187,8 @@
    "staked": 2070.0,
    "profit": -94.29999999999997,
    "roi": -0.045555555555555544,
-   "roi_lo": -0.1753695652173913,
-   "roi_hi": 0.08618478260869564,
+   "roi_lo": -0.17990821256038647,
+   "roi_hi": 0.08431642512077285,
    "win_rate": 0.48792270531400966,
    "avg_clv": null,
    "n_clv": 0.0
@@ -3772,8 +9199,8 @@
    "staked": 2540.0,
    "profit": -591.9,
    "roi": -0.23303149606299212,
-   "roi_lo": -0.3733218503937008,
-   "roi_hi": -0.08416830708661419,
+   "roi_lo": -0.3728759842519685,
+   "roi_hi": -0.08133464566929137,
    "win_rate": 0.3110236220472441,
    "avg_clv": -0.027548565572306307,
    "n_clv": 254.0
@@ -3784,8 +9211,8 @@
    "staked": 4830.0,
    "profit": -654.4000000000001,
    "roi": -0.1354865424430642,
-   "roi_lo": -0.23623809523809525,
-   "roi_hi": -0.03453105590062114,
+   "roi_lo": -0.23679140786749484,
+   "roi_hi": -0.03263819875776425,
    "win_rate": 0.36853002070393376,
    "avg_clv": -0.0274568738489013,
    "n_clv": 483.0

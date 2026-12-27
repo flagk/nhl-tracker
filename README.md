@@ -11,7 +11,7 @@ Updated automatically every day. Most days the honest answer is "no bet".
 
 ### Today's picks: 2026-12-27
 
-**7 game(s) · 0 recommended bet(s)** · morning run · model health **WARN** · updated 2026-12-27 13:08 UTC
+**7 game(s) · 0 recommended bet(s)** · late run · model health **WARN** · updated 2026-12-27 17:06 UTC
 
 | | |
 |---|---|
@@ -23,13 +23,13 @@ Updated automatically every day. Most days the honest answer is "no bet".
 
 | Game | Model: home win | Market (no-vig) | Decision |
 |---|---|---|---|
-| PHI @ CHI | 43.5% | 41.6% | no bet |
-| NYR @ STL | 51.9% | 54.5% | no bet |
-| EDM @ CBJ | 41.7% | 38.7% | no bet |
-| DAL @ MTL | 42.5% | 48.1% | no bet |
-| BOS @ NJD | 57.6% | 64.8% | no bet |
-| OTT @ NYI | 38.5% | 36.1% | no bet |
-| COL @ ANA | 42.0% | 37.8% | no bet |
+| PHI @ CHI | 43.5% | 42.1% | no bet |
+| NYR @ STL | 51.9% | 55.6% | no bet |
+| EDM @ CBJ | 41.7% | 38.2% | no bet |
+| DAL @ MTL | 42.5% | 47.8% | no bet |
+| BOS @ NJD | 57.6% | 64.0% | no bet |
+| OTT @ NYI | 38.5% | 36.4% | no bet |
+| COL @ ANA | 42.0% | 38.3% | no bet |
 
 *No bets today is normal: the model only bets when it sees a sizeable edge over the market.*
 
