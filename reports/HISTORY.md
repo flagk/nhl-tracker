@@ -6,7 +6,7 @@ Every recommendation is logged **before** its game and settled afterwards; passe
 
 ## Overall
 
-- Games with a logged recommendation and a result: **619** (bet on 24; passed on 96%)
+- Games with a logged recommendation and a result: **630** (bet on 24; passed on 96%)
 - Bets: staked $67.74 · profit $-40.26 · **ROI -59.4%** · win rate 16.7%
 - **Closing-line value**: -1.32% per $1 (95% CI -2.46% to -0.04%), beat the close on 25% of 24 bets
 - ⚠️ Far too few bets to separate skill from luck (about 6,900 would be needed to detect a true 3% ROI). Closing-line value converges much faster.
@@ -15,6 +15,7 @@ Every recommendation is logged **before** its game and settled afterwards; passe
 
 | Date | Games | Bets | Staked | Profit | ROI | Pending | Links |
 |---|---|---|---|---|---|---|---|
+| 2026-12-30 | 5 | 0 | - | - | - | - | [report](daily/2026-12-30-morning.md) · [page](../site/archive/2026-12-30.html) |
 | 2026-12-29 | 11 | 0 | - | - | - | - | [report](daily/2026-12-29-late.md) · [page](../site/archive/2026-12-29.html) |
 | 2026-12-28 | 7 | 1 | $2.83 | $-2.83 | -100.0% | - | [report](daily/2026-12-28-late.md) · [page](../site/archive/2026-12-28.html) |
 | 2026-12-27 | 7 | 0 | - | - | - | - | [report](daily/2026-12-27-late.md) · [page](../site/archive/2026-12-27.html) |
