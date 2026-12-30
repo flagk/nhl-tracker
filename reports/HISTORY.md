@@ -15,7 +15,7 @@ Every recommendation is logged **before** its game and settled afterwards; passe
 
 | Date | Games | Bets | Staked | Profit | ROI | Pending | Links |
 |---|---|---|---|---|---|---|---|
-| 2026-12-30 | 5 | 0 | - | - | - | - | [report](daily/2026-12-30-morning.md) · [page](../site/archive/2026-12-30.html) |
+| 2026-12-30 | 5 | 1 | - | - | - | 1 | [report](daily/2026-12-30-late.md) · [page](../site/archive/2026-12-30.html) |
 | 2026-12-29 | 11 | 0 | - | - | - | - | [report](daily/2026-12-29-late.md) · [page](../site/archive/2026-12-29.html) |
 | 2026-12-28 | 7 | 1 | $2.83 | $-2.83 | -100.0% | - | [report](daily/2026-12-28-late.md) · [page](../site/archive/2026-12-28.html) |
 | 2026-12-27 | 7 | 0 | - | - | - | - | [report](daily/2026-12-27-late.md) · [page](../site/archive/2026-12-27.html) |
@@ -107,6 +107,7 @@ Every recommendation is logged **before** its game and settled afterwards; passe
 
 | Date | Game | Pick | Price | Stake | Edge | Result | Profit | CLV |
 |---|---|---|---|---|---|---|---|---|
+| 2026-12-30 | EDM @ BOS | BOS | 2.22 | $3.87 | +5.9% | pending | - | - |
 | 2026-12-28 | NSH @ FLA | NSH | 2.53 | $2.83 | +6.6% | lost | $-2.83 | -0.5% |
 | 2026-12-14 | BUF @ OTT | BUF | 2.63 | $3.00 | +4.8% | won | $+4.89 | +8.4% |
 | 2026-12-14 | FLA @ PHI | PHI | 2.20 | $3.50 | +5.1% | won | $+4.20 | +3.1% |
