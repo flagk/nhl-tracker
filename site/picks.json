@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-31T13:06:59+00:00",
+ "generated_at": "2026-12-31T16:05:45+00:00",
  "public_safe": true,
  "date": "2026-12-31",
- "run_type": "morning",
+ "run_type": "late",
  "notes": [],
  "model": {
   "version": "20261230-a40b8a",
@@ -129,10 +129,14 @@
  },
  "odds": {
   "enabled": true,
-  "captured_at": "2026-12-31T13:04:50+00:00",
+  "captured_at": "2026-12-31T16:03:08+00:00",
   "stale": false,
-  "remaining": 93,
-  "source": "live"
+  "remaining": 90,
+  "source": "live",
+  "props": {
+   "games": 0,
+   "error": "only 90 odds credits left: player prices skipped to protect moneylines"
+  }
  },
  "policy": {
   "bankroll": 955.8701,
@@ -161,18 +165,18 @@
    ],
    "model_side": "home",
    "odds_stale": false,
-   "odds_captured_at": "2026-12-31T13:04:50+00:00",
+   "odds_captured_at": "2026-12-31T16:03:08+00:00",
    "sides": {
     "home": {
      "team": "OTT",
      "p_model": 0.6077822704417318,
-     "p_market": 0.6503876563828245,
-     "p_adj": 0.636225773742124,
-     "edge": -0.042605385941092644,
-     "ev": -0.04566133938681405,
+     "p_market": 0.6480553321715519,
+     "p_adj": 0.634173174260368,
+     "edge": -0.04027306172982004,
+     "ev": -0.04239850686684432,
      "kelly_full": 0.0,
      "best_book": null,
-     "best_decimal": 1.5,
+     "best_decimal": 1.51,
      "books": {},
      "fails": [
       "model health check is ALERT (performance drift) - recommendations suspended"
@@ -182,13 +186,13 @@
     "away": {
      "team": "PIT",
      "p_model": 0.39221772955826817,
-     "p_market": 0.3496123436171755,
-     "p_adj": 0.363774226257876,
-     "edge": 0.042605385941092644,
-     "ev": 0.004016864471737658,
-     "kelly_full": 0.0022823093589418512,
+     "p_market": 0.35194466782844813,
+     "p_adj": 0.36582682573963204,
+     "edge": 0.04027306172982004,
+     "ev": 0.0060237707839880805,
+     "kelly_full": 0.0034421547337074748,
      "best_book": null,
-     "best_decimal": 2.76,
+     "best_decimal": 2.75,
      "books": {},
      "fails": [
       "model health check is ALERT (performance drift) - recommendations suspended"
@@ -196,7 +200,64 @@
      "qualifies": false
     }
    },
-   "alt": [],
+   "alt": [
+    {
+     "market": "totals",
+     "side": "over",
+     "label": "Over 6.5",
+     "point": 6.5,
+     "p_model": 0.4463132452096766,
+     "p_market": 0.4753100796940457,
+     "p_push": 0.0,
+     "edge": -0.028996834484369127,
+     "ev": -0.08952097977225981,
+     "best_decimal": 2.04,
+     "best_book": null,
+     "n_books": 6
+    },
+    {
+     "market": "totals",
+     "side": "under",
+     "label": "Under 6.5",
+     "point": 6.5,
+     "p_model": 0.5536867547903235,
+     "p_market": 0.5246899203059543,
+     "p_push": 0.0,
+     "edge": 0.028996834484369183,
+     "ev": 0.013246761266291984,
+     "best_decimal": 1.83,
+     "best_book": null,
+     "n_books": 6
+    },
+    {
+     "market": "spreads",
+     "side": "home",
+     "label": "OTT -1.5",
+     "point": -1.5,
+     "p_model": 0.37005637340295894,
+     "p_market": 0.4225053163148399,
+     "p_push": 0.0,
+     "edge": -0.05244894291188096,
+     "ev": -0.14887034117319453,
+     "best_decimal": 2.3,
+     "best_book": null,
+     "n_books": 9
+    },
+    {
+     "market": "spreads",
+     "side": "away",
+     "label": "PIT +1.5",
+     "point": 1.5,
+     "p_model": 0.6299436265970411,
+     "p_market": 0.5774946836851601,
+     "p_push": 0.0,
+     "edge": 0.05244894291188096,
+     "ev": 0.05830529268302892,
+     "best_decimal": 1.68,
+     "best_book": null,
+     "n_books": 9
+    }
+   ],
    "goals": {
     "lam_home": 3.278627095744559,
     "lam_away": 2.807160294436984,
@@ -560,16 +621,16 @@
    ],
    "model_side": "away",
    "odds_stale": false,
-   "odds_captured_at": "2026-12-31T13:04:50+00:00",
+   "odds_captured_at": "2026-12-31T16:03:08+00:00",
    "sides": {
     "home": {
      "team": "DET",
      "p_model": 0.36295382934024734,
-     "p_market": 0.2801763943666213,
-     "p_adj": 0.294431838691262,
-     "edge": 0.08277743497362605,
-     "ev": 0.0010682515502907775,
-     "kelly_full": 0.0004451048126211573,
+     "p_market": 0.28196059895711983,
+     "p_adj": 0.29630992979330906,
+     "edge": 0.0809932303831275,
+     "ev": 0.007453761297250727,
+     "kelly_full": 0.00310573387385447,
      "best_book": null,
      "best_decimal": 3.4,
      "books": {},
@@ -581,10 +642,10 @@
     "away": {
      "team": "CAR",
      "p_model": 0.6370461706597527,
-     "p_market": 0.7198236056333787,
-     "p_adj": 0.705568161308738,
-     "edge": -0.082777434973626,
-     "ev": -0.040427300620116235,
+     "p_market": 0.7180394010428801,
+     "p_adj": 0.7036900702066908,
+     "edge": -0.08099323038312745,
+     "ev": -0.042981504518900426,
      "kelly_full": 0.0,
      "best_book": null,
      "best_decimal": 1.36,
@@ -595,11 +656,68 @@
      "qualifies": false
     }
    },
-   "alt": [],
+   "alt": [
+    {
+     "market": "totals",
+     "side": "over",
+     "label": "Over 6.5",
+     "point": 6.5,
+     "p_model": 0.4521847790420636,
+     "p_market": 0.47246599041742476,
+     "p_push": 0.0,
+     "edge": -0.020281211375361152,
+     "ev": -0.07302120296376963,
+     "best_decimal": 2.05,
+     "best_book": null,
+     "n_books": 8
+    },
+    {
+     "market": "totals",
+     "side": "under",
+     "label": "Under 6.5",
+     "point": 6.5,
+     "p_model": 0.5478152209579363,
+     "p_market": 0.5275340095825752,
+     "p_push": 0.0,
+     "edge": 0.020281211375361097,
+     "ev": 0.002501854353023525,
+     "best_decimal": 1.83,
+     "best_book": null,
+     "n_books": 8
+    },
+    {
+     "market": "spreads",
+     "side": "home",
+     "label": "DET +1.5",
+     "point": 1.5,
+     "p_model": 0.5034384431391836,
+     "p_market": 0.5007417796999012,
+     "p_push": 0.0,
+     "edge": 0.002696663439282432,
+     "ev": -0.023329420309983806,
+     "best_decimal": 1.94,
+     "best_book": null,
+     "n_books": 9
+    },
+    {
+     "market": "spreads",
+     "side": "away",
+     "label": "CAR -1.5",
+     "point": -1.5,
+     "p_model": 0.4965615568608164,
+     "p_market": 0.4992582203000988,
+     "p_push": 0.0,
+     "edge": -0.002696663439282432,
+     "ev": -0.01680811741558358,
+     "best_decimal": 1.98,
+     "best_book": null,
+     "n_books": 9
+    }
+   ],
    "goals": {
     "lam_home": 2.541348671380825,
-    "lam_away": 3.614618332039501,
-    "exp_total": 6.252972056153864
+    "lam_away": 3.6146183320395013,
+    "exp_total": 6.252972056153865
    },
    "props": [],
    "stats": [
@@ -958,18 +1076,18 @@
    ],
    "model_side": "home",
    "odds_stale": false,
-   "odds_captured_at": "2026-12-31T13:04:50+00:00",
+   "odds_captured_at": "2026-12-31T16:03:08+00:00",
    "sides": {
     "home": {
      "team": "TBL",
      "p_model": 0.5332661018500758,
-     "p_market": 0.49153391669823215,
-     "p_adj": 0.5055967969105661,
-     "edge": 0.04173218515184368,
-     "ev": 0.0010816578829209167,
-     "kelly_full": 0.0011037325335927722,
+     "p_market": 0.4859655534822687,
+     "p_adj": 0.5005511283675833,
+     "edge": 0.047300548367807116,
+     "ev": 0.0061077680188423855,
+     "kelly_full": 0.006047295068160779,
      "best_book": null,
-     "best_decimal": 1.98,
+     "best_decimal": 2.01,
      "books": {},
      "fails": [
       "model health check is ALERT (performance drift) - recommendations suspended"
@@ -979,13 +1097,13 @@
     "away": {
      "team": "MTL",
      "p_model": 0.46673389814992416,
-     "p_market": 0.5084660833017678,
-     "p_adj": 0.49440320308943386,
-     "edge": -0.041732185151843626,
-     "ev": -0.055689882099181354,
+     "p_market": 0.5140344465177313,
+     "p_adj": 0.4994488716324168,
+     "edge": -0.04730054836780717,
+     "ev": -0.05604163261473227,
      "kelly_full": 0.0,
      "best_book": null,
-     "best_decimal": 1.91,
+     "best_decimal": 1.89,
      "books": {},
      "fails": [
       "model health check is ALERT (performance drift) - recommendations suspended"
@@ -993,7 +1111,64 @@
      "qualifies": false
     }
    },
-   "alt": [],
+   "alt": [
+    {
+     "market": "totals",
+     "side": "over",
+     "label": "Over 5.5",
+     "point": 5.5,
+     "p_model": 0.5783775242626178,
+     "p_market": 0.4855657219850296,
+     "p_push": 0.0,
+     "edge": 0.09281180227758817,
+     "ev": 0.15675504852523559,
+     "best_decimal": 2.0,
+     "best_book": null,
+     "n_books": 9
+    },
+    {
+     "market": "totals",
+     "side": "under",
+     "label": "Under 5.5",
+     "point": 5.5,
+     "p_model": 0.4216224757373822,
+     "p_market": 0.5144342780149704,
+     "p_push": 0.0,
+     "edge": -0.09281180227758823,
+     "ev": -0.2073497456137215,
+     "best_decimal": 1.88,
+     "best_book": null,
+     "n_books": 9
+    },
+    {
+     "market": "spreads",
+     "side": "home",
+     "label": "TBL +1.5",
+     "point": 1.5,
+     "p_model": 0.6994995222356425,
+     "p_market": 0.7167047749498909,
+     "p_push": 0.0,
+     "edge": -0.017205252714248442,
+     "ev": -0.034690659314813466,
+     "best_decimal": 1.38,
+     "best_book": null,
+     "n_books": 8
+    },
+    {
+     "market": "spreads",
+     "side": "away",
+     "label": "MTL -1.5",
+     "point": -1.5,
+     "p_model": 0.3005004777643575,
+     "p_market": 0.28329522505010907,
+     "p_push": 0.0,
+     "edge": 0.017205252714248442,
+     "ev": 0.02170162439881551,
+     "best_decimal": 3.4,
+     "best_book": null,
+     "n_books": 8
+    }
+   ],
    "goals": {
     "lam_home": 3.045434622095712,
     "lam_away": 3.0177562616878126,
@@ -1359,18 +1534,18 @@
    ],
    "model_side": "away",
    "odds_stale": false,
-   "odds_captured_at": "2026-12-31T13:04:50+00:00",
+   "odds_captured_at": "2026-12-31T16:03:08+00:00",
    "sides": {
     "home": {
      "team": "CBJ",
      "p_model": 0.48704848445779503,
-     "p_market": 0.4889842673365682,
-     "p_adj": 0.48801738233190667,
-     "edge": -0.0019357828787731624,
-     "ev": -0.004444540042910283,
+     "p_market": 0.4963550734224031,
+     "p_adj": 0.49181110258460126,
+     "edge": -0.009306588964608065,
+     "ev": -0.03605023893418158,
      "kelly_full": 0.0,
      "best_book": null,
-     "best_decimal": 2.04,
+     "best_decimal": 1.96,
      "books": {},
      "fails": [
       "model health check is ALERT (performance drift) - recommendations suspended"
@@ -1380,13 +1555,13 @@
     "away": {
      "team": "WSH",
      "p_model": 0.512951515542205,
-     "p_market": 0.5110157326634318,
-     "p_adj": 0.5119826176680934,
-     "edge": 0.0019357828787731624,
-     "ev": -0.022113200253941645,
+     "p_market": 0.5036449265775969,
+     "p_adj": 0.5081888974153987,
+     "edge": 0.00930658896460812,
+     "ev": -0.019195427988280445,
      "kelly_full": 0.0,
      "best_book": null,
-     "best_decimal": 1.91,
+     "best_decimal": 1.93,
      "books": {},
      "fails": [
       "model health check is ALERT (performance drift) - recommendations suspended"
@@ -1394,7 +1569,64 @@
      "qualifies": false
     }
    },
-   "alt": [],
+   "alt": [
+    {
+     "market": "totals",
+     "side": "over",
+     "label": "Over 6.5",
+     "point": 6.5,
+     "p_model": 0.445421295396913,
+     "p_market": 0.5277639852794362,
+     "p_push": 0.0,
+     "edge": -0.08234268988252325,
+     "ev": -0.1848790294236492,
+     "best_decimal": 1.83,
+     "best_book": null,
+     "n_books": 9
+    },
+    {
+     "market": "totals",
+     "side": "under",
+     "label": "Under 6.5",
+     "point": 6.5,
+     "p_model": 0.554578704603087,
+     "p_market": 0.47223601472056376,
+     "p_push": 0.0,
+     "edge": 0.08234268988252325,
+     "ev": 0.14243213148235923,
+     "best_decimal": 2.06,
+     "best_book": null,
+     "n_books": 9
+    },
+    {
+     "market": "spreads",
+     "side": "home",
+     "label": "CBJ +1.5",
+     "point": 1.5,
+     "p_model": 0.6048098043741127,
+     "p_market": 0.697533413255856,
+     "p_push": 0.0,
+     "edge": -0.09272360888174336,
+     "ev": -0.15326627387624228,
+     "best_decimal": 1.4,
+     "best_book": null,
+     "n_books": 8
+    },
+    {
+     "market": "spreads",
+     "side": "away",
+     "label": "WSH -1.5",
+     "point": -1.5,
+     "p_model": 0.3951901956258873,
+     "p_market": 0.30246658674414395,
+     "p_push": 0.0,
+     "edge": 0.09272360888174336,
+     "ev": 0.24880101817780398,
+     "best_decimal": 3.16,
+     "best_book": null,
+     "n_books": 8
+    }
+   ],
    "goals": {
     "lam_home": 2.787680917821752,
     "lam_away": 3.2908636237794804,
@@ -1758,18 +1990,18 @@
    ],
    "model_side": "home",
    "odds_stale": false,
-   "odds_captured_at": "2026-12-31T13:04:50+00:00",
+   "odds_captured_at": "2026-12-31T16:03:08+00:00",
    "sides": {
     "home": {
      "team": "VGK",
      "p_model": 0.5938931821280287,
-     "p_market": 0.5859483651654327,
-     "p_adj": 0.5898523241068792,
-     "edge": 0.007944816962595969,
-     "ev": -0.014946618741511875,
+     "p_market": 0.5814813001093302,
+     "p_adj": 0.5874325684666605,
+     "edge": 0.012411882018698472,
+     "ev": -0.013113284976010442,
      "kelly_full": 0.0,
      "best_book": null,
-     "best_decimal": 1.67,
+     "best_decimal": 1.68,
      "books": {},
      "fails": [
       "model health check is ALERT (performance drift) - recommendations suspended"
@@ -1779,13 +2011,13 @@
     "away": {
      "team": "STL",
      "p_model": 0.40610681787197134,
-     "p_market": 0.4140516348345673,
-     "p_adj": 0.4101476758931208,
-     "edge": -0.007944816962595969,
-     "ev": -0.023848531374372484,
+     "p_market": 0.4185186998906698,
+     "p_adj": 0.4125674315333396,
+     "edge": -0.012411882018698472,
+     "ev": -0.04284355884265223,
      "kelly_full": 0.0,
      "best_book": null,
-     "best_decimal": 2.38,
+     "best_decimal": 2.32,
      "books": {},
      "fails": [
       "model health check is ALERT (performance drift) - recommendations suspended"
@@ -1793,11 +2025,68 @@
      "qualifies": false
     }
    },
-   "alt": [],
+   "alt": [
+    {
+     "market": "totals",
+     "side": "over",
+     "label": "Over 6.5",
+     "point": 6.5,
+     "p_model": 0.4496018979560724,
+     "p_market": 0.48826517519072077,
+     "p_push": 0.0,
+     "edge": -0.03866327723464835,
+     "ev": -0.10978824204697663,
+     "best_decimal": 1.98,
+     "best_book": null,
+     "n_books": 9
+    },
+    {
+     "market": "totals",
+     "side": "under",
+     "label": "Under 6.5",
+     "point": 6.5,
+     "p_model": 0.5503981020439276,
+     "p_market": 0.5117348248092792,
+     "p_push": 0.0,
+     "edge": 0.03866327723464835,
+     "ev": 0.05126037490390167,
+     "best_decimal": 1.91,
+     "best_book": null,
+     "n_books": 9
+    },
+    {
+     "market": "spreads",
+     "side": "home",
+     "label": "VGK -1.5",
+     "point": -1.5,
+     "p_model": 0.3689284516842035,
+     "p_market": 0.3598853608212562,
+     "p_push": 0.0,
+     "edge": 0.0090430908629473,
+     "ev": -0.01127174948633447,
+     "best_decimal": 2.68,
+     "best_book": null,
+     "n_books": 9
+    },
+    {
+     "market": "spreads",
+     "side": "away",
+     "label": "STL +1.5",
+     "point": 1.5,
+     "p_model": 0.6310715483157965,
+     "p_market": 0.6401146391787438,
+     "p_push": 0.0,
+     "edge": -0.0090430908629473,
+     "ev": -0.03446053107683139,
+     "best_decimal": 1.53,
+     "best_book": null,
+     "n_books": 9
+    }
+   ],
    "goals": {
     "lam_home": 3.288985440092829,
-    "lam_away": 2.8256346260731466,
-    "exp_total": 6.224974007850645
+    "lam_away": 2.825634626073147,
+    "exp_total": 6.224974007850647
    },
    "props": [],
    "stats": [
@@ -2159,18 +2448,18 @@
    ],
    "model_side": "away",
    "odds_stale": false,
-   "odds_captured_at": "2026-12-31T13:04:50+00:00",
+   "odds_captured_at": "2026-12-31T16:03:08+00:00",
    "sides": {
     "home": {
      "team": "UTA",
      "p_model": 0.4478547338755677,
-     "p_market": 0.4562082294868744,
-     "p_adj": 0.45211090254680636,
-     "edge": -0.008353495611306716,
-     "ev": -0.027961559524366297,
+     "p_market": 0.4588152475601554,
+     "p_adj": 0.4535119626040805,
+     "edge": -0.010960513684587725,
+     "ev": -0.03855463927934932,
      "kelly_full": 0.0,
      "best_book": null,
-     "best_decimal": 2.15,
+     "best_decimal": 2.12,
      "books": {},
      "fails": [
       "model health check is ALERT (performance drift) - recommendations suspended"
@@ -2180,13 +2469,13 @@
     "away": {
      "team": "COL",
      "p_model": 0.5521452661244324,
-     "p_market": 0.5437917705131257,
-     "p_adj": 0.5478890974531937,
-     "edge": 0.008353495611306716,
-     "ev": -0.024757406533315207,
+     "p_market": 0.5411847524398445,
+     "p_adj": 0.5464880373959196,
+     "edge": 0.010960513684587836,
+     "ev": -0.016321532687344764,
      "kelly_full": 0.0,
      "best_book": null,
-     "best_decimal": 1.78,
+     "best_decimal": 1.8,
      "books": {},
      "fails": [
       "model health check is ALERT (performance drift) - recommendations suspended"
@@ -2194,7 +2483,64 @@
      "qualifies": false
     }
    },
-   "alt": [],
+   "alt": [
+    {
+     "market": "totals",
+     "side": "over",
+     "label": "Over 6.5",
+     "point": 6.5,
+     "p_model": 0.44868234225931547,
+     "p_market": 0.510256426735925,
+     "p_push": 0.0,
+     "edge": -0.0615740844766095,
+     "ev": -0.129556256016928,
+     "best_decimal": 1.94,
+     "best_book": null,
+     "n_books": 9
+    },
+    {
+     "market": "totals",
+     "side": "under",
+     "label": "Under 6.5",
+     "point": 6.5,
+     "p_model": 0.5513176577406845,
+     "p_market": 0.489743573264075,
+     "p_push": 0.0,
+     "edge": 0.0615740844766095,
+     "ev": 0.09712213890396226,
+     "best_decimal": 1.99,
+     "best_book": null,
+     "n_books": 9
+    },
+    {
+     "market": "spreads",
+     "side": "home",
+     "label": "UTA +1.5",
+     "point": 1.5,
+     "p_model": 0.6130648203274378,
+     "p_market": 0.6756154902829192,
+     "p_push": 0.0,
+     "edge": -0.06255066995548142,
+     "ev": -0.11105601052521519,
+     "best_decimal": 1.45,
+     "best_book": null,
+     "n_books": 9
+    },
+    {
+     "market": "spreads",
+     "side": "away",
+     "label": "COL -1.5",
+     "point": -1.5,
+     "p_model": 0.3869351796725622,
+     "p_market": 0.32438450971708077,
+     "p_push": 0.0,
+     "edge": 0.06255066995548142,
+     "ev": 0.14532813183078408,
+     "best_decimal": 2.96,
+     "best_book": null,
+     "n_books": 9
+    }
+   ],
    "goals": {
     "lam_home": 2.825323825640112,
     "lam_away": 3.2810497065978907,
@@ -2557,18 +2903,18 @@
    ],
    "model_side": "away",
    "odds_stale": false,
-   "odds_captured_at": "2026-12-31T13:04:50+00:00",
+   "odds_captured_at": "2026-12-31T16:03:08+00:00",
    "sides": {
     "home": {
      "team": "CGY",
      "p_model": 0.48909722866672684,
-     "p_market": 0.4498951281664033,
-     "p_adj": 0.4636320298487571,
-     "edge": 0.03920210050032352,
-     "ev": 0.0014451844733154307,
-     "kelly_full": 0.0012458486838926124,
+     "p_market": 0.4479825180913654,
+     "p_adj": 0.46197129158561784,
+     "edge": 0.041114710575361424,
+     "ev": 0.0024777027407906216,
+     "kelly_full": 0.0021176946502483945,
      "best_book": null,
-     "best_decimal": 2.16,
+     "best_decimal": 2.17,
      "books": {},
      "fails": [
       "model health check is ALERT (performance drift) - recommendations suspended"
@@ -2578,10 +2924,10 @@
     "away": {
      "team": "WPG",
      "p_model": 0.5109027713332732,
-     "p_market": 0.5501048718335967,
-     "p_adj": 0.5363679701512429,
-     "edge": -0.03920210050032347,
-     "ev": -0.05062869283229998,
+     "p_market": 0.5520174819086345,
+     "p_adj": 0.5380287084143821,
+     "edge": -0.04111471057536131,
+     "ev": -0.04768918610654366,
      "kelly_full": 0.0,
      "best_book": null,
      "best_decimal": 1.77,
@@ -2592,7 +2938,64 @@
      "qualifies": false
     }
    },
-   "alt": [],
+   "alt": [
+    {
+     "market": "totals",
+     "side": "over",
+     "label": "Over 6",
+     "point": 6.0,
+     "p_model": 0.5151201012147716,
+     "p_market": 0.5185107740049496,
+     "p_push": 0.1250964069945947,
+     "edge": -0.0033906727901780176,
+     "ev": -0.032131193800856384,
+     "best_decimal": 1.87,
+     "best_book": null,
+     "n_books": 5
+    },
+    {
+     "market": "totals",
+     "side": "under",
+     "label": "Under 6",
+     "point": 6.0,
+     "p_model": 0.4848798987852284,
+     "p_market": 0.4814892259950504,
+     "p_push": 0.1250964069945947,
+     "edge": 0.0033906727901780176,
+     "ev": -0.022215030102585354,
+     "best_decimal": 2.01,
+     "best_book": null,
+     "n_books": 5
+    },
+    {
+     "market": "spreads",
+     "side": "home",
+     "label": "CGY +1.5",
+     "point": 1.5,
+     "p_model": 0.6552710636652846,
+     "p_market": 0.6726216366234206,
+     "p_push": 0.0,
+     "edge": -0.017350572958135912,
+     "ev": -0.049856957685337266,
+     "best_decimal": 1.45,
+     "best_book": null,
+     "n_books": 9
+    },
+    {
+     "market": "spreads",
+     "side": "away",
+     "label": "WPG -1.5",
+     "point": -1.5,
+     "p_model": 0.34472893633471535,
+     "p_market": 0.32737836337657944,
+     "p_push": 0.0,
+     "edge": 0.017350572958135912,
+     "ev": 0.0066084940973688555,
+     "best_decimal": 2.92,
+     "best_book": null,
+     "n_books": 9
+    }
+   ],
    "goals": {
     "lam_home": 2.934622841706718,
     "lam_away": 3.156033334191564,
@@ -2956,16 +3359,16 @@
    ],
    "model_side": "home",
    "odds_stale": false,
-   "odds_captured_at": "2026-12-31T13:04:50+00:00",
+   "odds_captured_at": "2026-12-31T16:03:08+00:00",
    "sides": {
     "home": {
      "team": "DAL",
      "p_model": 0.6196278997478025,
-     "p_market": 0.5860712446160259,
-     "p_adj": 0.5988518945654235,
-     "edge": 0.033556655131776636,
-     "ev": 0.0060711828699114845,
-     "kelly_full": 0.008928210102811007,
+     "p_market": 0.5827371612943766,
+     "p_adj": 0.5961224287633937,
+     "edge": 0.03689073845342594,
+     "ev": 0.0014856803225014037,
+     "kelly_full": 0.002184824003678535,
      "best_book": null,
      "best_decimal": 1.68,
      "books": {},
@@ -2977,10 +3380,10 @@
     "away": {
      "team": "NYR",
      "p_model": 0.3803721002521975,
-     "p_market": 0.4139287553839741,
-     "p_adj": 0.4011481054345764,
-     "edge": -0.033556655131776636,
-     "ev": -0.05329047117439967,
+     "p_market": 0.4172628387056234,
+     "p_adj": 0.4038775712366062,
+     "edge": -0.03689073845342594,
+     "ev": -0.046848931881609324,
      "kelly_full": 0.0,
      "best_book": null,
      "best_decimal": 2.36,
@@ -2991,7 +3394,64 @@
      "qualifies": false
     }
    },
-   "alt": [],
+   "alt": [
+    {
+     "market": "totals",
+     "side": "over",
+     "label": "Over 5.5",
+     "point": 5.5,
+     "p_model": 0.5839465880139726,
+     "p_market": 0.5230173873481414,
+     "p_push": 0.0,
+     "edge": 0.060929200665831185,
+     "ev": 0.08030118782584933,
+     "best_decimal": 1.85,
+     "best_book": null,
+     "n_books": 8
+    },
+    {
+     "market": "totals",
+     "side": "under",
+     "label": "Under 5.5",
+     "point": 5.5,
+     "p_model": 0.4160534119860274,
+     "p_market": 0.4769826126518586,
+     "p_push": 0.0,
+     "edge": -0.060929200665831185,
+     "ev": -0.15957210778822462,
+     "best_decimal": 2.02,
+     "best_book": null,
+     "n_books": 8
+    },
+    {
+     "market": "spreads",
+     "side": "home",
+     "label": "DAL -1.5",
+     "point": -1.5,
+     "p_model": 0.3779356021891352,
+     "p_market": 0.34775129539646343,
+     "p_push": 0.0,
+     "edge": 0.030184306792671756,
+     "ev": 0.04688161806390445,
+     "best_decimal": 2.77,
+     "best_book": null,
+     "n_books": 9
+    },
+    {
+     "market": "spreads",
+     "side": "away",
+     "label": "NYR +1.5",
+     "point": 1.5,
+     "p_model": 0.6220643978108649,
+     "p_market": 0.6522487046035366,
+     "p_push": 0.0,
+     "edge": -0.0301843067926717,
+     "ev": -0.0669034032837027,
+     "best_decimal": 1.5,
+     "best_book": null,
+     "n_books": 9
+    }
+   ],
    "goals": {
     "lam_home": 3.3146802001701454,
     "lam_away": 2.800293452648258,
@@ -3343,24 +3803,24 @@
  "ranking": [],
  "evidence": [
   [
-   "Model vs market, 630 games",
-   "log loss +0.0095 (95% interval +0.0021 to +0.0170). The model's probabilities are WORSE than the market's closing probabilities (the interval is above zero)."
+   "Model vs market, 635 games",
+   "log loss +0.0096 (95% interval +0.0023 to +0.0167). The model's probabilities are WORSE than the market's closing probabilities (the interval is above zero)."
   ],
   [
    "Moneyline picks, one per game",
-   "555 picks, ROI -1.6% (95% interval -8.7% to +4.9%), win rate 59.1% against a break-even 59.4%. Random sides at the same margin match or beat this 28% of the time. Line movement toward the pick after it was made: +0.03 probability points on average (zero means no closing-line value)."
+   "560 picks, ROI -1.2% (95% interval -8.1% to +5.5%), win rate 59.3% against a break-even 59.4%. Random sides at the same margin match or beat this 23% of the time. Line movement toward the pick after it was made: +0.03 probability points on average (zero means no closing-line value)."
   ],
   [
    "How many bets before ROI can be trusted",
-   "At the observed spread of results, detecting a true 3% ROI takes about 4,783 bets and a 5% ROI about 1,722; a 1% edge takes 43,043. Closing-line value converges much faster, which is why it is the primary measure."
+   "At the observed spread of results, detecting a true 3% ROI takes about 4,781 bets and a 5% ROI about 1,722; a 1% edge takes 43,026. Closing-line value converges much faster, which is why it is the primary measure."
   ],
   [
    "moneyline",
-   "882 picks, ROI -7.7% (-11.6% to -3.6%): credibly LOSING."
+   "889 picks, ROI -7.7% (-11.5% to -3.8%): credibly LOSING."
   ],
   [
    "parlay",
-   "163 picks, ROI -47.5% (-84.8% to +8.0%): insufficient evidence (interval spans 0)."
+   "165 picks, ROI -48.2% (-85.4% to +6.1%): insufficient evidence (interval spans 0)."
   ]
  ],
  "ranking_weights": {
@@ -3377,32 +3837,32 @@
    "strategy": "parlay_favorites_control",
    "description": "CONTROL: flat $10 on the market favourites of 3 different games (no model; shows what parlay margin costs)",
    "n_legs": 3,
-   "decimal": 3.8964,
+   "decimal": 3.8813040000000005,
    "p_model": 0.18071253610382276,
-   "p_market": 0.23804571264515104,
+   "p_market": 0.23919526992601792,
    "stake": 10.0,
-   "ev": -0.295871674325065,
+   "ev": -0.2985997107700882,
    "legs": [
     {
      "label": "OTT moneyline",
      "game": "PIT @ OTT",
-     "decimal": 1.5,
+     "decimal": 1.51,
      "p_model": 0.6077822704417318,
-     "p_market": 0.6503876563828245
+     "p_market": 0.6480553321715519
     },
     {
      "label": "CAR moneyline",
      "game": "CAR @ DET",
      "decimal": 1.36,
      "p_model": 0.6370461706597527,
-     "p_market": 0.7198236056333787
+     "p_market": 0.7180394010428801
     },
     {
      "label": "MTL moneyline",
      "game": "MTL @ TBL",
-     "decimal": 1.91,
+     "decimal": 1.89,
      "p_model": 0.46673389814992416,
-     "p_market": 0.5084660833017678
+     "p_market": 0.5140344465177313
     }
    ]
   }
@@ -3418,23 +3878,23 @@
    "avg_decimal": 2.412
   },
   "model": {
-   "brier": 0.23625684608135525,
-   "log_loss": 0.6648481998279037,
+   "brier": 0.2362568460813553,
+   "log_loss": 0.6648481998279036,
    "accuracy": 0.5889763779527559
   },
   "vs_market": {
    "n": 635,
-   "model_log_loss": 0.6648481998279037,
+   "model_log_loss": 0.6648481998279036,
    "market_close_log_loss": 0.6552663644615051,
-   "model_brier": 0.23625684608135525,
+   "model_brier": 0.2362568460813553,
    "market_close_brier": 0.231688595636521
   },
   "clv": {
    "n": 25,
    "mean": -0.01394959709183624,
    "ci": [
-    -0.025032883479289062,
-    -0.000818855613100412
+    -0.025053098840589733,
+    -0.0008448284690769325
    ],
    "beat_close": 0.24,
    "move_pts": 0.2479883798237896
@@ -3451,10 +3911,10 @@
    "strategy": "always_over",
    "bets": 537.0,
    "staked": 5370.0,
-   "profit": -181.30000000000004,
-   "roi": -0.03376163873370578,
-   "roi_lo": -0.11503398510242087,
-   "roi_hi": 0.04381703910614513,
+   "profit": -181.30000000000007,
+   "roi": -0.03376163873370579,
+   "roi_lo": -0.11508985102420857,
+   "roi_hi": 0.045835195530726215,
    "win_rate": 0.5027932960893855,
    "avg_clv": null,
    "n_clv": 0.0
@@ -3463,10 +3923,10 @@
    "strategy": "always_under",
    "bets": 492.0,
    "staked": 4920.0,
-   "profit": -126.60000000000002,
-   "roi": -0.025731707317073176,
-   "roi_lo": -0.1129283536585366,
-   "roi_hi": 0.06208079268292678,
+   "profit": -126.6,
+   "roi": -0.02573170731707317,
+   "roi_lo": -0.11507317073170735,
+   "roi_hi": 0.06279166666666662,
    "win_rate": 0.49796747967479676,
    "avg_clv": null,
    "n_clv": 0.0
@@ -3475,10 +3935,10 @@
    "strategy": "ast_edge",
    "bets": 267.0,
    "staked": 2670.0,
-   "profit": -23.599999999999966,
-   "roi": -0.00883895131086141,
-   "roi_lo": -0.12146067415730336,
-   "roi_hi": 0.1059279026217228,
+   "profit": -23.59999999999995,
+   "roi": -0.008838951310861405,
+   "roi_lo": -0.12131554307116102,
+   "roi_hi": 0.10365168539325834,
    "win_rate": 0.5917602996254682,
    "avg_clv": null,
    "n_clv": 0.0
@@ -3487,10 +3947,10 @@
    "strategy": "ast_over_control",
    "bets": 270.0,
    "staked": 2700.0,
-   "profit": 113.20000000000002,
-   "roi": 0.04192592592592593,
-   "roi_lo": -0.07441574074074073,
-   "roi_hi": 0.1614111111111111,
+   "profit": 113.20000000000005,
+   "roi": 0.04192592592592594,
+   "roi_lo": -0.07934629629629629,
+   "roi_hi": 0.15988055555555541,
    "win_rate": 0.5296296296296297,
    "avg_clv": null,
    "n_clv": 0.0
@@ -3501,8 +3961,8 @@
    "staked": 1970.0,
    "profit": -478.2,
    "roi": -0.24274111675126903,
-   "roi_lo": -0.42636548223350257,
-   "roi_hi": -0.04088071065989866,
+   "roi_lo": -0.4341319796954315,
+   "roi_hi": -0.04070685279187847,
    "win_rate": 0.25888324873096447,
    "avg_clv": null,
    "n_clv": 0.0
@@ -3511,10 +3971,10 @@
    "strategy": "ast_under_edge",
    "bets": 266.0,
    "staked": 2660.0,
-   "profit": -66.29999999999995,
-   "roi": -0.024924812030075173,
-   "roi_lo": -0.1158796992481203,
-   "roi_hi": 0.06402537593984962,
+   "profit": -66.29999999999993,
+   "roi": -0.02492481203007516,
+   "roi_lo": -0.11222744360902255,
+   "roi_hi": 0.06669830827067667,
    "win_rate": 0.6428571428571429,
    "avg_clv": null,
    "n_clv": 0.0
@@ -3525,8 +3985,8 @@
    "staked": 860.0,
    "profit": -200.00000000000003,
    "roi": -0.23255813953488375,
-   "roi_lo": -0.4533197674418605,
-   "roi_hi": -0.012674418604651183,
+   "roi_lo": -0.45081395348837205,
+   "roi_hi": -0.014293604651162846,
    "win_rate": 0.3488372093023256,
    "avg_clv": -0.01603839478401627,
    "n_clv": 86.0
@@ -3535,10 +3995,10 @@
    "strategy": "every_game",
    "bets": 560.0,
    "staked": 5600.0,
-   "profit": -67.9,
-   "roi": -0.012125,
-   "roi_lo": -0.08350267857142857,
-   "roi_hi": 0.05875624999999996,
+   "profit": -67.90000000000002,
+   "roi": -0.012125000000000004,
+   "roi_lo": -0.08029508928571429,
+   "roi_hi": 0.05695624999999996,
    "win_rate": 0.5928571428571429,
    "avg_clv": -0.020974060265756923,
    "n_clv": 560.0
@@ -3547,10 +4007,10 @@
    "strategy": "every_puckline",
    "bets": 559.0,
    "staked": 5590.0,
-   "profit": -370.70000000000005,
-   "roi": -0.06631484794275493,
-   "roi_lo": -0.1301793381037567,
-   "roi_hi": -0.005222719141323798,
+   "profit": -370.7000000000001,
+   "roi": -0.06631484794275494,
+   "roi_lo": -0.12727146690518784,
+   "roi_hi": -0.006417710196779995,
    "win_rate": 0.6082289803220036,
    "avg_clv": null,
    "n_clv": 0.0
@@ -3559,10 +4019,10 @@
    "strategy": "every_total",
    "bets": 537.0,
    "staked": 5370.0,
-   "profit": -106.0,
-   "roi": -0.01973929236499069,
-   "roi_lo": -0.10565689013035383,
-   "roi_hi": 0.06311266294227187,
+   "profit": -106.00000000000003,
+   "roi": -0.019739292364990696,
+   "roi_lo": -0.1005875232774674,
+   "roi_hi": 0.06321741154562376,
    "win_rate": 0.5121042830540037,
    "avg_clv": null,
    "n_clv": 0.0
@@ -3571,10 +4031,10 @@
    "strategy": "flat_model_side",
    "bets": 560.0,
    "staked": 5600.0,
-   "profit": -912.9000000000001,
-   "roi": -0.16301785714285716,
-   "roi_lo": -0.24985,
-   "roi_hi": -0.07167767857142858,
+   "profit": -912.8999999999999,
+   "roi": -0.16301785714285713,
+   "roi_lo": -0.2542834821428571,
+   "roi_hi": -0.0708696428571429,
    "win_rate": 0.39107142857142857,
    "avg_clv": -0.026953018316452367,
    "n_clv": 560.0
@@ -3583,10 +4043,10 @@
    "strategy": "goal_control",
    "bets": 270.0,
    "staked": 2700.0,
-   "profit": 47.80000000000001,
-   "roi": 0.017703703703703708,
-   "roi_lo": -0.14029814814814814,
-   "roi_hi": 0.1791518518518518,
+   "profit": 47.8,
+   "roi": 0.017703703703703704,
+   "roi_lo": -0.1485398148148148,
+   "roi_hi": 0.18377222222222206,
    "win_rate": 0.35555555555555557,
    "avg_clv": null,
    "n_clv": 0.0
@@ -3597,8 +4057,8 @@
    "staked": 1520.0,
    "profit": -185.0,
    "roi": -0.12171052631578948,
-   "roi_lo": -0.4766694078947369,
-   "roi_hi": 0.2742516447368408,
+   "roi_lo": -0.46611842105263157,
+   "roi_hi": 0.27501644736842096,
    "win_rate": 0.13815789473684212,
    "avg_clv": null,
    "n_clv": 0.0
@@ -3609,10 +4069,10 @@
    "staked": 5130.0,
    "profit": -359.70000000000005,
    "roi": -0.0701169590643275,
-   "roi_lo": -0.15095808966861599,
-   "roi_hi": 0.013813352826510658,
+   "roi_lo": -0.1496120857699805,
+   "roi_hi": 0.012265107212475625,
    "win_rate": 0.5165692007797271,
-   "avg_clv": -0.02482771220285781,
+   "avg_clv": -0.024827712202857805,
    "n_clv": 513.0
   },
   {
@@ -3621,8 +4081,8 @@
    "staked": 5600.0,
    "profit": 192.70000000000002,
    "roi": 0.03441071428571429,
-   "roi_lo": -0.03293124999999999,
-   "roi_hi": 0.10308169642857137,
+   "roi_lo": -0.028877232142857142,
+   "roi_hi": 0.10152544642857139,
    "win_rate": 0.6232142857142857,
    "avg_clv": -0.0211018614670022,
    "n_clv": 560.0
@@ -3633,8 +4093,8 @@
    "staked": 400.0,
    "profit": -162.9,
    "roi": -0.40725,
-   "roi_lo": -0.70026875,
-   "roi_hi": -0.04441250000000049,
+   "roi_lo": -0.703275,
+   "roi_hi": -0.046000000000000034,
    "win_rate": 0.25,
    "avg_clv": -0.013818938097077318,
    "n_clv": 40.0
@@ -3645,8 +4105,8 @@
    "staked": 880.0,
    "profit": -226.3,
    "roi": -0.25715909090909095,
-   "roi_lo": -0.4715198863636364,
-   "roi_hi": -0.04611931818181827,
+   "roi_lo": -0.46852556818181823,
+   "roi_hi": -0.04554829545454557,
    "win_rate": 0.3522727272727273,
    "avg_clv": -0.024001223333209573,
    "n_clv": 88.0
@@ -3655,10 +4115,10 @@
    "strategy": "over_edge",
    "bets": 128.0,
    "staked": 1280.0,
-   "profit": -26.300000000000004,
-   "roi": -0.020546875000000003,
-   "roi_lo": -0.19253515625,
-   "roi_hi": 0.13946484374999996,
+   "profit": -26.30000000000001,
+   "roi": -0.02054687500000001,
+   "roi_lo": -0.187037109375,
+   "roi_hi": 0.14328515624999996,
    "win_rate": 0.515625,
    "avg_clv": null,
    "n_clv": 0.0
@@ -3715,10 +4175,10 @@
    "strategy": "pts_edge",
    "bets": 433.0,
    "staked": 4330.0,
-   "profit": -516.9,
-   "roi": -0.11937644341801386,
-   "roi_lo": -0.20995381062355656,
-   "roi_hi": -0.02597575057736724,
+   "profit": -516.9000000000001,
+   "roi": -0.11937644341801387,
+   "roi_lo": -0.20952424942263276,
+   "roi_hi": -0.027639145496535827,
    "win_rate": 0.46882217090069284,
    "avg_clv": null,
    "n_clv": 0.0
@@ -3727,10 +4187,10 @@
    "strategy": "pts_over_control",
    "bets": 442.0,
    "staked": 4420.0,
-   "profit": 24.300000000000026,
-   "roi": 0.005497737556561091,
-   "roi_lo": -0.0769564479638009,
-   "roi_hi": 0.08501018099547507,
+   "profit": 24.300000000000054,
+   "roi": 0.005497737556561098,
+   "roi_lo": -0.07561312217194568,
+   "roi_hi": 0.08679355203619908,
    "win_rate": 0.5859728506787331,
    "avg_clv": null,
    "n_clv": 0.0
@@ -3739,10 +4199,10 @@
    "strategy": "pts_over_edge",
    "bets": 369.0,
    "staked": 3690.0,
-   "profit": -759.9000000000001,
-   "roi": -0.20593495934959352,
-   "roi_lo": -0.31624254742547425,
-   "roi_hi": -0.09308672086720865,
+   "profit": -759.9,
+   "roi": -0.2059349593495935,
+   "roi_lo": -0.32266260162601623,
+   "roi_hi": -0.08708197831978329,
    "win_rate": 0.3685636856368564,
    "avg_clv": null,
    "n_clv": 0.0
@@ -3753,8 +4213,8 @@
    "staked": 4260.0,
    "profit": -183.39999999999998,
    "roi": -0.043051643192488255,
-   "roi_lo": -0.13430105633802816,
-   "roi_hi": 0.042419014084507045,
+   "roi_lo": -0.1321830985915493,
+   "roi_hi": 0.045103873239436564,
    "win_rate": 0.5234741784037559,
    "avg_clv": null,
    "n_clv": 0.0
@@ -3763,10 +4223,10 @@
    "strategy": "puckline_dog_control",
    "bets": 512.0,
    "staked": 5120.0,
-   "profit": -306.50000000000006,
-   "roi": -0.05986328125000001,
-   "roi_lo": -0.12906005859375,
-   "roi_hi": 0.008798828124999944,
+   "profit": -306.5,
+   "roi": -0.05986328125,
+   "roi_lo": -0.12691796875,
+   "roi_hi": 0.005726074218749983,
    "win_rate": 0.607421875,
    "avg_clv": null,
    "n_clv": 0.0
@@ -3777,8 +4237,8 @@
    "staked": 1830.0,
    "profit": -141.1,
    "roi": -0.07710382513661201,
-   "roi_lo": -0.19208060109289618,
-   "roi_hi": 0.035367486338797736,
+   "roi_lo": -0.1911188524590164,
+   "roi_hi": 0.031923497267759504,
    "win_rate": 0.5846994535519126,
    "avg_clv": null,
    "n_clv": 0.0
@@ -3789,8 +4249,8 @@
    "staked": 2550.0,
    "profit": -246.2,
    "roi": -0.09654901960784314,
-   "roi_lo": -0.22012647058823526,
-   "roi_hi": 0.03103529411764696,
+   "roi_lo": -0.22698823529411769,
+   "roi_hi": 0.03066764705882353,
    "win_rate": 0.47843137254901963,
    "avg_clv": null,
    "n_clv": 0.0
@@ -3799,10 +4259,10 @@
    "strategy": "puckline_fav_edge",
    "bets": 124.0,
    "staked": 1240.0,
-   "profit": -186.20000000000002,
-   "roi": -0.15016129032258066,
-   "roi_lo": -0.3711572580645161,
-   "roi_hi": 0.07912298387096771,
+   "profit": -186.2,
+   "roi": -0.15016129032258063,
+   "roi_lo": -0.37082459677419355,
+   "roi_hi": 0.07452419354838706,
    "win_rate": 0.31451612903225806,
    "avg_clv": null,
    "n_clv": 0.0
@@ -3813,8 +4273,8 @@
    "staked": 4900.0,
    "profit": -47.7,
    "roi": -0.00973469387755102,
-   "roi_lo": -0.0938173469387755,
-   "roi_hi": 0.07659234693877552,
+   "roi_lo": -0.09574132653061225,
+   "roi_hi": 0.07620765306122447,
    "win_rate": 0.5224489795918368,
    "avg_clv": null,
    "n_clv": 0.0
@@ -3823,10 +4283,10 @@
    "strategy": "sog_over_control",
    "bets": 494.0,
    "staked": 4940.0,
-   "profit": -139.19999999999993,
-   "roi": -0.02817813765182185,
-   "roi_lo": -0.11623836032388665,
-   "roi_hi": 0.06202580971659918,
+   "profit": -139.20000000000002,
+   "roi": -0.028178137651821866,
+   "roi_lo": -0.12137904858299593,
+   "roi_hi": 0.06428137651821857,
    "win_rate": 0.48582995951417,
    "avg_clv": null,
    "n_clv": 0.0
@@ -3837,8 +4297,8 @@
    "staked": 3790.0,
    "profit": -216.8,
    "roi": -0.05720316622691293,
-   "roi_lo": -0.15952770448548811,
-   "roi_hi": 0.04353891820580474,
+   "roi_lo": -0.15687137203166227,
+   "roi_hi": 0.0465626649076516,
    "win_rate": 0.47493403693931396,
    "avg_clv": null,
    "n_clv": 0.0
@@ -3847,10 +4307,10 @@
    "strategy": "sog_under_edge",
    "bets": 451.0,
    "staked": 4510.0,
-   "profit": -62.89999999999996,
-   "roi": -0.01394678492239467,
-   "roi_lo": -0.10405044345898004,
-   "roi_hi": 0.07520509977827043,
+   "profit": -62.90000000000002,
+   "roi": -0.013946784922394683,
+   "roi_lo": -0.1004190687361419,
+   "roi_hi": 0.0761879157427938,
    "win_rate": 0.5254988913525499,
    "avg_clv": null,
    "n_clv": 0.0
@@ -3859,10 +4319,10 @@
    "strategy": "totals_edge",
    "bets": 315.0,
    "staked": 3150.0,
-   "profit": -129.9,
-   "roi": -0.04123809523809524,
-   "roi_lo": -0.1449857142857143,
-   "roi_hi": 0.06279444444444443,
+   "profit": -129.89999999999998,
+   "roi": -0.04123809523809523,
+   "roi_lo": -0.14739761904761903,
+   "roi_hi": 0.06825873015873013,
    "win_rate": 0.49523809523809526,
    "avg_clv": null,
    "n_clv": 0.0
@@ -3873,8 +4333,8 @@
    "staked": 2220.0,
    "profit": -69.4,
    "roi": -0.03126126126126126,
-   "roi_lo": -0.15902364864864865,
-   "roi_hi": 0.09189639639639637,
+   "roi_lo": -0.1606475225225225,
+   "roi_hi": 0.10018468468468465,
    "win_rate": 0.4954954954954955,
    "avg_clv": null,
    "n_clv": 0.0
@@ -3885,8 +4345,8 @@
    "staked": 2700.0,
    "profit": -609.3,
    "roi": -0.22566666666666665,
-   "roi_lo": -0.364037962962963,
-   "roi_hi": -0.07758611111111113,
+   "roi_lo": -0.3651111111111111,
+   "roi_hi": -0.08682592592592604,
    "win_rate": 0.3148148148148148,
    "avg_clv": -0.028298344837077008,
    "n_clv": 270.0
@@ -3897,10 +4357,10 @@
    "staked": 5130.0,
    "profit": -662.5,
    "roi": -0.12914230019493178,
-   "roi_lo": -0.22797222222222224,
-   "roi_hi": -0.02832943469785582,
+   "roi_lo": -0.23015984405458087,
+   "roi_hi": -0.02974317738791423,
    "win_rate": 0.3723196881091618,
-   "avg_clv": -0.027752684032259205,
+   "avg_clv": -0.027752684032259202,
    "n_clv": 513.0
   }
  ],
