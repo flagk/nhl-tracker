@@ -6,15 +6,16 @@ Every recommendation is logged **before** its game and settled afterwards; passe
 
 ## Overall
 
-- Games with a logged recommendation and a result: **635** (bet on 25; passed on 96%)
+- Games with a logged recommendation and a result: **643** (bet on 25; passed on 96%)
 - Bets: staked $71.61 · profit $-44.13 · **ROI -61.6%** · win rate 16.0%
-- **Closing-line value**: -1.39% per $1 (95% CI -2.51% to -0.08%), beat the close on 24% of 25 bets
+- **Closing-line value**: -1.39% per $1 (95% CI -2.51% to -0.14%), beat the close on 24% of 25 bets
 - ⚠️ Far too few bets to separate skill from luck (about 6,900 would be needed to detect a true 3% ROI). Closing-line value converges much faster.
 
 ## By day
 
 | Date | Games | Bets | Staked | Profit | ROI | Pending | Links |
 |---|---|---|---|---|---|---|---|
+| 2027-01-01 | 5 | 1 | - | - | - | 1 | [report](daily/2027-01-01-morning.md) · [page](../site/archive/2027-01-01.html) |
 | 2026-12-31 | 8 | 0 | - | - | - | - | [report](daily/2026-12-31-late.md) · [page](../site/archive/2026-12-31.html) |
 | 2026-12-30 | 5 | 1 | $3.87 | $-3.87 | -100.0% | - | [report](daily/2026-12-30-late.md) · [page](../site/archive/2026-12-30.html) |
 | 2026-12-29 | 11 | 0 | - | - | - | - | [report](daily/2026-12-29-late.md) · [page](../site/archive/2026-12-29.html) |
@@ -108,6 +109,7 @@ Every recommendation is logged **before** its game and settled afterwards; passe
 
 | Date | Game | Pick | Price | Stake | Edge | Result | Profit | CLV |
 |---|---|---|---|---|---|---|---|---|
+| 2027-01-01 | FLA @ NSH | NSH | 2.12 | $2.98 | +4.9% | pending | - | - |
 | 2026-12-30 | EDM @ BOS | BOS | 2.22 | $3.87 | +5.9% | lost | $-3.87 | -3.1% |
 | 2026-12-28 | NSH @ FLA | NSH | 2.53 | $2.83 | +6.6% | lost | $-2.83 | -0.5% |
 | 2026-12-14 | BUF @ OTT | BUF | 2.63 | $3.00 | +4.8% | won | $+4.89 | +8.4% |
