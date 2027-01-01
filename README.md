@@ -11,7 +11,7 @@ Updated automatically every day. Most days the honest answer is "no bet".
 
 ### Today's picks: 2027-01-01
 
-**5 game(s) · 1 recommended bet(s)** · morning run · model health **WARN** · updated 2027-01-01 13:05 UTC
+**5 game(s) · 0 recommended bet(s)** · late run · model health **WARN** · updated 2027-01-01 16:08 UTC
 
 | | |
 |---|---|
@@ -23,11 +23,13 @@ Updated automatically every day. Most days the honest answer is "no bet".
 
 | Game | Model: home win | Market (no-vig) | Decision |
 |---|---|---|---|
-| FLA @ NSH | 51.3% | 46.4% | **BET NSH** $2.98 |
-| BOS @ CHI | 46.0% | 41.9% | no bet |
-| NJD @ ANA | 46.2% | 43.1% | no bet |
-| PHI @ SJS | 48.6% | 50.2% | no bet |
-| MIN @ PIT | 33.7% | 34.1% | no bet |
+| FLA @ NSH | 51.3% | 43.7% | no bet |
+| BOS @ CHI | 46.0% | 43.7% | no bet |
+| NJD @ ANA | 46.2% | 43.2% | no bet |
+| PHI @ SJS | 48.6% | 51.8% | no bet |
+| MIN @ PIT | 33.7% | 33.2% | no bet |
+
+*No bets today is normal: the model only bets when it sees a sizeable edge over the market.*
 
 *Research and educational project; no guarantee of profit. The numbers above are not betting advice.*
 
