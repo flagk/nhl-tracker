@@ -8,14 +8,14 @@ Every recommendation is logged **before** its game and settled afterwards; passe
 
 - Games with a logged recommendation and a result: **648** (bet on 25; passed on 96%)
 - Bets: staked $71.61 · profit $-44.13 · **ROI -61.6%** · win rate 16.0%
-- **Closing-line value**: -1.39% per $1 (95% CI -2.49% to -0.05%), beat the close on 24% of 25 bets
+- **Closing-line value**: -1.39% per $1 (95% CI -2.48% to -0.11%), beat the close on 24% of 25 bets
 - ⚠️ Far too few bets to separate skill from luck (about 6,900 would be needed to detect a true 3% ROI). Closing-line value converges much faster.
 
 ## By day
 
 | Date | Games | Bets | Staked | Profit | ROI | Pending | Links |
 |---|---|---|---|---|---|---|---|
-| 2027-01-02 | 14 | 2 | - | - | - | 2 | [report](daily/2027-01-02-morning.md) · [page](../site/archive/2027-01-02.html) |
+| 2027-01-02 | 14 | 1 | - | - | - | 1 | [report](daily/2027-01-02-late.md) · [page](../site/archive/2027-01-02.html) |
 | 2027-01-01 | 5 | 0 | - | - | - | - | [report](daily/2027-01-01-late.md) · [page](../site/archive/2027-01-01.html) |
 | 2026-12-31 | 8 | 0 | - | - | - | - | [report](daily/2026-12-31-late.md) · [page](../site/archive/2026-12-31.html) |
 | 2026-12-30 | 5 | 1 | $3.87 | $-3.87 | -100.0% | - | [report](daily/2026-12-30-late.md) · [page](../site/archive/2026-12-30.html) |
@@ -110,8 +110,7 @@ Every recommendation is logged **before** its game and settled afterwards; passe
 
 | Date | Game | Pick | Price | Stake | Edge | Result | Profit | CLV |
 |---|---|---|---|---|---|---|---|---|
-| 2027-01-02 | TOR @ SJS | SJS | 2.29 | $2.37 | +5.1% | pending | - | - |
-| 2027-01-02 | MTL @ FLA | MTL | 2.27 | $3.14 | +5.5% | pending | - | - |
+| 2027-01-02 | BUF @ TBL | TBL | 1.97 | $2.98 | +4.4% | pending | - | - |
 | 2026-12-30 | EDM @ BOS | BOS | 2.22 | $3.87 | +5.9% | lost | $-3.87 | -3.1% |
 | 2026-12-28 | NSH @ FLA | NSH | 2.53 | $2.83 | +6.6% | lost | $-2.83 | -0.5% |
 | 2026-12-14 | BUF @ OTT | BUF | 2.63 | $3.00 | +4.8% | won | $+4.89 | +8.4% |
@@ -123,8 +122,8 @@ Every recommendation is logged **before** its game and settled afterwards; passe
 | 2026-12-04 | BUF @ VAN | VAN | 2.68 | $2.35 | +7.4% | lost | $-2.35 | -1.9% |
 | 2026-12-03 | UTA @ VGK | UTA | 2.60 | $1.95 | +4.7% | lost | $-1.95 | -4.0% |
 | 2026-12-01 | DAL @ SEA | SEA | 2.66 | $1.64 | +4.9% | lost | $-1.64 | -5.6% |
-| 2026-11-30 | PHI @ TOR | PHI | 2.20 | $2.13 | +7.2% | lost | $-2.13 | -2.1% |
 | 2026-11-30 | CBJ @ PIT | PIT | 1.92 | $2.89 | +4.5% | lost | $-2.89 | +0.8% |
+| 2026-11-30 | PHI @ TOR | PHI | 2.20 | $2.13 | +7.2% | lost | $-2.13 | -2.1% |
 | 2026-11-28 | UTA @ DAL | UTA | 2.35 | $2.81 | +4.9% | lost | $-2.81 | -1.0% |
 | 2026-11-14 | WPG @ CHI | CHI | 2.45 | $3.66 | +4.8% | lost | $-3.66 | -0.4% |
 | 2026-11-11 | NYR @ CGY | CGY | 2.29 | $2.90 | +4.3% | lost | $-2.90 | -1.8% |

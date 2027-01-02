@@ -11,7 +11,7 @@ Updated automatically every day. Most days the honest answer is "no bet".
 
 ### Today's picks: 2027-01-02
 
-**14 game(s) · 2 recommended bet(s)** · morning run · model health **WARN** · updated 2027-01-02 13:06 UTC
+**14 game(s) · 1 recommended bet(s)** · late run · model health **WARN** · updated 2027-01-02 15:05 UTC
 
 | | |
 |---|---|
@@ -23,20 +23,20 @@ Updated automatically every day. Most days the honest answer is "no bet".
 
 | Game | Model: home win | Market (no-vig) | Decision |
 |---|---|---|---|
-| MTL @ FLA | 51.2% | 56.7% | **BET MTL** $3.14 |
+| MTL @ FLA | 51.2% | 57.1% | no bet |
 | EDM @ DET | 48.4% | 43.6% | no bet |
-| BUF @ TBL | 54.3% | 51.9% | no bet |
-| OTT @ WSH | 54.6% | 55.0% | no bet |
-| NSH @ CAR | 72.6% | 76.4% | no bet |
-| BOS @ CBJ | 57.5% | 57.0% | no bet |
+| BUF @ TBL | 54.3% | 49.9% | **BET TBL** $2.98 |
+| OTT @ WSH | 54.6% | 56.0% | no bet |
+| NSH @ CAR | 72.6% | 76.6% | no bet |
+| BOS @ CBJ | 57.5% | 56.9% | no bet |
 | STL @ MIN | 62.3% | 58.1% | no bet |
-| CGY @ WPG | 57.6% | 60.4% | no bet |
-| TOR @ SJS | 47.9% | 42.7% | **BET SJS** $2.37 |
+| CGY @ WPG | 57.6% | 60.6% | no bet |
+| TOR @ SJS | 47.9% | 42.5% | no bet |
 | CHI @ DAL | 71.2% | 72.3% | no bet |
-| NJD @ LAK | 53.7% | 50.0% | no bet |
+| NJD @ LAK | 53.7% | 50.2% | no bet |
 | VAN @ UTA | 68.9% | 74.9% | no bet |
-| COL @ VGK | 43.6% | 44.7% | no bet |
-| NYI @ SEA | 49.8% | 45.3% | no bet |
+| COL @ VGK | 43.6% | 44.6% | no bet |
+| NYI @ SEA | 49.8% | 45.6% | no bet |
 
 *Research and educational project; no guarantee of profit. The numbers above are not betting advice.*
 
